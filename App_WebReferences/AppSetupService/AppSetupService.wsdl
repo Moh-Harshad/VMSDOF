@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="GetAppDetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAppDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAppDetailsResult" type="tns:MessageResultOfDataTable" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfDataTable">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfDataTable" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfDataTable">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="DataTable" nillable="true">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SaveCompanyDetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="OrgEngName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="OrgArbName" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="UpdateUserID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="UpdateUserFullName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="path" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveCompanyDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SaveCompanyDetailsResult" type="tns:MessageResultOfSetupApp" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfSetupApp">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfSetupApp" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:SetupApp" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSetupApp">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SetupApp" nillable="true" type="tns:SetupApp" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SetupApp">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="VehicleGraceTo" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="VehicleGraceFrom" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RecID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="OrgEngName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OrgArbName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OrgLogo" type="s:base64Binary" />
+          <s:element minOccurs="1" maxOccurs="1" name="DefaultVisitInterval" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="DefaultVisitTime" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="DefaultGracePeriod" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="AutoCloseUnClosedVisits" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="IntegrationWithAccessApp" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="EnableEIDACard" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="UpateDateTime" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="UpdateUserID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UpdateUserFullName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="AutoCloseTimeVisits" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="StartVisitTime" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EndVisitTime" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SaveLogo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="OrgLogo" type="s:base64Binary" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveLogoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SaveLogoResult" type="tns:MessageResultOfSetupApp" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveTimeDetails">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="DefaultVisitInterval" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DefaultVisitTime" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DefaultGracePeriod" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="AutoCloseUnClosedVisits" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="AutoCloseTimeVisits" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="IntegrationWithAccessApp" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="EnableEIDACard" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UpdateUserID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="UpdateUserFullName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="StartVisitTime" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="EndVisitTime" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="VehicleGracePeriodFrom" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="VehicleGracePeriodTo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="CutOfTime" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="MultiVisit" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveTimeDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SaveTimeDetailsResult" type="tns:MessageResultOfSetupApp" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Save_Notification">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Notifications">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Save_NotificationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Save_NotificationResult" type="tns:MessageResultOfSetupApp" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetByTransType">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TransType" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetByTransTypeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetByTransTypeResult" type="tns:MessageResultOfDataTable" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllTransType">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllTransTypeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllTransTypeResult" type="tns:MessageResultOfDataTable" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllActors">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllActorsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllActorsResult" type="tns:MessageResultOfDataTable" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveTermsandCon">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Ar" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="En" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveTermsandConResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SaveTermsandConResult" type="tns:MessageResultOfSetupApp" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VMS_SetupNotification_GetAll">
+        <s:complexType />
+      </s:element>
+      <s:element name="VMS_SetupNotification_GetAllResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VMS_SetupNotification_GetAllResult" type="tns:MessageResultOfDataTable" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SetupApp_GetByCompanyID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SetupApp_GetByCompanyIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SetupApp_GetByCompanyIDResult" type="tns:MessageResultOfDataTable" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SetupNotification_GetByCompanyID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SetupNotification_GetByCompanyIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SetupNotification_GetByCompanyIDResult" type="tns:MessageResultOfDataTable" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GetAppDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAppDetails" />
+  </wsdl:message>
+  <wsdl:message name="GetAppDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAppDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="SaveCompanyDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:SaveCompanyDetails" />
+  </wsdl:message>
+  <wsdl:message name="SaveCompanyDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:SaveCompanyDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="SaveLogoSoapIn">
+    <wsdl:part name="parameters" element="tns:SaveLogo" />
+  </wsdl:message>
+  <wsdl:message name="SaveLogoSoapOut">
+    <wsdl:part name="parameters" element="tns:SaveLogoResponse" />
+  </wsdl:message>
+  <wsdl:message name="SaveTimeDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:SaveTimeDetails" />
+  </wsdl:message>
+  <wsdl:message name="SaveTimeDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:SaveTimeDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="Save_NotificationSoapIn">
+    <wsdl:part name="parameters" element="tns:Save_Notification" />
+  </wsdl:message>
+  <wsdl:message name="Save_NotificationSoapOut">
+    <wsdl:part name="parameters" element="tns:Save_NotificationResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetByTransTypeSoapIn">
+    <wsdl:part name="parameters" element="tns:GetByTransType" />
+  </wsdl:message>
+  <wsdl:message name="GetByTransTypeSoapOut">
+    <wsdl:part name="parameters" element="tns:GetByTransTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllTransTypeSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllTransType" />
+  </wsdl:message>
+  <wsdl:message name="GetAllTransTypeSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllTransTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllActorsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllActors" />
+  </wsdl:message>
+  <wsdl:message name="GetAllActorsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllActorsResponse" />
+  </wsdl:message>
+  <wsdl:message name="SaveTermsandConSoapIn">
+    <wsdl:part name="parameters" element="tns:SaveTermsandCon" />
+  </wsdl:message>
+  <wsdl:message name="SaveTermsandConSoapOut">
+    <wsdl:part name="parameters" element="tns:SaveTermsandConResponse" />
+  </wsdl:message>
+  <wsdl:message name="VMS_SetupNotification_GetAllSoapIn">
+    <wsdl:part name="parameters" element="tns:VMS_SetupNotification_GetAll" />
+  </wsdl:message>
+  <wsdl:message name="VMS_SetupNotification_GetAllSoapOut">
+    <wsdl:part name="parameters" element="tns:VMS_SetupNotification_GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="SetupApp_GetByCompanyIDSoapIn">
+    <wsdl:part name="parameters" element="tns:SetupApp_GetByCompanyID" />
+  </wsdl:message>
+  <wsdl:message name="SetupApp_GetByCompanyIDSoapOut">
+    <wsdl:part name="parameters" element="tns:SetupApp_GetByCompanyIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="SetupNotification_GetByCompanyIDSoapIn">
+    <wsdl:part name="parameters" element="tns:SetupNotification_GetByCompanyID" />
+  </wsdl:message>
+  <wsdl:message name="SetupNotification_GetByCompanyIDSoapOut">
+    <wsdl:part name="parameters" element="tns:SetupNotification_GetByCompanyIDResponse" />
+  </wsdl:message>
+  <wsdl:portType name="AppSetupServiceSoap">
+    <wsdl:operation name="GetAppDetails">
+      <wsdl:input message="tns:GetAppDetailsSoapIn" />
+      <wsdl:output message="tns:GetAppDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveCompanyDetails">
+      <wsdl:input message="tns:SaveCompanyDetailsSoapIn" />
+      <wsdl:output message="tns:SaveCompanyDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveLogo">
+      <wsdl:input message="tns:SaveLogoSoapIn" />
+      <wsdl:output message="tns:SaveLogoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveTimeDetails">
+      <wsdl:input message="tns:SaveTimeDetailsSoapIn" />
+      <wsdl:output message="tns:SaveTimeDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Save_Notification">
+      <wsdl:input message="tns:Save_NotificationSoapIn" />
+      <wsdl:output message="tns:Save_NotificationSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetByTransType">
+      <wsdl:input message="tns:GetByTransTypeSoapIn" />
+      <wsdl:output message="tns:GetByTransTypeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTransType">
+      <wsdl:input message="tns:GetAllTransTypeSoapIn" />
+      <wsdl:output message="tns:GetAllTransTypeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllActors">
+      <wsdl:input message="tns:GetAllActorsSoapIn" />
+      <wsdl:output message="tns:GetAllActorsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveTermsandCon">
+      <wsdl:input message="tns:SaveTermsandConSoapIn" />
+      <wsdl:output message="tns:SaveTermsandConSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VMS_SetupNotification_GetAll">
+      <wsdl:input message="tns:VMS_SetupNotification_GetAllSoapIn" />
+      <wsdl:output message="tns:VMS_SetupNotification_GetAllSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SetupApp_GetByCompanyID">
+      <wsdl:input message="tns:SetupApp_GetByCompanyIDSoapIn" />
+      <wsdl:output message="tns:SetupApp_GetByCompanyIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SetupNotification_GetByCompanyID">
+      <wsdl:input message="tns:SetupNotification_GetByCompanyIDSoapIn" />
+      <wsdl:output message="tns:SetupNotification_GetByCompanyIDSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="AppSetupServiceSoap" type="tns:AppSetupServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetAppDetails">
+      <soap:operation soapAction="http://tempuri.org/GetAppDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveCompanyDetails">
+      <soap:operation soapAction="http://tempuri.org/SaveCompanyDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveLogo">
+      <soap:operation soapAction="http://tempuri.org/SaveLogo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveTimeDetails">
+      <soap:operation soapAction="http://tempuri.org/SaveTimeDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Save_Notification">
+      <soap:operation soapAction="http://tempuri.org/Save_Notification" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetByTransType">
+      <soap:operation soapAction="http://tempuri.org/GetByTransType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTransType">
+      <soap:operation soapAction="http://tempuri.org/GetAllTransType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllActors">
+      <soap:operation soapAction="http://tempuri.org/GetAllActors" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveTermsandCon">
+      <soap:operation soapAction="http://tempuri.org/SaveTermsandCon" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VMS_SetupNotification_GetAll">
+      <soap:operation soapAction="http://tempuri.org/VMS_SetupNotification_GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SetupApp_GetByCompanyID">
+      <soap:operation soapAction="http://tempuri.org/SetupApp_GetByCompanyID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SetupNotification_GetByCompanyID">
+      <soap:operation soapAction="http://tempuri.org/SetupNotification_GetByCompanyID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="AppSetupServiceSoap12" type="tns:AppSetupServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetAppDetails">
+      <soap12:operation soapAction="http://tempuri.org/GetAppDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveCompanyDetails">
+      <soap12:operation soapAction="http://tempuri.org/SaveCompanyDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveLogo">
+      <soap12:operation soapAction="http://tempuri.org/SaveLogo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveTimeDetails">
+      <soap12:operation soapAction="http://tempuri.org/SaveTimeDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Save_Notification">
+      <soap12:operation soapAction="http://tempuri.org/Save_Notification" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetByTransType">
+      <soap12:operation soapAction="http://tempuri.org/GetByTransType" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTransType">
+      <soap12:operation soapAction="http://tempuri.org/GetAllTransType" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllActors">
+      <soap12:operation soapAction="http://tempuri.org/GetAllActors" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveTermsandCon">
+      <soap12:operation soapAction="http://tempuri.org/SaveTermsandCon" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VMS_SetupNotification_GetAll">
+      <soap12:operation soapAction="http://tempuri.org/VMS_SetupNotification_GetAll" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SetupApp_GetByCompanyID">
+      <soap12:operation soapAction="http://tempuri.org/SetupApp_GetByCompanyID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SetupNotification_GetByCompanyID">
+      <soap12:operation soapAction="http://tempuri.org/SetupNotification_GetByCompanyID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="AppSetupService">
+    <wsdl:port name="AppSetupServiceSoap" binding="tns:AppSetupServiceSoap">
+      <soap:address location="https://192.168.4.169/Vms_DofServicesNew/AppSetupService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="AppSetupServiceSoap12" binding="tns:AppSetupServiceSoap12">
+      <soap12:address location="https://192.168.4.169/Vms_DofServicesNew/AppSetupService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

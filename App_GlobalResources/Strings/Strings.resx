@@ -1,0 +1,852 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="imgClear" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="imgSearch" xml:space="preserve">
+    <value>Searh</value>
+  </data>
+  <data name="lblAddH" xml:space="preserve">
+    <value>Add New Data</value>
+  </data>
+  <data name="lblSearchH" xml:space="preserve">
+    <value>Search Data</value>
+  </data>
+  <data name="lnkClose" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="PageDir" xml:space="preserve">
+    <value>ltr</value>
+  </data>
+  <data name="ImgDel" xml:space="preserve">
+    <value>Delete This</value>
+  </data>
+  <data name="imgEdit" xml:space="preserve">
+    <value>Update This</value>
+  </data>
+  <data name="imgView" xml:space="preserve">
+    <value>View This</value>
+  </data>
+  <data name="imgBack" xml:space="preserve">
+    <value>Back/Cancel This</value>
+  </data>
+  <data name="btnClear" xml:space="preserve">
+    <value>Clear/Refresh</value>
+  </data>
+  <data name="btnSave" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="btnMDelete" xml:space="preserve">
+    <value>Multiple Delete</value>
+  </data>
+  <data name="SearchCriteria" xml:space="preserve">
+    <value>More than 25  records avilable in the system. Please specify the search criteria to retrive more accurate data ...</value>
+  </data>
+  <data name="DeleteConfirm" xml:space="preserve">
+    <value>Are you sure want to delete?</value>
+  </data>
+  <data name="DeleteNone" xml:space="preserve">
+    <value>No data avilable</value>
+  </data>
+  <data name="DeleteSelectOne" xml:space="preserve">
+    <value>Please select one data from list</value>
+  </data>
+  <data name="btnAdd" xml:space="preserve">
+    <value>Select This</value>
+  </data>
+  <data name="btnCancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="btnPrint" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="btnGenerate" xml:space="preserve">
+    <value>Generate Report</value>
+  </data>
+  <data name="SelectPrivileges" xml:space="preserve">
+    <value>Please select at least one privileges for current user group</value>
+  </data>
+  <data name="UserManual" xml:space="preserve">
+    <value>Manual</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Add/View Comments</value>
+  </data>
+  <data name="btnHistory" xml:space="preserve">
+    <value>View History</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>--Please Select--</value>
+  </data>
+  <data name="btnDownload" xml:space="preserve">
+    <value>Download</value>
+  </data>
+  <data name="Finish" xml:space="preserve">
+    <value>Finish</value>
+  </data>
+  <data name="lblAsc" xml:space="preserve">
+    <value>Ascending</value>
+  </data>
+  <data name="lblDesc" xml:space="preserve">
+    <value>Descending</value>
+  </data>
+  <data name="lblExportToExcel" xml:space="preserve">
+    <value>Export To Excel</value>
+  </data>
+  <data name="lblExportToWord" xml:space="preserve">
+    <value>Export To Word</value>
+  </data>
+  <data name="lblHistoryName" xml:space="preserve">
+    <value>Description About Your Report</value>
+  </data>
+  <data name="lblOperator" xml:space="preserve">
+    <value>Select Operator</value>
+  </data>
+  <data name="lblOrderBy" xml:space="preserve">
+    <value>Order By</value>
+  </data>
+  <data name="lblReportList" xml:space="preserve">
+    <value>Reports list</value>
+  </data>
+  <data name="lblSorting" xml:space="preserve">
+    <value>Select Fields To Sort </value>
+  </data>
+  <data name="lblValue" xml:space="preserve">
+    <value>Enter Value</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Previous</value>
+  </data>
+  <data name="viewDetails" xml:space="preserve">
+    <value>View Details</value>
+  </data>
+  <data name="btnAttachment" xml:space="preserve">
+    <value>Add Attachment</value>
+  </data>
+  <data name="btnDelete" xml:space="preserve">
+    <value>Delete </value>
+  </data>
+  <data name="btnFinish" xml:space="preserve">
+    <value>Finish </value>
+  </data>
+  <data name="oneMonth" xml:space="preserve">
+    <value>Month</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="btnPreview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="btnSearch" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="lbrequiredtxt" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="lblPageSize" xml:space="preserve">
+    <value>Page Size</value>
+  </data>
+  <data name="ddlPleaseSelect" xml:space="preserve">
+    <value>--Select--</value>
+  </data>
+  <data name="Company" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="Floor" xml:space="preserve">
+    <value>Floor</value>
+  </data>
+  <data name="Host" xml:space="preserve">
+    <value>Employee / Host</value>
+  </data>
+  <data name="VisitTime" xml:space="preserve">
+    <value>Visit Time</value>
+  </data>
+  <data name="VisitDate" xml:space="preserve">
+    <value>Visit Date</value>
+  </data>
+  <data name="VisitorName" xml:space="preserve">
+    <value>Visitor Name</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Print" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="btnReadOwnerData" xml:space="preserve">
+    <value>Read Data</value>
+  </data>
+  <data name="Division" xml:space="preserve">
+    <value>Division</value>
+  </data>
+  <data name="Function" xml:space="preserve">
+    <value>Function</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>No Data Found</value>
+  </data>
+  <data name="Groups" xml:space="preserve">
+    <value>Company Groups</value>
+  </data>
+  <data name="Building" xml:space="preserve">
+    <value>Building</value>
+  </data>
+  <data name="ComingVisitorStatus" xml:space="preserve">
+    <value>Visitor Status</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="VisitDetails" xml:space="preserve">
+    <value>Visit Details</value>
+  </data>
+  <data name="VisitorsDetails" xml:space="preserve">
+    <value>Visitors Details</value>
+  </data>
+  <data name="SaveAsDraft" xml:space="preserve">
+    <value>Save as draft</value>
+  </data>
+  <data name="VisitorsBulk" xml:space="preserve">
+    <value>Visitors Bulk</value>
+  </data>
+  <data name="MeetingLocation" xml:space="preserve">
+    <value>Meeting Location</value>
+  </data>
+  <data name="RequestDate" xml:space="preserve">
+    <value>Request Date</value>
+  </data>
+  <data name="RequestNo" xml:space="preserve">
+    <value>Request No</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="AR" xml:space="preserve">
+    <value>AR</value>
+  </data>
+  <data name="EN" xml:space="preserve">
+    <value>EN</value>
+  </data>
+  <data name="ActionHistory" xml:space="preserve">
+    <value>Action History</value>
+  </data>
+  <data name="ApprovedApp" xml:space="preserve">
+    <value>Approved</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="CancelledApp" xml:space="preserve">
+    <value>Cancelled</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="FromDate" xml:space="preserve">
+    <value>From Date</value>
+  </data>
+  <data name="FromTime" xml:space="preserve">
+    <value>From Time</value>
+  </data>
+  <data name="Inbox" xml:space="preserve">
+    <value>Inbox</value>
+  </data>
+  <data name="MeetingReason" xml:space="preserve">
+    <value>Meeting Subject</value>
+  </data>
+  <data name="NewApp" xml:space="preserve">
+    <value>New Application</value>
+  </data>
+  <data name="PendingApp" xml:space="preserve">
+    <value>Pending Approval</value>
+  </data>
+  <data name="RejectedApp" xml:space="preserve">
+    <value>Rejected</value>
+  </data>
+  <data name="ToDate" xml:space="preserve">
+    <value>To Date</value>
+  </data>
+  <data name="ToTime" xml:space="preserve">
+    <value>To Time</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>View</value>
+  </data>
+  <data name="VisitNo" xml:space="preserve">
+    <value>Visit No</value>
+  </data>
+  <data name="Visitors" xml:space="preserve">
+    <value>Visitors</value>
+  </data>
+  <data name="DocumentExpiryDate" xml:space="preserve">
+    <value>Document expiry date</value>
+  </data>
+  <data name="DocumentNo" xml:space="preserve">
+    <value>Document No</value>
+  </data>
+  <data name="DocumentType" xml:space="preserve">
+    <value>Document type</value>
+  </data>
+  <data name="MobileNo" xml:space="preserve">
+    <value>Mobile No</value>
+  </data>
+  <data name="Nationality" xml:space="preserve">
+    <value>Nationality</value>
+  </data>
+  <data name="ReadEida" xml:space="preserve">
+    <value>Read EIDA</value>
+  </data>
+  <data name="ReadMoi" xml:space="preserve">
+    <value>Read MOI</value>
+  </data>
+  <data name="ReadPassport" xml:space="preserve">
+    <value>Read Passport</value>
+  </data>
+  <data name="ArabicName" xml:space="preserve">
+    <value>Arabic name</value>
+  </data>
+  <data name="EnglishName" xml:space="preserve">
+    <value>English name</value>
+  </data>
+  <data name="rfCompanyGroup" xml:space="preserve">
+    <value>Select company group</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="UserID" xml:space="preserve">
+    <value>User ID</value>
+  </data>
+  <data name="ApprovalGroup" xml:space="preserve">
+    <value>Approval Group</value>
+  </data>
+  <data name="PageCulture" xml:space="preserve">
+    <value>english</value>
+  </data>
+  <data name="UserPin" xml:space="preserve">
+    <value>User Pin</value>
+  </data>
+  <data name="PrivilagesGroups" xml:space="preserve">
+    <value>Privilages Groups</value>
+  </data>
+  <data name="UserType" xml:space="preserve">
+    <value>User Type</value>
+  </data>
+  <data name="AccessControlIntegration" xml:space="preserve">
+    <value>Access Control Integration</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="ASC" xml:space="preserve">
+    <value>ASC</value>
+  </data>
+  <data name="Brows" xml:space="preserve">
+    <value>Brows</value>
+  </data>
+  <data name="BuildingDetails" xml:space="preserve">
+    <value>BuildingDetails</value>
+  </data>
+  <data name="CEOVIPParking" xml:space="preserve">
+    <value>CEO Vip Parking</value>
+  </data>
+  <data name="DashboardCheckOut" xml:space="preserve">
+    <value>Dashboard Check-Out</value>
+  </data>
+  <data name="DESC" xml:space="preserve">
+    <value>DESC</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="ExecutiveVisitorsService" xml:space="preserve">
+    <value>Executive Visitors Service</value>
+  </data>
+  <data name="Extension" xml:space="preserve">
+    <value>Extension</value>
+  </data>
+  <data name="First" xml:space="preserve">
+    <value>First</value>
+  </data>
+  <data name="FullDay" xml:space="preserve">
+    <value>Full Day</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>Full Name</value>
+  </data>
+  <data name="GateInformation" xml:space="preserve">
+    <value>Gate Information</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>Last</value>
+  </data>
+  <data name="MeetingRooms" xml:space="preserve">
+    <value>Meeting Rooms</value>
+  </data>
+  <data name="MultiVisit" xml:space="preserve">
+    <value>Multi Visit</value>
+  </data>
+  <data name="Notes" xml:space="preserve">
+    <value>Notes</value>
+  </data>
+  <data name="PrintVisitorCard" xml:space="preserve">
+    <value>Print Visitor Card</value>
+  </data>
+  <data name="RbsIntegration" xml:space="preserve">
+    <value>RBS Integration</value>
+  </data>
+  <data name="RequestActions" xml:space="preserve">
+    <value>Request Actions</value>
+  </data>
+  <data name="RequestHistory" xml:space="preserve">
+    <value>Request History</value>
+  </data>
+  <data name="rfArabicName" xml:space="preserve">
+    <value>Insert arabic name</value>
+  </data>
+  <data name="rfEnglishName" xml:space="preserve">
+    <value>Insert english name</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Submit</value>
+  </data>
+  <data name="UseBuildingAccessCards" xml:space="preserve">
+    <value>Use Building Access Cards</value>
+  </data>
+  <data name="VIPParking" xml:space="preserve">
+    <value>VIP Parking</value>
+  </data>
+  <data name="VisitorsService" xml:space="preserve">
+    <value>Visitors Service</value>
+  </data>
+  <data name="WifiIntegration" xml:space="preserve">
+    <value>Wifi Integration</value>
+  </data>
+  <data name="WithContract" xml:space="preserve">
+    <value>With Contract</value>
+  </data>
+  <data name="WithoutContract" xml:space="preserve">
+    <value>Without Contract</value>
+  </data>
+  <data name="AccessCardNo" xml:space="preserve">
+    <value>Access Card No</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Add New</value>
+  </data>
+  <data name="CardNo" xml:space="preserve">
+    <value>Card No</value>
+  </data>
+  <data name="DOB" xml:space="preserve">
+    <value>DOB</value>
+  </data>
+  <data name="ExpiryDate" xml:space="preserve">
+    <value>Expiry Date</value>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>Gender</value>
+  </data>
+  <data name="IssueDate" xml:space="preserve">
+    <value>Issue Date</value>
+  </data>
+  <data name="Photo" xml:space="preserve">
+    <value>Photo</value>
+  </data>
+  <data name="Receptionist" xml:space="preserve">
+    <value>Receptionist</value>
+  </data>
+  <data name="ResidencyNo" xml:space="preserve">
+    <value>Residency No</value>
+  </data>
+  <data name="rfAccessCardNo" xml:space="preserve">
+    <value>Insert access card number</value>
+  </data>
+  <data name="rfDocNo" xml:space="preserve">
+    <value>Insert document number</value>
+  </data>
+  <data name="rfDocType" xml:space="preserve">
+    <value>Select document type</value>
+  </data>
+  <data name="rfEmail" xml:space="preserve">
+    <value>Insert email</value>
+  </data>
+  <data name="rfExpiryDate" xml:space="preserve">
+    <value>Insert expiry date</value>
+  </data>
+  <data name="rfMobileNo" xml:space="preserve">
+    <value>Insert mobile number</value>
+  </data>
+  <data name="rfNationality" xml:space="preserve">
+    <value>Select Nationality</value>
+  </data>
+  <data name="EVS" xml:space="preserve">
+    <value>Executive Visitors Service</value>
+  </data>
+  <data name="FocalPoint-EVS" xml:space="preserve">
+    <value>Focal Point - EVS</value>
+  </data>
+  <data name="FocalPoint-VS" xml:space="preserve">
+    <value>Focal Point - VS</value>
+  </data>
+  <data name="Secretary" xml:space="preserve">
+    <value>Secretary</value>
+  </data>
+  <data name="VS" xml:space="preserve">
+    <value>VS</value>
+  </data>
+  <data name="Attachments" xml:space="preserve">
+    <value>Attachments</value>
+  </data>
+  <data name="BuildingLogo" xml:space="preserve">
+    <value>Building Logo</value>
+  </data>
+  <data name="CEO-ParkingEmail" xml:space="preserve">
+    <value>CEO- Parking Email</value>
+  </data>
+  <data name="CEO-VIPParking" xml:space="preserve">
+    <value>CEO- VIP Parking</value>
+  </data>
+  <data name="ControlCenterEmail" xml:space="preserve">
+    <value>Control Center Email</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Download</value>
+  </data>
+  <data name="DressCode" xml:space="preserve">
+    <value>Dress Code</value>
+  </data>
+  <data name="EVSVisitType" xml:space="preserve">
+    <value>EVS Visit Type</value>
+  </data>
+  <data name="FooterImage" xml:space="preserve">
+    <value>Footer Image</value>
+  </data>
+  <data name="GoogleImage" xml:space="preserve">
+    <value>Google Image</value>
+  </data>
+  <data name="HeaderImage" xml:space="preserve">
+    <value>Header Image</value>
+  </data>
+  <data name="VIPParkingEmail" xml:space="preserve">
+    <value>VIP Parking Email</value>
+  </data>
+  <data name="VIPSettings" xml:space="preserve">
+    <value>VIP Settings</value>
+  </data>
+  <data name="VIPVisitPolicy" xml:space="preserve">
+    <value>VIP Visit Policy</value>
+  </data>
+  <data name="VSVisitType" xml:space="preserve">
+    <value>VS Visit Type</value>
+  </data>
+  <data name="WalletLockScreen" xml:space="preserve">
+    <value>Wallet Lock Screen</value>
+  </data>
+  <data name="WalletLogo" xml:space="preserve">
+    <value>Wallet Logo</value>
+  </data>
+  <data name="rfCompanyName" xml:space="preserve">
+    <value>Insert company name</value>
+  </data>
+  <data name="SequenceNumber" xml:space="preserve">
+    <value>Sequence Number</value>
+  </data>
+  <data name="GroupName" xml:space="preserve">
+    <value>Group Name</value>
+  </data>
+  <data name="NotActive" xml:space="preserve">
+    <value>Not Active</value>
+  </data>
+  <data name="CheckInTime" xml:space="preserve">
+    <value>Check In Time</value>
+  </data>
+  <data name="CheckOutTime" xml:space="preserve">
+    <value>Check Out Time</value>
+  </data>
+  <data name="TemplateDownload" xml:space="preserve">
+    <value>Template Download</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Location</value>
+  </data>
+  <data name="CheckInVisitors" xml:space="preserve">
+    <value>CheckIn Visitors</value>
+  </data>
+  <data name="CheckOutVisitors" xml:space="preserve">
+    <value>CheckOut Visitors</value>
+  </data>
+  <data name="ExpectedVisitors" xml:space="preserve">
+    <value>Expected Visitors</value>
+  </data>
+  <data name="TotalVisitors" xml:space="preserve">
+    <value>Total Visitors</value>
+  </data>
+  <data name="rfBuilding" xml:space="preserve">
+    <value>Select Building</value>
+  </data>
+  <data name="rfFloor" xml:space="preserve">
+    <value>Select Floor</value>
+  </data>
+  <data name="DayName" xml:space="preserve">
+    <value>Day Name</value>
+  </data>
+  <data name="Female" xml:space="preserve">
+    <value>Female</value>
+  </data>
+  <data name="Male" xml:space="preserve">
+    <value>Male</value>
+  </data>
+  <data name="MoiIntegration" xml:space="preserve">
+    <value>Moi Integration</value>
+  </data>
+  <data name="QR" xml:space="preserve">
+    <value>QR Code</value>
+  </data>
+  <data name="TransactionSource" xml:space="preserve">
+    <value>Transaction Source</value>
+  </data>
+  <data name="VisitorTransaction" xml:space="preserve">
+    <value>Visitor Transaction</value>
+  </data>
+  <data name="SendNotifications" xml:space="preserve">
+    <value>Send Notifications</value>
+  </data>
+  <data name="ControlCenter" xml:space="preserve">
+    <value>Control Center</value>
+  </data>
+  <data name="CheckHostStatus" xml:space="preserve">
+    <value>Host Status</value>
+  </data>
+  <data name="SecurityEmail" xml:space="preserve">
+    <value>Security Email</value>
+  </data>
+  <data name="Security" xml:space="preserve">
+    <value>Security</value>
+  </data>
+  <data name="Vip" xml:space="preserve">
+    <value>VIP</value>
+  </data>
+  <data name="Emirates" xml:space="preserve">
+    <value>Emirates</value>
+  </data>
+  <data name="rfEmirates" xml:space="preserve">
+    <value>Select Emirates</value>
+  </data>
+  <data name="ActionTime" xml:space="preserve">
+    <value>Action Time</value>
+  </data>
+  <data name="VisitType" xml:space="preserve">
+    <value>Visit Type</value>
+  </data>
+  <data name="lblFocalPointInfo" xml:space="preserve">
+    <value>Focal Point</value>
+  </data>
+  <data name="Maximum100Characters" xml:space="preserve">
+    <value>Maximum 100 Characters</value>
+  </data>
+  <data name="IsPermanent" xml:space="preserve">
+    <value>Is Permanent</value>
+  </data>
+  <data name="lblAvilableFields" xml:space="preserve">
+    <value>Avilable Fields</value>
+  </data>
+  <data name="lblBuildConditions" xml:space="preserve">
+    <value>Build Conditions</value>
+  </data>
+  <data name="lblEnterValue" xml:space="preserve">
+    <value>Enter Value</value>
+  </data>
+  <data name="lblSearchTools" xml:space="preserve">
+    <value>Search Tools</value>
+  </data>
+  <data name="lblSelectDataSource" xml:space="preserve">
+    <value>Select Data Source:</value>
+  </data>
+  <data name="lblSelectedFields" xml:space="preserve">
+    <value>Selected Fields</value>
+  </data>
+  <data name="lblSelectField" xml:space="preserve">
+    <value>Select Field</value>
+  </data>
+  <data name="lblSELECTFIELDSTODISPLAY" xml:space="preserve">
+    <value>Select Fields to display</value>
+  </data>
+  <data name="lblSelectFieldsToSort" xml:space="preserve">
+    <value>Select Fields To Sort</value>
+  </data>
+  <data name="lblSelectOperator" xml:space="preserve">
+    <value>Select Operator</value>
+  </data>
+  <data name="KIOSK" xml:space="preserve">
+    <value>KIOSK</value>
+  </data>
+  <data name="SpUserDocuments" xml:space="preserve">
+    <value>User Documents</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="CheckOutRejected" xml:space="preserve">
+    <value>Rejected</value>
+  </data>
+  <data name="FaceVerificationFailed" xml:space="preserve">
+    <value>Face Verification Failed</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="PendingApproval" xml:space="preserve">
+    <value>Pending Approval</value>
+  </data>
+  <data name="ApproveApp" xml:space="preserve">
+    <value>Approve</value>
+  </data>
+  <data name="CheckIn" xml:space="preserve">
+    <value>Check-In</value>
+  </data>
+  <data name="CheckOut" xml:space="preserve">
+    <value>Check-Out</value>
+  </data>
+  <data name="IsEvs" xml:space="preserve">
+    <value>Is Evs</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="rfMeetingReason" xml:space="preserve">
+    <value>Select Meeting Subject</value>
+  </data>
+  <data name="rfVisitStartDate" xml:space="preserve">
+    <value>Select Visit Start Date</value>
+  </data>
+</root>

@@ -1,0 +1,196 @@
+﻿<%--
+Default skin template. The following skins are provided as examples only.
+
+1. Named control skin. The SkinId should be uniquely defined because
+   duplicate SkinId's per control type are not allowed in the same theme.
+
+<asp:GridView runat="server" SkinId="gridviewSkin" BackColor="White" >
+   <AlternatingRowStyle BackColor="Blue" />
+</asp:GridView>
+
+2. Default skin. The SkinId is not defined. Only one default 
+   control skin per control type is allowed in the same theme.
+
+<asp:Image runat="server" ImageUrl="~/images/image1.jpg" />
+--%>
+ <asp:LinkButton SkinID="LinkBNutton" CssClass="btn btn-default btn-sml btn-sv" runat="server"></asp:LinkButton>
+
+
+<asp:Label runat="server" CssClass="SVlabel"></asp:Label>
+<asp:Label  runat="server" SkinID="mandatory" CssClass="mandatory" ></asp:Label>
+<asp:Label  runat="server" SkinID="inline-1" CssClass="inline-1" ></asp:Label>
+<asp:Label runat="server" CssClass="headingStatus" SkinID="headingStatus"></asp:Label>
+<asp:Label runat="server" CssClass="Version" SkinID="Version"></asp:Label>
+<asp:Label runat="server" SkinID="Arabic" CssClass="SVlabel arabic-txt"></asp:Label>
+<asp:Label runat="server" SkinID="help" CssClass="help"></asp:Label>
+<asp:Label runat="server" SkinID="help1" CssClass="help1"></asp:Label>
+<asp:Label runat="server" SkinID="error" CssClass="errol-lbl"></asp:Label>
+<asp:Label runat="server" SkinID="success" CssClass="sucess-lbl"></asp:Label>
+<asp:Label runat="server" SkinID="info" CssClass="info-lbl"></asp:Label>
+<asp:Label runat="server" SkinID="bold" CssClass="SVlabel  bold"></asp:Label>
+<asp:Label runat="server" SkinID="modal-body-SVlabel" CssClass="modal-body-SVlabel"></asp:Label>
+<asp:Label  runat="server" SkinID="Todaytxt" CssClass="todaytxt" ></asp:Label>
+<asp:Label  runat="server" SkinID="inline" CssClass="inline" ></asp:Label>
+<asp:Label  runat="server" SkinID="inline-calender" CssClass="inline-calender" ></asp:Label>
+<asp:Label  runat="server" SkinID="inline1" CssClass="inline1" ></asp:Label>
+<asp:Label  runat="server" SkinID="inline-block" CssClass="inline-block" ></asp:Label>
+<asp:Label  runat="server" SkinID="versiontxt" CssClass="versiontxt" ></asp:Label>
+<asp:Label runat="server" CssClass="empty-label" SkinID="empty-label" >&nbsp;</asp:Label>
+<asp:Label runat="server" CssClass="overtext" SkinID="overtext"  ></asp:Label>
+<asp:Label runat="server" CssClass="red-plate" SkinID="red-plate"  ></asp:Label>
+<asp:Label runat="server" CssClass="gray-plate" SkinID="gray-plate"  ></asp:Label>
+<asp:Label runat="server" CssClass="blue-plate" SkinID="blue-plate"  ></asp:Label>
+<asp:Label runat="server" CssClass="green-plate" SkinID="green-plate"  ></asp:Label>
+<asp:Label runat="server" CssClass="userlabel" SkinID="userlabel"  ></asp:Label> 
+<asp:Label runat="server" CssClass="hightlitelabel" SkinID="hightlitelabel"></asp:Label>
+<asp:Label runat="server" CssClass="printout-truncate SVlabel" SkinID="Truncate"></asp:Label>
+<asp:Label runat="server" SkinID="PrintCard"></asp:Label>
+<asp:Label runat="server" SkinID="Normal"></asp:Label>
+
+<telerik:RadComboBox runat="server"   CssClass="ui-select dipblock" RenderMode="Native"></telerik:RadComboBox>
+
+<telerik:RadComboBox runat="server" SkinID="RadcomboChkbox" CssClass="RadcomboChkbox"></telerik:RadComboBox>
+<asp:TextBox runat="server" CssClass="form-control"></asp:TextBox>
+<asp:TextBox runat="server" CssClass="form-control Datebox" SkinID="Datebox"></asp:TextBox>
+
+
+
+
+
+
+
+<asp:TextBox runat="server" SkinID="gvTbox" CssClass="gvTbox"></asp:TextBox>
+<asp:TextBox runat="server" SkinID="Arabic" CssClass="form-control arabic-txt"></asp:TextBox>
+<asp:Button  runat="server" CssClass="btn btn-sml" />
+<asp:Button  runat="server" SkinID="btn-md"  CssClass="btn btn-default btn-sml" />
+<asp:Button  runat="server" SkinID="horz-btn"  CssClass="btn btn-default horz-btn" />
+<asp:Button  runat="server" SkinID="Delete" CssClass="btn btn-default btn-sml Bt-Delete" />
+<asp:Button  runat="server" SkinID="Clear" CssClass="btn btn-default btn-sml Bt-Clear" />
+<asp:Button  runat="server" SkinID="Read" CssClass="btn btn-default btn-sml Bt-Read" />
+<asp:Button  runat="server" SkinID="add"   CssClass="btn btn-default btn-sml Bt-Add" />
+<asp:Button  runat="server" SkinID="Close"   CssClass="btn btn-default btn-sml Bt-Close" />
+<asp:Button  runat="server" SkinID="Finish" CssClass="btn btn-default btn-sml Bt-Finish" />
+<asp:Button  runat="server" SkinID="Select" CssClass="btn btn-default btn-sml Bt-Select" />
+<asp:Button  runat="server" SkinID="Save" CssClass="btn btn-default btn-sml Bt-Save" />
+<asp:Button  runat="server"  SkinID="Upadate" CssClass="btn btn-default btn-sml Bt-Upadate" />
+<asp:Button  runat="server"  SkinID="Blacklist" CssClass="btn btn-default btn-sml Bt-Blacklist" />
+<asp:Button  runat="server"  SkinID="Reject" CssClass="btn btn-default btn-sml Bt-Reject" />
+<asp:Button  runat="server"  SkinID="Refresh" CssClass="btn btn-default btn-sml Bt-Refresh" />
+<asp:Button  runat="server"  SkinID="Show" CssClass="btn btn-default btn-sml Bt-Show" />
+<asp:Button  runat="server"  SkinID="Checkout" CssClass="btn btn-default btn-sml Bt-Checkout" />
+<asp:Button  runat="server"  SkinID="model-print" CssClass="btn btn-default btn-sml Bt-model-print" />
+<asp:Button  runat="server"  SkinID="model-close" CssClass="btn btn-default btn-sml Bt-model-close" />
+
+<asp:Button  runat="server"  SkinID="Create" CssClass="btn btn-default btn-sml Bt-create" />
+<asp:Button  runat="server"  SkinID="Savedraft" CssClass="btn btn-default btn-sml Bt-savedraft" />
+<asp:Button  runat="server"  SkinID="Submit" CssClass="btn btn-default btn-sml Bt-submit" />
+<asp:Button  runat="server"  SkinID="Approval" CssClass="btn btn-default btn-sml Bt-approval" />
+
+
+<asp:FileUpload CssClass="SvfileUp"  runat="server" />
+
+
+<asp:Button SkinID="Search" CssClass="btn btn-default btn-sml searchButton" runat="server" ></asp:Button>
+<asp:DropDownList runat="server"  CssClass="ui-select ui-select-asp">
+  
+</asp:DropDownList>
+
+
+
+
+<telerik:RadMenu SkinID="homeButton"  CssClass="home_bt_rad homeButton" runat="server">
+</telerik:RadMenu>
+
+<telerik:RadDatePicker CssClass="SvCalendar" runat="server" >
+</telerik:RadDatePicker>
+
+<telerik:RadTabStrip CssClass="SvTelTab" runat="server">
+               
+</telerik:RadTabStrip>
+ 
+
+
+
+
+<asp:RequiredFieldValidator CssClass="RequiredFieldValidator" runat="server"></asp:RequiredFieldValidator>
+
+<asp:CompareValidator runat="server" CssClass="RequiredFieldValidator "></asp:CompareValidator>
+ <asp:CompareValidator  runat="server" CssClass="RequiredFieldValidatornew1" skinid="RequiredFieldValidatornew1" />
+
+
+
+ <asp:Wizard runat="server" width="100%">
+</asp:Wizard>
+
+<telerik:RadAsyncUpload CssClass="SvUpload" runat="server" />
+
+
+
+<asp:GridView  runat="server" CssClass="gridview table table-striped table-bordered">
+<AlternatingRowStyle CssClass="AltRowStyle"></AlternatingRowStyle>             
+<HeaderStyle CssClass="HeaderStyle"></HeaderStyle>
+<PagerStyle CssClass="PagerStyle"   ></PagerStyle>
+<RowStyle CssClass="RowStyle"></RowStyle>
+</asp:GridView>
+
+
+ <asp:RadioButtonList runat="server" RepeatDirection="Horizontal" CssClass="ui-radio">
+ </asp:RadioButtonList>
+
+<asp:CheckBox CssClass="ui-checkbox" runat="server" />
+
+
+<telerik:RadEditor  CssClass="ui-TelericRadEditor" runat="server">
+
+</telerik:RadEditor>
+
+
+ <asp:Panel SkinID="upg" runat="server" CssClass="upg">
+                      
+ </asp:Panel>
+
+  <telerik:RadNumericTextBox  CssClass="RadNumericTextBox" runat="server" > 
+       <NumberFormat  /> 
+  </telerik:RadNumericTextBox>
+    
+<Telerik:RadTimePicker  runat="server" CssClass="RadclockTextBox">
+                                                                
+                                                            </Telerik:RadTimePicker>  
+
+
+
+
+<asp:CheckBoxList CssClass="ui-checkbox checklist" skinid="ui-checkbox" runat="server" />
+
+
+    <telerik:radgrid runat="server"  EnableEmbeddedSkins="false" CssClass="SVRadGrid_Default">
+    </telerik:radgrid>
+
+
+  <asp:Chart runat="server"  CssClass="SvChart" Width="1024px" >
+        
+   
+    </asp:Chart>
+
+
+
+
+  <ajaxToolkit:tabcontainer CssClass="SvAjaxTabStyle" runat="server" >
+    </ajaxToolkit:tabcontainer>
+
+
+    <ajaxToolkit:ValidatorCalloutExtender CssClass="SVvalidator" runat="server"
+         WarningIconImageUrl="../../assets/img/warning.png"
+        CloseImageUrl="../../assets/img/close-red.png">
+    </ajaxToolkit:ValidatorCalloutExtender>
+
+    <ajaxToolkit:CalendarExtender runat="server"  Enabled="True"  CssClass="AjaxCalendar"/>
+                   
+
+    <ajaxToolkit:ModalPopupExtender runat="server" BackgroundCssClass="modalBackground" DropShadow="true" />
+
+
+  <ajaxToolkit:AsyncFileUpload CssClass="Svupload" SkinId="Svupload" runat="server" >
+    </ajaxToolkit:AsyncFileUpload>
+
+

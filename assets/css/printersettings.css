@@ -1,0 +1,114 @@
+﻿
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: ADNOC Sans !important;
+    color: #333;
+    background: #fff;
+    height: 6cm;
+}
+.cardwrapper {
+    margin: 0px ;
+    padding: 0 !important;
+    width: 100%;
+    
+    overflow: hidden;
+    border-radius: 5px;
+    background: #fff;
+    font-family: ADNOC Sans !important;
+  
+    /*shadow effect need to remove
+    box-shadow: #c8c8c8 0px 1px 15px 5px;*/
+}
+
+    .cardwrapper .header {
+        height: 0.7cm;
+        display: block;
+        background: #fff;
+        border: 0;
+        box-shadow: none;
+    }
+
+    .cardwrapper .logo {
+        height: 2cm;
+        text-align: center;
+        display: block;
+        margin: 0px auto;
+    }
+
+        .cardwrapper .logo img {
+            height: 100%;
+        }
+
+.clear {
+    clear: both;
+}
+
+.space {
+    height: 10px;
+}
+
+.cardwrapper table {
+    font-size: 7.5pt;
+}
+
+    .cardwrapper table tr td {
+        vertical-align: top;
+        padding: 1px 2px;
+    }
+
+.letterbold {
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+td.bar-no .SVlabel {
+    font-weight: 600;
+    font-size: 10pt !important;
+    margin: 10px auto 0px auto;
+    text-align: center;
+    color: #000 !important;
+}
+
+.barcode {
+    height: 1.8cm;
+    text-align: center;
+}
+
+    .barcode img {
+        height: 100%;
+    }
+
+.border-top {
+    border-top: 1px solid #000;
+}
+
+.company_name .SVlabel {
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    width: 135px;
+    overflow: hidden;
+    display: block;
+}
+
+.cardwrapper .SVlabel {
+    text-align: left;
+    display: inline-block;
+    margin-bottom: 0;
+    margin-top: 0;
+    font-weight: 600;
+    font-family: ADNOC Sans !important;
+    font-size: inherit !important;
+}
+ 
+.cardwrapper label {
+    display: inline-block;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+.text-left {
+text-align:left;
+}

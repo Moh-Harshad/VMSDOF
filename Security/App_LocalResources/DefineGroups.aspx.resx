@@ -1,0 +1,579 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BCardNo.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BCardNo.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BCardNo.HeaderText" xml:space="preserve">
+    <value>Card No</value>
+  </data>
+  <data name="BCounttry.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BCounttry.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BCounttry.HeaderText" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="BEmbassy.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BEmbassy.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BEmbassy.HeaderText" xml:space="preserve">
+    <value>Embassy</value>
+  </data>
+  <data name="BFullName.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BFullName.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BFullName.HeaderText" xml:space="preserve">
+    <value>User full name</value>
+  </data>
+  <data name="BGroupName.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BGroupName.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BGroupName.HeaderText" xml:space="preserve">
+    <value>User group</value>
+  </data>
+  <data name="BoundFieldResource1.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource1.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BoundFieldResource1.HeaderText" xml:space="preserve">
+    <value>Group arabic name</value>
+  </data>
+  <data name="btnClearResource1.Text" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="btnClearResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnCreate.Text" xml:space="preserve">
+    <value>Create</value>
+  </data>
+  <data name="btnCreate.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnDeleteResource1.Text" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="btnDeleteResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSaveResource1.Text" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="btnSaveResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSearch.Text" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="BUserEmail.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BUserEmail.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BUserEmail.HeaderText" xml:space="preserve">
+    <value>E-Mail Id</value>
+  </data>
+  <data name="BUserName.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BUserName.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BUserName.HeaderText" xml:space="preserve">
+    <value>UserId</value>
+  </data>
+  <data name="BUserStatus.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BUserStatus.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BUserStatus.HeaderText" xml:space="preserve">
+    <value>User status</value>
+  </data>
+  <data name="BUserType.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BUserType.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BUserType.HeaderText" xml:space="preserve">
+    <value>User type</value>
+  </data>
+  <data name="chkGroupResource1.Text" xml:space="preserve">
+    <value>&amp;nbsp;</value>
+  </data>
+  <data name="chkGroupResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="chkListPermessionsApprove.Text" xml:space="preserve">
+    <value>Allow approve</value>
+  </data>
+  <data name="chkListPermessionsApprove.Value" xml:space="preserve">
+    <value>Approve</value>
+  </data>
+  <data name="chkListPermessionsDelete.Text" xml:space="preserve">
+    <value>Allow delete</value>
+  </data>
+  <data name="chkListPermessionsDelete.Value" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="chkListPermessionsPrint.Text" xml:space="preserve">
+    <value>Allow print</value>
+  </data>
+  <data name="chkListPermessionsPrint.Value" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="chkListPermessionsResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="chkListPermessionsSave.Text" xml:space="preserve">
+    <value>Allow save (Add/Edit)</value>
+  </data>
+  <data name="chkListPermessionsSave.Value" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="ddlCompaniesResource1.DefaultItem.AccessKey" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlCompaniesResource1.DefaultItem.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlCompaniesResource1.DefaultItem.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlCompaniesResource1.DefaultItem.Value" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlCompaniesResource1.EmptyMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlCompaniesResource1.LoadingMessage" xml:space="preserve">
+    <value>Loading...</value>
+  </data>
+  <data name="ddlCompaniesResource1.Localization.AllItemsCheckedString" xml:space="preserve">
+    <value>All items checked</value>
+  </data>
+  <data name="ddlCompaniesResource1.Localization.CheckAllString" xml:space="preserve">
+    <value>Check All</value>
+  </data>
+  <data name="ddlCompaniesResource1.Localization.ItemsCheckedString" xml:space="preserve">
+    <value>items checked</value>
+  </data>
+  <data name="ddlCompaniesResource1.Localization.NoMatches" xml:space="preserve">
+    <value>No matches</value>
+  </data>
+  <data name="ddlCompaniesResource1.Localization.ShowMoreFormatString" xml:space="preserve">
+    <value>Items &lt;b&gt;1&lt;/b&gt;-&lt;b&gt;{0}&lt;/b&gt; out of &lt;b&gt;{1}&lt;/b&gt;</value>
+  </data>
+  <data name="ddlCompaniesResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlGroupTypeResource1.DefaultItem.AccessKey" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlGroupTypeResource1.DefaultItem.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlGroupTypeResource1.DefaultItem.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlGroupTypeResource1.DefaultItem.Value" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlGroupTypeResource1.EmptyMessage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlGroupTypeResource1.LoadingMessage" xml:space="preserve">
+    <value>Loading...</value>
+  </data>
+  <data name="ddlGroupTypeResource1.Localization.AllItemsCheckedString" xml:space="preserve">
+    <value>All items checked</value>
+  </data>
+  <data name="ddlGroupTypeResource1.Localization.CheckAllString" xml:space="preserve">
+    <value>Check All</value>
+  </data>
+  <data name="ddlGroupTypeResource1.Localization.ItemsCheckedString" xml:space="preserve">
+    <value>items checked</value>
+  </data>
+  <data name="ddlGroupTypeResource1.Localization.NoMatches" xml:space="preserve">
+    <value>No matches</value>
+  </data>
+  <data name="ddlGroupTypeResource1.Localization.ShowMoreFormatString" xml:space="preserve">
+    <value>Items &lt;b&gt;1&lt;/b&gt;-&lt;b&gt;{0}&lt;/b&gt; out of &lt;b&gt;{1}&lt;/b&gt;</value>
+  </data>
+  <data name="ddlGroupTypeResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlUserTypeAdmin.AccessKey" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlUserTypeAdmin.Text" xml:space="preserve">
+    <value>Admin</value>
+  </data>
+  <data name="ddlUserTypeAdmin.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlUserTypeAdmin.Value" xml:space="preserve">
+    <value>Admin</value>
+  </data>
+  <data name="ddlUserTypeEmployee.AccessKey" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlUserTypeEmployee.Text" xml:space="preserve">
+    <value>Employee</value>
+  </data>
+  <data name="ddlUserTypeEmployee.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlUserTypeEmployee.Value" xml:space="preserve">
+    <value>EMP</value>
+  </data>
+  <data name="ddlUserTypeOther.AccessKey" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlUserTypeOther.Text" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="ddlUserTypeOther.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlUserTypeOther.Value" xml:space="preserve">
+    <value>O</value>
+  </data>
+  <data name="ddlUserTypeSelectOne.AccessKey" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlUserTypeSelectOne.Text" xml:space="preserve">
+    <value>-- Select One --</value>
+  </data>
+  <data name="ddlUserTypeSelectOne.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlUserTypeSelectOne.Value" xml:space="preserve">
+    <value>-1</value>
+  </data>
+  <data name="ddlUserTypeSuper.AccessKey" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlUserTypeSuper.Text" xml:space="preserve">
+    <value>Supervisor</value>
+  </data>
+  <data name="ddlUserTypeSuper.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ddlUserTypeSuper.Value" xml:space="preserve">
+    <value>SUP</value>
+  </data>
+  <data name="grdUserNameResourse1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="grdUserNameResourse1.EmptyDataText" xml:space="preserve">
+    <value>No users available for current user group</value>
+  </data>
+  <data name="grdUserNameResourse1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="gvGroupsResource1.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="gvGroupsResource1.EmptyDataText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="gvGroupsResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblDefinePermmissionResource1.Text" xml:space="preserve">
+    <value>Define permission</value>
+  </data>
+  <data name="lblDefinePermmissionResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblFilterType.Text" xml:space="preserve">
+    <value>Filter field</value>
+  </data>
+  <data name="lblGroupArNameResource1.Text" xml:space="preserve">
+    <value>Group arabic name</value>
+  </data>
+  <data name="lblGroupArNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblGroupEnNameResource1.Text" xml:space="preserve">
+    <value>Group english name</value>
+  </data>
+  <data name="lblGroupEnNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblGroupIDResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblIsActiveResource1.Text" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="lblIsActiveResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblPageSize.Text" xml:space="preserve">
+    <value>Page size</value>
+  </data>
+  <data name="lblUType.Text" xml:space="preserve">
+    <value>Permission(User type privilages)</value>
+  </data>
+  <data name="lblUType1.Text" xml:space="preserve">
+    <value>Permission(System privilages)</value>
+  </data>
+  <data name="lbrequiredtxt.text" xml:space="preserve">
+    <value>Required feilds *</value>
+  </data>
+  <data name="lnkGroupEnNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lnkViewUserResource1.Text" xml:space="preserve">
+    <value>View users</value>
+  </data>
+  <data name="MyHeader1Res.MyText" xml:space="preserve">
+    <value>Define Users Group</value>
+  </data>
+  <data name="PageResource1.Title" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlPermissionsResource1.GroupingText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="pnlPermissionsResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Resource1lblTotal.Text" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="TemplateFieldResource1.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource1.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource1.HeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource2.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource2.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource2.HeaderText" xml:space="preserve">
+    <value>Group english name</value>
+  </data>
+  <data name="TemplateFieldResource3.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource3.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldResource3.HeaderText" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="TemplateFieldViewResource.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldViewResource.HeaderText" xml:space="preserve">
+    <value>Permission's for user type</value>
+  </data>
+  <data name="TemplateFieldViewResource2.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldViewResource2.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldViewResource2.HeaderText" xml:space="preserve">
+    <value>Created users</value>
+  </data>
+  <data name="TemplateFieldViewResource3.FooterText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TemplateFieldViewResource3.HeaderText" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="TemplateFieldViewResource4.AccessibleHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtGroupArNameResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtGroupArNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtGroupEnNameResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtGroupEnNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="valReqArNameResource1.ErrorMessage" xml:space="preserve">
+    <value>Please enter group arabic name</value>
+  </data>
+  <data name="valReqArNameResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="valReqArNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="valReqEnNameResource1.ErrorMessage" xml:space="preserve">
+    <value>Please enter group english name</value>
+  </data>
+  <data name="valReqEnNameResource1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="valReqEnNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="valReqUpermission1.ErrorMessage" xml:space="preserve">
+    <value>Please select one user type privilage</value>
+  </data>
+  <data name="valReqUpermission1.Text" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="valSunRoleResource1.HeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="valSunRoleResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BUserPhone.HeaderText" xml:space="preserve">
+    <value>Phone</value>
+  </data>
+</root>

@@ -1,0 +1,157 @@
+﻿.navbar-default {
+    background-color: #fff !important;
+}
+.header {
+    background: #fff !important;     
+}
+.RadMenu_Default .rmRootGroup, .RadMenu_Default a.rmLink, .RadMenu_Default .rmGroup .rmText, .RadMenu_Default .rmVertical .rmText, .RadMenu_Default .rmLeftArrow, .RadMenu_Default .rmRightArrow, .RadMenu_Default .rmTopArrow, .RadMenu_Default .rmBottomArrow, .RadMenu_Default .rmIcon {
+    background-color: #fff !important;
+}
+
+.RadMenu_Default .rmGroup a.rmLink, .RadMenu_Default .rmGroup .rmText, .RadMenu_Default .rmGroup .rmItem a.rmDisabled, .RadMenu_Default .rmGroup .rmItem a.rmDisabled:hover, .RadMenu_Default .rmGroup .rmItem a.rmDisabled .rmText, .RadMenu_Default .rmGroup .rmItem a.rmDisabled:hover .rmText {
+    background: #fff !important;
+}
+
+.footer {
+    background: #fff !important;
+}
+
+.bg_panel {
+    background: #BAC1CB !important;
+}
+
+.voucher-count h3 .todaydate .SVlabel:nth-child(1) {
+    background: #222 !important;
+}
+
+.voucher-count h3 .todaydate .SVlabel:nth-child(2) {
+    background: #222 !important;
+}
+
+.userfullname .SVlabel {
+    color: #000 !important;
+}
+
+.well a {
+    color: #1859a9 !important;
+}
+
+.well {
+    background: #1859a9 !important;
+}
+
+    .well h4 .fa {
+        background: #0f3666 !important;
+    }
+
+.tick .ui-radio input[type="radio"] + span:before, .tick .ui-radio input[type="radio"] + label:before {
+    background: #fff !important;
+}
+
+button, html input[type="button"], input[type="reset"], input[type="submit"] {
+    background-color: #1859a9 !important;
+}
+
+.rmVertical .rmItem a:hover, .rmVertical .rmItem a:hover span {
+    background: #1859a9!important;
+}
+
+.gridview .HeaderStyle {
+    border-top: 3px solid #222 !important;
+}
+
+.nav-tabs > li > a:hover {
+    background-color: #1859a9 !important;
+}
+
+.heading_txt {
+    border-left: 3px solid #222 !important;
+    border-right: 3px solid #222 !important;
+}
+
+.SvAjaxTabStyle .ajax__tab_hover .ajax__tab_outer {
+    background-color: #1859a9 !important;
+}
+
+.btn-browse, .btn-browse:hover, .btn-browse:active, .btn-browse:focus {
+    background: #222 !important;
+}
+
+.userfullname1 .SVlabel {
+    color: #222 !important;
+}
+
+.RadMenu_Default, .RadMenu_Default a.rmLink {
+    color: #3e3e3e  !important;
+}
+
+    .RadMenu_Default a.rmExpanded, .RadMenu_Default a.rmExpanded {
+        background: rgba(0,0,0,0.08) !important;
+    }
+
+    .RadMenu_Default .rmRootLink:hover {
+        background: rgba(0,0,0,0.08) !important;
+    }
+
+    .RadMenu_Default .rmRootGroup .rmItem .rmRootLink {
+        border-left: 1px solid rgba(0,0,0,0.1) !important;
+    }
+
+    .RadMenu_Default .rmRootGroup .rmItem.rmLast .rmRootLink {
+        border-right: 1px solid rgba(0,0,0,0.1) !important;
+    }
+
+    .RadMenu_Default .rmRootGroup {
+        background-color: #fff !important;
+    }
+
+.bg-white {
+    background: #ececec !important;
+}
+
+body {
+    background: #fff !important;
+}
+
+.loginDetails .navbar-toggle {
+    background-color: #1946ba !important;
+    border: 0px;
+}
+
+/*.toggleico img {
+    -webkit-filter: invert(50%);
+    filter: invert(50%);
+}
+.RadMenu_Default ul.rmHorizontal .rmLeftImage {
+    -webkit-filter: grayscale(75%);    
+    -moz-filter: grayscale(75%);
+    -ms-filter: grayscale(75%);
+    -o-filter: grayscale(75%);    
+    filter: grayscale(75%);
+   
+}
+.navbar-right .dropdown a img {
+    -webkit-filter: grayscale(75%);
+    filter: grayscale(75%);
+}*/
+
+
+
+/*icons style icomoon*/
+
+/*icons style icomoon*/
+.toggleicomoons, .icon-pen, .icon-profile , .icon-settings {
+    color:#3e3e3e !important;
+}
+
+.RadMenu_Default-bg {
+    
+    background-color: #fff!important;
+    
+}
+
+.logocenter .SVlabel
+    {
+    color: #222 !important;
+  
+    }

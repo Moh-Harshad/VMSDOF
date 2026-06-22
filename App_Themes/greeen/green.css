@@ -1,0 +1,61 @@
+﻿.navbar-default {
+    background-color: #119647 !important;
+}
+.RadMenu_Default .rmRootGroup, .RadMenu_Default a.rmLink, .RadMenu_Default .rmGroup .rmText, .RadMenu_Default .rmVertical .rmText, .RadMenu_Default .rmLeftArrow, .RadMenu_Default .rmRightArrow, .RadMenu_Default .rmTopArrow, .RadMenu_Default .rmBottomArrow, .RadMenu_Default .rmIcon {
+ background-color: #119647 !important;
+}
+.RadMenu_Default .rmGroup a.rmLink, .RadMenu_Default .rmGroup .rmText, .RadMenu_Default .rmGroup .rmItem a.rmDisabled, .RadMenu_Default .rmGroup .rmItem a.rmDisabled:hover, .RadMenu_Default .rmGroup .rmItem a.rmDisabled .rmText, .RadMenu_Default .rmGroup .rmItem a.rmDisabled:hover .rmText {
+    background: #fff !important;
+}
+.footer {
+    background: #00754a !important;
+}
+.bg_panel {
+background: #119647 !important;
+}
+.voucher-count h3 .todaydate .SVlabel:nth-child(1) {
+        background: #00754a !important;
+}
+.voucher-count h3 .todaydate .SVlabel:nth-child(2) {
+      background: #00754a !important;
+}
+.userfullname .SVlabel {
+    color: #119647 !important;
+}
+.well a {
+    color: #119647 !important;
+}
+.well {
+    background:#119647 !important;
+}
+.well h4 .fa {
+    background:#00754a !important;
+}
+.tick .ui-radio input[type="radio"] + span:before, .tick .ui-radio input[type="radio"] + label:before {
+        background: #129648 !important;
+}
+button, html input[type="button"], input[type="reset"], input[type="submit"] {
+    background-color: #129648 !important;
+}
+.rmVertical .rmItem a:hover, .rmVertical .rmItem a:hover span {
+    background: #119647!important;
+}
+.gridview .HeaderStyle {
+        border-top: 3px solid #00754a !important;
+}
+.nav-tabs > li > a:hover {
+    background-color: #119647 !important;
+}
+.heading_txt {
+    border-left:3px solid #00754a !important;
+     border-right:3px solid #00754a !important;
+}
+.SvAjaxTabStyle .ajax__tab_hover .ajax__tab_outer {
+    background-color: #119647 !important;
+}
+.btn-browse, .btn-browse:hover, .btn-browse:active, .btn-browse:focus {
+    background: #00754a !important;
+}
+.userfullname1 .SVlabel {
+    color: #00754a !important;
+}

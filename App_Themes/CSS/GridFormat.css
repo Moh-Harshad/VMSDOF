@@ -1,0 +1,70 @@
+﻿body {
+}
+.Grid 
+{
+      /* border: solid 1px Tan;*/
+           color :black ;    
+           font-weight:normal;
+ }
+ 
+.Grid td
+{
+    border: solid 1px #FFFFFF;
+    margin: 3px 3px 3px 3px;
+    font-family: Tahoma;
+    font-size :12Px;  
+    padding: 5px 5px 5px 5px;
+   /* text-align: center;*/
+}
+.GridHeader
+{
+    font-weight: bold;
+    background-color:#BBC5BC;
+    color :White ; 
+}
+
+.GridHeader a
+{
+    text-decoration: none;
+    color: #507CD1;
+    padding: 0px 15px 0px 5px;
+	background: url(../images/sortdown.gif) no-repeat 95% 50%; 
+}
+.GridHeader a:hover
+{
+    text-decoration: underline;
+    /*background: Tan url(../images/spin.gif) no-repeat 0 100%;*/
+}
+.GridItem, .GridAltItem
+{
+    font-size:12Px;
+    /*color:#343434;   */
+      color :black ;   
+    
+}
+
+GridItem
+{
+    background-color: #F7F6F3;
+}
+
+.GridAltItem
+{
+    background-color: #F7F6F3;
+}
+.GridSelItem
+{
+    background-color :#E2DED6;
+}
+.grid_HeaderSortASC A  
+{
+	text-decoration: none;
+	padding: 0px 15px 0px 5px;
+	background: url(../images/sortdown.gif) no-repeat 95% 50%; 
+}
+.grid_HeaderSortDESC A  
+{
+	text-decoration: none;
+	padding: 0px 15px 0px 5px;
+	background: url(../images/sortup.gif) no-repeat 95% 50%; 
+}

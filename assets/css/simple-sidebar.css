@@ -1,0 +1,33 @@
+
+
+.wrapperarea {
+    padding-left: 0;
+    -webkit-transition: all 0.5s ease;
+    -moz-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+    transition: all 0.5s ease;
+}
+
+.toggled .RadMenu_Default .rmRootGroup .rmItem .rmRootLink {
+    padding:17px 8px 16px 8px !important;
+}
+
+.toggled .RadMenu_Default .rmRootGroup .rmItem .rmRootLink .rmText  .icontxt .iconlabel {
+    display: none;
+}
+
+.toggled .RadMenu .rmRootGroup .rmItem .rmSlide ui li a .rmText  {
+    display: block !important;
+}
+
+
+.toggled .RadMenu_Default ul.rmHorizontal .rmLeftImage {
+    margin: 4px 0 0px 0 !important;
+    padding: 0 10px 4px 10px;
+}
+
+@media (min-widthy:1122px) {
+    .toggled .RadMenu_Default .rmRootGroup .rmItem .rmRootLink {
+    padding: 23px 8px 20px 8px !important;
+}
+}

@@ -1,0 +1,97 @@
+﻿body 
+{
+    font: normal 15px Tahoma;
+   
+ }
+.head
+{
+ font-size: 10pt;
+ font-weight: bold;
+ font-family:Tahoma; 	
+ }
+ .TextBoxex
+ {
+    border-style :solid;
+    border-color :#E5E6EA; 
+    border-width:1;
+    font-family :Tahoma;
+    font-size :small;     
+ }
+ .TDBorder
+ {
+    border-style :solid;
+    border-color :#E5E6EA;
+    border-width:0;  
+    border-spacing:0; 
+ }
+ 
+ .TextArlogin
+ {
+    border-style :solid;
+    border-color :#E5E6EA; 
+    border-width:1;
+    font-family :Tahoma;
+    font-size :small;    
+    text-align :right 
+ }
+ 
+ .TextBoxAmnt
+ {
+    border-style :solid;
+    border-color :#E5E6EA; 
+    border-width:1;
+    font-family :Tahoma;
+    font-size :small;    
+    text-align :right
+ }
+ 
+ CapCopyRights
+ {
+    font-weight: bold; 
+    font-size: 1pt;
+    color: #ffffff;
+    font-family: Tahoma;
+ }
+ .es-reg-header-table-bg {
+	background-repeat: repeat-x;
+	background-position: bottom;
+	font-family: Tahoma;
+	font-size: 10px;
+	font-weight: bold;
+	color: #000000;
+	text-decoration: none;
+	text-align: right;
+	background-color: #efefef;
+	width: 100%;
+}
+.titleBack
+{
+	font-family: Tahoma;
+	font-size: 12px;
+	font-weight: bold;
+	text-decoration: none;
+    TEXT-DECORATION: none;
+    background-color:#BBC5BC;
+    background-image :url("../Images/Back_JPG.jpg");
+}
+select
+{
+    border: 2px solid #E5E6EA;
+	-moz-border-radius: 2px;
+    	-webkit-border-radius: 2px;
+    	border-radius: 2px;
+    	height: 22px;
+}
+
+.telericDropdown
+{
+    border: 2px solid #E5E6EA;
+	-moz-border-radius: 2px;
+    -webkit-border-radius: 2px;
+    border-radius: 2px;
+    height: 22px;
+}
+.telericDropdownList
+{
+	background-color:White;
+}

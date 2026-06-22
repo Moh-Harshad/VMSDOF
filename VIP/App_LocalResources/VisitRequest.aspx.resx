@@ -1,0 +1,411 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="btnSaveVisit.Text" xml:space="preserve">
+    <value>Create</value>
+  </data>
+  <data name="cvDateFrom.ErrorMessage" xml:space="preserve">
+    <value>Visit Date should be date</value>
+  </data>
+  <data name="cvTimeTo.ErrorMessage" xml:space="preserve">
+    <value>Visit end time should be bigger than visit start time</value>
+  </data>
+  <data name="lblBuilding.Text" xml:space="preserve">
+    <value>Building</value>
+  </data>
+  <data name="lblExtension.Text" xml:space="preserve">
+    <value>Extension</value>
+  </data>
+  <data name="lblFloor.Text" xml:space="preserve">
+    <value>Floor</value>
+  </data>
+  <data name="lblNotes.Text" xml:space="preserve">
+    <value>Notes</value>
+  </data>
+  <data name="lblReasonVisit.Text" xml:space="preserve">
+    <value>Visit Subject</value>
+  </data>
+  <data name="lblRoom.Text" xml:space="preserve">
+    <value>Location</value>
+  </data>
+  <data name="lblTimeFrom.Text" xml:space="preserve">
+    <value>Visit Start Time</value>
+  </data>
+  <data name="lblTimeTo.Text" xml:space="preserve">
+    <value>Visit End Time</value>
+  </data>
+  <data name="lblVisitDate.Text" xml:space="preserve">
+    <value>Visit Date</value>
+  </data>
+  <data name="lblVisitorsTitle.Text" xml:space="preserve">
+    <value>Visitors</value>
+  </data>
+  <data name="lblVisitsTitle.Text" xml:space="preserve">
+    <value>VisitDetails</value>
+  </data>
+  <data name="lblHost.Text" xml:space="preserve">
+    <value>Host</value>
+  </data>
+  <data name="reTimeFrom.ErrorMessage" xml:space="preserve">
+    <value>Visit start time should be in this format hh:mm AM/PM</value>
+  </data>
+  <data name="reTimeTo.ErrorMessage" xml:space="preserve">
+    <value>Visit end time should be in this format hh:mm AM/PM</value>
+  </data>
+  <data name="rfBuildings.ErrorMessage" xml:space="preserve">
+    <value>Select Building</value>
+  </data>
+  <data name="rfDateFrom.ErrorMessage" xml:space="preserve">
+    <value>Insert Visit Date</value>
+  </data>
+  <data name="rfFloor.ErrorMessage" xml:space="preserve">
+    <value>Select Floor</value>
+  </data>
+  <data name="rfTimeFrom.ErrorMessage" xml:space="preserve">
+    <value>Insert Visit Start Time</value>
+  </data>
+  <data name="rfHost.ErrorMessage" xml:space="preserve">
+    <value>Select Host</value>
+  </data>
+  <data name="rfVisitReason.ErrorMessage" xml:space="preserve">
+    <value>Insert Visit Subject</value>
+  </data>
+  <data name="AddVisitor.text" xml:space="preserve">
+    <value>Add Visitor</value>
+  </data>
+  <data name="btnSaveVechile.text" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="lblCategoryNo.text" xml:space="preserve">
+    <value>Category Number</value>
+  </data>
+  <data name="lblDriverName.text" xml:space="preserve">
+    <value>Driver Name</value>
+  </data>
+  <data name="lblEntryPoint.text" xml:space="preserve">
+    <value>Entry Point</value>
+  </data>
+  <data name="lblEntryPointName.text" xml:space="preserve">
+    <value>Entry Point Name</value>
+  </data>
+  <data name="lblFocalPointName.text" xml:space="preserve">
+    <value>Focal Point Name</value>
+  </data>
+  <data name="lblGuestTotal.text" xml:space="preserve">
+    <value>Number of Guests</value>
+  </data>
+  <data name="lblMobile.text" xml:space="preserve">
+    <value>Mobile</value>
+  </data>
+  <data name="lblParkingType.text" xml:space="preserve">
+    <value>Parking Type</value>
+  </data>
+  <data name="lblPlateColor.text" xml:space="preserve">
+    <value>Plate Color</value>
+  </data>
+  <data name="lblPlateNo.text" xml:space="preserve">
+    <value>Plate Number</value>
+  </data>
+  <data name="lblRequestBy.text" xml:space="preserve">
+    <value>Request By</value>
+  </data>
+  <data name="lblVehicle.text" xml:space="preserve">
+    <value>Vehicles</value>
+  </data>
+  <data name="lblVehicleType.text" xml:space="preserve">
+    <value>Vehicle Type</value>
+  </data>
+  <data name="lblVipVisitType.text" xml:space="preserve">
+    <value>Visit Type</value>
+  </data>
+  <data name="lblVisitorCompany.text" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="lblVisitorName.text" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="lblVisitorNo.text" xml:space="preserve">
+    <value>Contact Number</value>
+  </data>
+  <data name="lblVisitorTitle.text" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="lblVisitorType.text" xml:space="preserve">
+    <value>Visitor Type</value>
+  </data>
+  <data name="rfDDLEntryPoint.errormessage" xml:space="preserve">
+    <value>Select Entry Point</value>
+  </data>
+  <data name="rfFocalPoint.errormessage" xml:space="preserve">
+    <value>Select Focal Point</value>
+  </data>
+  <data name="rfMetingLocation.errormessage" xml:space="preserve">
+    <value>Select Meeting Location</value>
+  </data>
+  <data name="rfParkingType.errormessage" xml:space="preserve">
+    <value>Select Parking Type</value>
+  </data>
+  <data name="rfPlateNo.errormessage" xml:space="preserve">
+    <value>Insert Plate Number</value>
+  </data>
+  <data name="rftxtEntryPoint.errormessage" xml:space="preserve">
+    <value>Insert Entry Point</value>
+  </data>
+  <data name="rftxtFloor.errormessage" xml:space="preserve">
+    <value>Insert Floor</value>
+  </data>
+  <data name="rftxtMeetingLocation.errormessage" xml:space="preserve">
+    <value>Insert Meeting Location</value>
+  </data>
+  <data name="rfVisitorName.errormessage" xml:space="preserve">
+    <value>Insert Visitor Name</value>
+  </data>
+  <data name="rfVisitorTitle.errormessage" xml:space="preserve">
+    <value>Insert Visitor Title</value>
+  </data>
+  <data name="rfVisitorTitle.errormessgae" xml:space="preserve">
+    <value>Insert Visitor Title</value>
+  </data>
+  <data name="rfVisitType.errormessage" xml:space="preserve">
+    <value>Select Visit Type</value>
+  </data>
+  <data name="lblTransTitle.text" xml:space="preserve">
+    <value>Action History</value>
+  </data>
+  <data name="lblVisitFinish.text" xml:space="preserve">
+    <value>Request Action</value>
+  </data>
+  <data name="gvCategoryNo.headertext" xml:space="preserve">
+    <value>Category Number</value>
+  </data>
+  <data name="gvDriverMobile.headertext" xml:space="preserve">
+    <value>Mobile</value>
+  </data>
+  <data name="gvDriverName.headertext" xml:space="preserve">
+    <value>Driver Name</value>
+  </data>
+  <data name="gvPlateColor.headertext" xml:space="preserve">
+    <value>Plate Color</value>
+  </data>
+  <data name="gvPlateNo.headertext" xml:space="preserve">
+    <value>Plate Number</value>
+  </data>
+  <data name="gvVehicleType.headertext" xml:space="preserve">
+    <value>Vehicle Type</value>
+  </data>
+  <data name="gvVisitorsCompany.headertext" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="gvVisitorsName.headertext" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="gvVisitorsPhone.headertext" xml:space="preserve">
+    <value>Contact No</value>
+  </data>
+  <data name="gvVisitorsTitle.headertext" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="gvVisitorsType.headertext" xml:space="preserve">
+    <value>Visitor Type</value>
+  </data>
+  <data name="lblMeetingLocation.text" xml:space="preserve">
+    <value>Meeting Location Name</value>
+  </data>
+  <data name="lblBuildingName.text" xml:space="preserve">
+    <value>Building Name</value>
+  </data>
+  <data name="rfBuildingName.errormessage" xml:space="preserve">
+    <value>Insert Building Name</value>
+  </data>
+  <data name="lblVisitorsDetails.text" xml:space="preserve">
+    <value>Visitor</value>
+  </data>
+  <data name="gvVisitorsEmail.headertext" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="gvVisitorsNationality.headertext" xml:space="preserve">
+    <value>Nationality</value>
+  </data>
+  <data name="lblVisitEndDate.text" xml:space="preserve">
+    <value>End Date</value>
+  </data>
+  <data name="lblVisitorEmail.text" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="lblVisitorNationality.text" xml:space="preserve">
+    <value>Nationality</value>
+  </data>
+  <data name="lblVisitStartDate.text" xml:space="preserve">
+    <value>Start Date</value>
+  </data>
+  <data name="btnSaveDraft.text" xml:space="preserve">
+    <value>Save As Draft</value>
+  </data>
+  <data name="lblIsSameDateResource.text" xml:space="preserve">
+    <value>Same Date</value>
+  </data>
+  <data name="InsertBuilding" xml:space="preserve">
+    <value>Insert Building</value>
+  </data>
+  <data name="InsertEntryPoint" xml:space="preserve">
+    <value>Insert Entry Point</value>
+  </data>
+  <data name="InsertFloor" xml:space="preserve">
+    <value>Insert Floor</value>
+  </data>
+  <data name="InsertMeetingLocation" xml:space="preserve">
+    <value>Insert Meeting Location</value>
+  </data>
+  <data name="InsertVisitType" xml:space="preserve">
+    <value>Insert Visit Type</value>
+  </data>
+  <data name="SelectBuilding" xml:space="preserve">
+    <value>Select Building</value>
+  </data>
+  <data name="SelectEndVisitDate" xml:space="preserve">
+    <value>Select End Visit Date</value>
+  </data>
+  <data name="SelectEntryPoint" xml:space="preserve">
+    <value>Select Entry Point</value>
+  </data>
+  <data name="SelectFloor" xml:space="preserve">
+    <value>Select Floor</value>
+  </data>
+  <data name="SelectFocalPoint" xml:space="preserve">
+    <value>Select Focal Point</value>
+  </data>
+  <data name="SelectMeetingLocation" xml:space="preserve">
+    <value>Select Meeting Location</value>
+  </data>
+  <data name="SelectVisitEndTime" xml:space="preserve">
+    <value>Select Visit End Time</value>
+  </data>
+  <data name="SelectVisitStartTime" xml:space="preserve">
+    <value>Select Visit Start Time</value>
+  </data>
+  <data name="SelectVisitType" xml:space="preserve">
+    <value>Select Visit Type</value>
+  </data>
+  <data name="ddlVisitorFocalPoint.text" xml:space="preserve">
+    <value>Focal Point</value>
+  </data>
+  <data name="dllVisitorVisitors.text" xml:space="preserve">
+    <value>Visitors</value>
+  </data>
+</root>

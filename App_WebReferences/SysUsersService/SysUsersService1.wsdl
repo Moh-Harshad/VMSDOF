@@ -1,0 +1,3480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:s1="http://microsoft.com/wsdl/types/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:import namespace="http://microsoft.com/wsdl/types/" />
+      <s:element name="ValidateLogin">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidateLoginResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ValidateLoginResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfSYSUsers">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfSYSUsers" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:SYSUsers" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSYSUsers">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SYSUsers" nillable="true" type="tns:SYSUsers" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SYSUsers">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="PcName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="IpAddress" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserPin" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SystemTypeEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SystemTypeAr" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="CompanyGrpID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="TransYear" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="GroupAr" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="GroupEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CompanyUserTypeNameEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CompanyUserTypeNameAr" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Extension" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="CompanyUserTypeID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="CheckAvailability" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="pUserID" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="CompanyGrp" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Division" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Section" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Gate" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Email" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncrptPassOld" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="UpdateTime" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncrptPassNew" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="EncryptPass" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UsrID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Mobile" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="SysID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="UserType" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserTypeNameEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserTypeName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LoginName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EmployeeID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Password" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="GroupId" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="LocID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="fullName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="fullNameAR" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LocationName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LocationNameEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AllowedFormsIDs" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Section_Desc_Ar" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Section_Desc_en" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Division_Desc_Ar" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Division_Desc_en" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="GroupType" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ApprovePerv" type="s:boolean" />
+          <s:element minOccurs="1" maxOccurs="1" name="SavePerv" type="s:boolean" />
+          <s:element minOccurs="1" maxOccurs="1" name="DeletePerv" type="s:boolean" />
+          <s:element minOccurs="1" maxOccurs="1" name="PrintPerv" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserEmail" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserPhone" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Isadmin" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Active" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ActiveDirectory" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="IsFirstLogin" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="CardNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Division_Desc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Section_Desc" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LoginTime" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="SystemType" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="BuildingID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="FloorID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RoomID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Adprivilege">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="1" maxOccurs="1" name="DirectManagerID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DirectManagerName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="IsFocalPoint" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ExceedVisitLimitation" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="PhoneNumber" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ApprovalGroupID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="IsEvs" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="ValidateLoginByLoginName">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidateLoginByLoginNameResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ValidateLoginByLoginNameResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidateLoginByEmail">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UserEmail" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidateLoginByEmailResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ValidateLoginByEmailResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAppDetails">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetAppDetailsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAppDetailsResult" type="tns:MessageResultOfSetupApp" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfSetupApp">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfSetupApp" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:SetupApp" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSetupApp">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SetupApp" nillable="true" type="tns:SetupApp" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SetupApp">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="VehicleGraceTo" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="VehicleGraceFrom" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="RecID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="OrgEngName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OrgArbName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OrgLogo" type="s:base64Binary" />
+          <s:element minOccurs="1" maxOccurs="1" name="DefaultVisitInterval" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="DefaultVisitTime" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="DefaultGracePeriod" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="AutoCloseUnClosedVisits" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="IntegrationWithAccessApp" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="EnableEIDACard" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="UpateDateTime" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="UpdateUserID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UpdateUserFullName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="AutoCloseTimeVisits" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="StartVisitTime" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EndVisitTime" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetMenueByGroupID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="GroupID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMenueByGroupIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMenueByGroupIDResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetVisitSummary">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetVisitSummaryResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetVisitSummaryResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMainLinksByUserName">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Username" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetMainLinksByUserNameResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetMainLinksByUserNameResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetHostsByCompanyGrp">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyGrp" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DepartmentID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetHostsByCompanyGrpResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetHostsByCompanyGrpResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Applications_NotificationCount">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyGroupID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Applications_NotificationCountResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Applications_NotificationCountResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAlertByUserID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserType" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyGroupID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAlertByUserIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAlertByUserIDResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UserSearch">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="s" type="tns:SYSUsers" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageIndex" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageSize" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortBy" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortDirection" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UserSearchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UserSearchResult" type="tns:MessageResultOfSYSUsers" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllUserType">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllUserTypeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllUserTypeResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteUsers">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="IDs">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteUsersResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DeleteUsersResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteGroups">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="counter" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="groupids" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteGroupsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DeleteGroupsResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfSYSGroups">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfSYSGroups" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:SYSGroups" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSYSGroups">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SYSGroups" nillable="true" type="tns:SYSGroups" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SYSGroups">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="Counter" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PrevEmbid" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="iUtype" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Id" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="GroupId" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnglishName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArabicName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CountryID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EmbassyID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="GroupType" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="isList" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="PrivilegeGroups_Delete">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="IDs">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PrivilegeGroups_DeleteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PrivilegeGroups_DeleteResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAll">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetAllResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllResult" type="tns:MessageResultOfSysUsersEntity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfSysUsersEntity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfSysUsersEntity" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:SysUsersEntity" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSysUsersEntity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SysUsersEntity" nillable="true" type="tns:SysUsersEntity" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SysUsersEntity">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="UserEmail" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserMobileNo" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CardNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserFullName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserPwd" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="UserStatus" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="GroupID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="UserType" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="LastLoginDate" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="Gateid" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="DivisionID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="SectionID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="GateName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SectionName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DivisionName" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetByDivisionIDSectionID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="DivisionID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyGroupID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetByDivisionIDSectionIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetByDivisionIDSectionIDResult" type="tns:MessageResultOfSysUsersEntity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Updateprofile">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="building" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="floor" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="room" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UsrID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateprofileResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UpdateprofileResult" type="tns:MessageResultOfSysUsersEntity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="LoadUserData">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="id" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="LoadUserDataResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="LoadUserDataResult" type="tns:MessageResultOfSysUsersEntity" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllAGroups">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllAGroupsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllAGroupsResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyGroup_GetAll">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyGroup_GetAllResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CompanyGroup_GetAllResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyGroup_GetByID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyGroup_GetByIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CompanyGroup_GetByIDResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyGroup_Save">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="CompanyNameAr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CompanyNameEn" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyGroup_SaveResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CompanyGroup_SaveResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyGroup_GetAll_ExceptLoginUserGroup">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="GroupID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserType" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyGroup_GetAll_ExceptLoginUserGroupResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CompanyGroup_GetAll_ExceptLoginUserGroupResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyUserType_GetAll">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyUserType_GetAllResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CompanyUserType_GetAllResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SysGroups_Search">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DescAr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DescEn" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Status" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SysGroups_SearchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SysGroups_SearchResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllNewGroups">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="lang" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="type" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="descAr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="descEn" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="status" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllNewGroupsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllNewGroupsResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ApprovalGroup_GetAll">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ApprovalGroup_GetAllResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ApprovalGroup_GetAllResult" type="tns:MessageResultOfSYSApprovalGroup" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfSYSApprovalGroup">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfSYSApprovalGroup" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:SYSApprovalGroup" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSYSApprovalGroup">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SYSApprovalGroup" nillable="true" type="tns:SYSApprovalGroup" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SYSApprovalGroup">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ArabicName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ApprovalGroupId" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnglishName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetAllApprovalGroup">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="lang" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="descAr" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="descEn" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllApprovalGroupResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllApprovalGroupResult" type="tns:MessageResultOfSYSApprovalGroup" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetApprovalGroupByID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="groupId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetApprovalGroupByIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetApprovalGroupByIDResult" type="tns:MessageResultOfSYSApprovalGroup" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveApprovalGroup">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sysUserGroup" type="tns:SYSApprovalGroup" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveApprovalGroupResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SaveApprovalGroupResult" type="tns:MessageResultOfSYSApprovalGroup" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteApproveGroup">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sysUserGroup" type="tns:SYSApprovalGroup" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteApproveGroupResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DeleteApproveGroupResult" type="tns:MessageResultOfSYSApprovalGroup" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ApprovalGroup_Delete">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="IDs">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ApprovalGroup_DeleteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ApprovalGroup_DeleteResult" type="tns:MessageResultOfSYSApprovalGroup" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteApprovalGroups">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="groupsids" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="userid" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="counts" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteApprovalGroupsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DeleteApprovalGroupsResult" type="tns:MessageResultOfSYSApprovalGroup" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetActiveWID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="id" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetActiveWIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetActiveWIDResult" type="tns:MessageResultOfSYSUsers" />
+            <s:element minOccurs="1" maxOccurs="1" name="id" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetGroupByID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="id" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetGroupByIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetGroupByIDResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetGroupPrivileges">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="GrpId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetGroupPrivilegesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetGroupPrivilegesResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLoadModules">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetLoadModulesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetLoadModulesResult" type="tns:MessageResultOfSYSModules" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfSYSModules">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfSYSModules" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:SYSModules" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSYSModules">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SYSModules" nillable="true" type="tns:SYSModules" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SYSModules">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="ModuleID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnglishName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArabicName" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetFormsBelongModule">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="FormType" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="intGroupID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetFormsBelongModuleResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetFormsBelongModuleResult" type="tns:MessageResultOfSYSPrivilege" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfSYSPrivilege">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfSYSPrivilege" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:SYSPrivilege" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfSYSPrivilege">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="SYSPrivilege" nillable="true" type="tns:SYSPrivilege" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="SYSPrivilege">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="VipVisitType" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="IsWatchListGlobal" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="AllowWatchListDelete" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="UserName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="EmbId" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Isadmin" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnglishName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="GroupType" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArabicName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="RoleId" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="GroupId" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="FormId" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Counter" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="FormIDGrp" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="AddPerv" type="s:boolean" />
+          <s:element minOccurs="1" maxOccurs="1" name="ApprovePerv" type="s:boolean" />
+          <s:element minOccurs="1" maxOccurs="1" name="SavePerv" type="s:boolean" />
+          <s:element minOccurs="1" maxOccurs="1" name="UpdatePerv" type="s:boolean" />
+          <s:element minOccurs="1" maxOccurs="1" name="DeletePerv" type="s:boolean" />
+          <s:element minOccurs="1" maxOccurs="1" name="PrintPerv" type="s:boolean" />
+          <s:element minOccurs="1" maxOccurs="1" name="ZoneID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="PrivDescAr" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PrivDescEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PrivType" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Affected" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PrevValue" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PrevEmbid" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NewValue" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Action_User" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ListID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="CountryCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="iUtype" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Utype" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Icounter" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SaveUser">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sysUser" type="tns:SYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveUserResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SaveUserResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveUserGroup">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sysPrivilege" type="tns:SYSPrivilege" />
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveUserGroupResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SaveUserGroupResult" type="tns:MessageResultOfSYSPrivilege" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllFormsGroups">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetAllFormsGroupsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllFormsGroupsResult" type="tns:MessageResultOfSYSPrivilege" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveFormsHistoryRecord">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sysPrivilege" type="tns:SYSPrivilege" />
+            <s:element minOccurs="0" maxOccurs="1" name="GroupArName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="PrivType" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="PrevValue" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="NewValue" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SaveFormsHistoryRecordResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SaveFormsHistoryRecordResult" type="tns:MessageResultOfSYSPrivilege" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllUsersFromGroup">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="lang" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Group" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllUsersFromGroupResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllUsersFromGroupResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="HostSearch">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="HostName" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyGroupID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="SectionID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DivisionID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="HostSearchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="HostSearchResult" type="tns:MessageResultOfKeyValue" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfKeyValue">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfKeyValue" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:KeyValue" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfKeyValue">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="KeyValue" nillable="true" type="tns:KeyValue" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="KeyValue">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="Keys" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Values" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="EmployeeSearch">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="HostName" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyGroupID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="SectionID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DivisionID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EmployeeSearchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EmployeeSearchResult" type="tns:MessageResultOfKeyValue" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VisitorSearch">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorEmail" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorType" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="MobileNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="HostID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyGroupID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserType" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VisitorSearchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorSearchResult" type="tns:MessageResultOfVisitorsBook" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfVisitorsBook">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfVisitorsBook" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:VisitorsBook" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfVisitorsBook">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="VisitorsBook" nillable="true" type="tns:VisitorsBook" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="VisitorsBook">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ImageBase64" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="DocumentType" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="BookID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="isVIP" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="MobileNo" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="CompanyId" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Email" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName3" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName4" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName3" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName4" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="SEX" type="s1:char" />
+          <s:element minOccurs="1" maxOccurs="1" name="DOB" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="Nationality" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="IDNO" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ID_ISS_DATE" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="IDExpiryDate" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="SponsorName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SponsorAddress" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Comments" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Image" type="s:base64Binary" />
+          <s:element minOccurs="1" maxOccurs="1" name="LastVisitID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="LastCheckInDateTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="LastCheckOutDateTime" nillable="true" type="s:dateTime" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="CompanyEmpType_GetAll">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyEmpType_GetAllResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CompanyEmpType_GetAllResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DuplicateAccounts_Search">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EmployeeNameEnglish" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="EmployeeNameArabic" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ActiveDirectoryAccount" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Email" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="MobileNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="UniqueEmployeeID" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="EmployeeTypeID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DuplicateAccounts_SearchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DuplicateAccounts_SearchResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DuplicateAccounts_Delete">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="IDs">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DuplicateAccounts_DeleteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DuplicateAccounts_DeleteResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DuplicateAccounts_Save">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="AccountID" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DuplicateAccounts_SaveResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DuplicateAccounts_SaveResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetReceptionistAll">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetReceptionistAllResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetReceptionistAllResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Buildings_GetAll">
+        <s:complexType />
+      </s:element>
+      <s:element name="Buildings_GetAllResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Buildings_GetAllResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReceptionistBuildings_Save">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="Buildings">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReceptionistBuildings_SaveResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ReceptionistBuildings_SaveResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReceptionistBuildings_GetByUserID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReceptionistBuildings_GetByUserIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ReceptionistBuildings_GetByUserIDResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetVisitSummaryWLocation">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Location" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetVisitSummaryWLocationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetVisitSummaryWLocationResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetVisitSummaryWLocation_WithDate">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Location" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="SearchDate" type="s:dateTime" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetVisitSummaryWLocation_WithDateResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetVisitSummaryWLocation_WithDateResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VipVisitSummary_WithDate">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Location" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="SearchDate" type="s:dateTime" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VipVisitSummary_WithDateResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VipVisitSummary_WithDateResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VipVisitSummary">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Location" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VipVisitSummaryResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VipVisitSummaryResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyGroup_GetByAssignedBuildings">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserType" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CompanyGroup_GetByAssignedBuildingsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CompanyGroup_GetByAssignedBuildingsResult" type="tns:MessageResultOfSYSGroups" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetUsersToAssignBuildings">
+        <s:complexType />
+      </s:element>
+      <s:element name="GetUsersToAssignBuildingsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetUsersToAssignBuildingsResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Users_GetByUserType">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserType" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Users_GetByUserTypeResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Users_GetByUserTypeResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VIP_Visits_Notification">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VIP_Visits_NotificationResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VIP_Visits_NotificationResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SysUsers_ReceptionistActivityReport">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="FromDate" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="ToDate" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="ReceptionistID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SysUsers_ReceptionistActivityReportResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SysUsers_ReceptionistActivityReportResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_EmployeeSearch">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EmployeeName" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyGroupID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_EmployeeSearchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccess_EmployeeSearchResult" type="tns:MessageResultOfKeyValue" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_EmployeeSearchByEmpID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EmployeeID" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanyGroupID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_EmployeeSearchByEmpIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccess_EmployeeSearchByEmpIDResult" type="tns:MessageResultOfKeyValue" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VIP_SysUsers_GetFocalPoint">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UserType" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VIP_SysUsers_GetFocalPointResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VIP_SysUsers_GetFocalPointResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Host_CheckAvailability">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="UserID" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitStartDate" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitEndDate" type="s:dateTime" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Host_CheckAvailabilityResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Host_CheckAvailabilityResult" type="tns:MessageResultOfSYSUsers" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://microsoft.com/wsdl/types/">
+      <s:simpleType name="char">
+        <s:restriction base="s:unsignedShort" />
+      </s:simpleType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="ValidateLoginSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidateLogin" />
+  </wsdl:message>
+  <wsdl:message name="ValidateLoginSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidateLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="ValidateLoginByLoginNameSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidateLoginByLoginName" />
+  </wsdl:message>
+  <wsdl:message name="ValidateLoginByLoginNameSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidateLoginByLoginNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="ValidateLoginByEmailSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidateLoginByEmail" />
+  </wsdl:message>
+  <wsdl:message name="ValidateLoginByEmailSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidateLoginByEmailResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAppDetailsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAppDetails" />
+  </wsdl:message>
+  <wsdl:message name="GetAppDetailsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAppDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMenueByGroupIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMenueByGroupID" />
+  </wsdl:message>
+  <wsdl:message name="GetMenueByGroupIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMenueByGroupIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetVisitSummarySoapIn">
+    <wsdl:part name="parameters" element="tns:GetVisitSummary" />
+  </wsdl:message>
+  <wsdl:message name="GetVisitSummarySoapOut">
+    <wsdl:part name="parameters" element="tns:GetVisitSummaryResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetMainLinksByUserNameSoapIn">
+    <wsdl:part name="parameters" element="tns:GetMainLinksByUserName" />
+  </wsdl:message>
+  <wsdl:message name="GetMainLinksByUserNameSoapOut">
+    <wsdl:part name="parameters" element="tns:GetMainLinksByUserNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetHostsByCompanyGrpSoapIn">
+    <wsdl:part name="parameters" element="tns:GetHostsByCompanyGrp" />
+  </wsdl:message>
+  <wsdl:message name="GetHostsByCompanyGrpSoapOut">
+    <wsdl:part name="parameters" element="tns:GetHostsByCompanyGrpResponse" />
+  </wsdl:message>
+  <wsdl:message name="Applications_NotificationCountSoapIn">
+    <wsdl:part name="parameters" element="tns:Applications_NotificationCount" />
+  </wsdl:message>
+  <wsdl:message name="Applications_NotificationCountSoapOut">
+    <wsdl:part name="parameters" element="tns:Applications_NotificationCountResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAlertByUserIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAlertByUserID" />
+  </wsdl:message>
+  <wsdl:message name="GetAlertByUserIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAlertByUserIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="UserSearchSoapIn">
+    <wsdl:part name="parameters" element="tns:UserSearch" />
+  </wsdl:message>
+  <wsdl:message name="UserSearchSoapOut">
+    <wsdl:part name="parameters" element="tns:UserSearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllUserTypeSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllUserType" />
+  </wsdl:message>
+  <wsdl:message name="GetAllUserTypeSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllUserTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="DeleteUsersSoapIn">
+    <wsdl:part name="parameters" element="tns:DeleteUsers" />
+  </wsdl:message>
+  <wsdl:message name="DeleteUsersSoapOut">
+    <wsdl:part name="parameters" element="tns:DeleteUsersResponse" />
+  </wsdl:message>
+  <wsdl:message name="DeleteGroupsSoapIn">
+    <wsdl:part name="parameters" element="tns:DeleteGroups" />
+  </wsdl:message>
+  <wsdl:message name="DeleteGroupsSoapOut">
+    <wsdl:part name="parameters" element="tns:DeleteGroupsResponse" />
+  </wsdl:message>
+  <wsdl:message name="PrivilegeGroups_DeleteSoapIn">
+    <wsdl:part name="parameters" element="tns:PrivilegeGroups_Delete" />
+  </wsdl:message>
+  <wsdl:message name="PrivilegeGroups_DeleteSoapOut">
+    <wsdl:part name="parameters" element="tns:PrivilegeGroups_DeleteResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAll" />
+  </wsdl:message>
+  <wsdl:message name="GetAllSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetByDivisionIDSectionIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetByDivisionIDSectionID" />
+  </wsdl:message>
+  <wsdl:message name="GetByDivisionIDSectionIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetByDivisionIDSectionIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdateprofileSoapIn">
+    <wsdl:part name="parameters" element="tns:Updateprofile" />
+  </wsdl:message>
+  <wsdl:message name="UpdateprofileSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateprofileResponse" />
+  </wsdl:message>
+  <wsdl:message name="LoadUserDataSoapIn">
+    <wsdl:part name="parameters" element="tns:LoadUserData" />
+  </wsdl:message>
+  <wsdl:message name="LoadUserDataSoapOut">
+    <wsdl:part name="parameters" element="tns:LoadUserDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllAGroupsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllAGroups" />
+  </wsdl:message>
+  <wsdl:message name="GetAllAGroupsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllAGroupsResponse" />
+  </wsdl:message>
+  <wsdl:message name="CompanyGroup_GetAllSoapIn">
+    <wsdl:part name="parameters" element="tns:CompanyGroup_GetAll" />
+  </wsdl:message>
+  <wsdl:message name="CompanyGroup_GetAllSoapOut">
+    <wsdl:part name="parameters" element="tns:CompanyGroup_GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="CompanyGroup_GetByIDSoapIn">
+    <wsdl:part name="parameters" element="tns:CompanyGroup_GetByID" />
+  </wsdl:message>
+  <wsdl:message name="CompanyGroup_GetByIDSoapOut">
+    <wsdl:part name="parameters" element="tns:CompanyGroup_GetByIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="CompanyGroup_SaveSoapIn">
+    <wsdl:part name="parameters" element="tns:CompanyGroup_Save" />
+  </wsdl:message>
+  <wsdl:message name="CompanyGroup_SaveSoapOut">
+    <wsdl:part name="parameters" element="tns:CompanyGroup_SaveResponse" />
+  </wsdl:message>
+  <wsdl:message name="CompanyGroup_GetAll_ExceptLoginUserGroupSoapIn">
+    <wsdl:part name="parameters" element="tns:CompanyGroup_GetAll_ExceptLoginUserGroup" />
+  </wsdl:message>
+  <wsdl:message name="CompanyGroup_GetAll_ExceptLoginUserGroupSoapOut">
+    <wsdl:part name="parameters" element="tns:CompanyGroup_GetAll_ExceptLoginUserGroupResponse" />
+  </wsdl:message>
+  <wsdl:message name="CompanyUserType_GetAllSoapIn">
+    <wsdl:part name="parameters" element="tns:CompanyUserType_GetAll" />
+  </wsdl:message>
+  <wsdl:message name="CompanyUserType_GetAllSoapOut">
+    <wsdl:part name="parameters" element="tns:CompanyUserType_GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="SysGroups_SearchSoapIn">
+    <wsdl:part name="parameters" element="tns:SysGroups_Search" />
+  </wsdl:message>
+  <wsdl:message name="SysGroups_SearchSoapOut">
+    <wsdl:part name="parameters" element="tns:SysGroups_SearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllNewGroupsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllNewGroups" />
+  </wsdl:message>
+  <wsdl:message name="GetAllNewGroupsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllNewGroupsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ApprovalGroup_GetAllSoapIn">
+    <wsdl:part name="parameters" element="tns:ApprovalGroup_GetAll" />
+  </wsdl:message>
+  <wsdl:message name="ApprovalGroup_GetAllSoapOut">
+    <wsdl:part name="parameters" element="tns:ApprovalGroup_GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllApprovalGroupSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllApprovalGroup" />
+  </wsdl:message>
+  <wsdl:message name="GetAllApprovalGroupSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllApprovalGroupResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetApprovalGroupByIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetApprovalGroupByID" />
+  </wsdl:message>
+  <wsdl:message name="GetApprovalGroupByIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetApprovalGroupByIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="SaveApprovalGroupSoapIn">
+    <wsdl:part name="parameters" element="tns:SaveApprovalGroup" />
+  </wsdl:message>
+  <wsdl:message name="SaveApprovalGroupSoapOut">
+    <wsdl:part name="parameters" element="tns:SaveApprovalGroupResponse" />
+  </wsdl:message>
+  <wsdl:message name="DeleteApproveGroupSoapIn">
+    <wsdl:part name="parameters" element="tns:DeleteApproveGroup" />
+  </wsdl:message>
+  <wsdl:message name="DeleteApproveGroupSoapOut">
+    <wsdl:part name="parameters" element="tns:DeleteApproveGroupResponse" />
+  </wsdl:message>
+  <wsdl:message name="ApprovalGroup_DeleteSoapIn">
+    <wsdl:part name="parameters" element="tns:ApprovalGroup_Delete" />
+  </wsdl:message>
+  <wsdl:message name="ApprovalGroup_DeleteSoapOut">
+    <wsdl:part name="parameters" element="tns:ApprovalGroup_DeleteResponse" />
+  </wsdl:message>
+  <wsdl:message name="DeleteApprovalGroupsSoapIn">
+    <wsdl:part name="parameters" element="tns:DeleteApprovalGroups" />
+  </wsdl:message>
+  <wsdl:message name="DeleteApprovalGroupsSoapOut">
+    <wsdl:part name="parameters" element="tns:DeleteApprovalGroupsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetActiveWIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetActiveWID" />
+  </wsdl:message>
+  <wsdl:message name="GetActiveWIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetActiveWIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetGroupByIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetGroupByID" />
+  </wsdl:message>
+  <wsdl:message name="GetGroupByIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetGroupByIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetGroupPrivilegesSoapIn">
+    <wsdl:part name="parameters" element="tns:GetGroupPrivileges" />
+  </wsdl:message>
+  <wsdl:message name="GetGroupPrivilegesSoapOut">
+    <wsdl:part name="parameters" element="tns:GetGroupPrivilegesResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetLoadModulesSoapIn">
+    <wsdl:part name="parameters" element="tns:GetLoadModules" />
+  </wsdl:message>
+  <wsdl:message name="GetLoadModulesSoapOut">
+    <wsdl:part name="parameters" element="tns:GetLoadModulesResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetFormsBelongModuleSoapIn">
+    <wsdl:part name="parameters" element="tns:GetFormsBelongModule" />
+  </wsdl:message>
+  <wsdl:message name="GetFormsBelongModuleSoapOut">
+    <wsdl:part name="parameters" element="tns:GetFormsBelongModuleResponse" />
+  </wsdl:message>
+  <wsdl:message name="SaveUserSoapIn">
+    <wsdl:part name="parameters" element="tns:SaveUser" />
+  </wsdl:message>
+  <wsdl:message name="SaveUserSoapOut">
+    <wsdl:part name="parameters" element="tns:SaveUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="SaveUserGroupSoapIn">
+    <wsdl:part name="parameters" element="tns:SaveUserGroup" />
+  </wsdl:message>
+  <wsdl:message name="SaveUserGroupSoapOut">
+    <wsdl:part name="parameters" element="tns:SaveUserGroupResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllFormsGroupsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllFormsGroups" />
+  </wsdl:message>
+  <wsdl:message name="GetAllFormsGroupsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllFormsGroupsResponse" />
+  </wsdl:message>
+  <wsdl:message name="SaveFormsHistoryRecordSoapIn">
+    <wsdl:part name="parameters" element="tns:SaveFormsHistoryRecord" />
+  </wsdl:message>
+  <wsdl:message name="SaveFormsHistoryRecordSoapOut">
+    <wsdl:part name="parameters" element="tns:SaveFormsHistoryRecordResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllUsersFromGroupSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllUsersFromGroup" />
+  </wsdl:message>
+  <wsdl:message name="GetAllUsersFromGroupSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllUsersFromGroupResponse" />
+  </wsdl:message>
+  <wsdl:message name="HostSearchSoapIn">
+    <wsdl:part name="parameters" element="tns:HostSearch" />
+  </wsdl:message>
+  <wsdl:message name="HostSearchSoapOut">
+    <wsdl:part name="parameters" element="tns:HostSearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="EmployeeSearchSoapIn">
+    <wsdl:part name="parameters" element="tns:EmployeeSearch" />
+  </wsdl:message>
+  <wsdl:message name="EmployeeSearchSoapOut">
+    <wsdl:part name="parameters" element="tns:EmployeeSearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="VisitorSearchSoapIn">
+    <wsdl:part name="parameters" element="tns:VisitorSearch" />
+  </wsdl:message>
+  <wsdl:message name="VisitorSearchSoapOut">
+    <wsdl:part name="parameters" element="tns:VisitorSearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="CompanyEmpType_GetAllSoapIn">
+    <wsdl:part name="parameters" element="tns:CompanyEmpType_GetAll" />
+  </wsdl:message>
+  <wsdl:message name="CompanyEmpType_GetAllSoapOut">
+    <wsdl:part name="parameters" element="tns:CompanyEmpType_GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="DuplicateAccounts_SearchSoapIn">
+    <wsdl:part name="parameters" element="tns:DuplicateAccounts_Search" />
+  </wsdl:message>
+  <wsdl:message name="DuplicateAccounts_SearchSoapOut">
+    <wsdl:part name="parameters" element="tns:DuplicateAccounts_SearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="DuplicateAccounts_DeleteSoapIn">
+    <wsdl:part name="parameters" element="tns:DuplicateAccounts_Delete" />
+  </wsdl:message>
+  <wsdl:message name="DuplicateAccounts_DeleteSoapOut">
+    <wsdl:part name="parameters" element="tns:DuplicateAccounts_DeleteResponse" />
+  </wsdl:message>
+  <wsdl:message name="DuplicateAccounts_SaveSoapIn">
+    <wsdl:part name="parameters" element="tns:DuplicateAccounts_Save" />
+  </wsdl:message>
+  <wsdl:message name="DuplicateAccounts_SaveSoapOut">
+    <wsdl:part name="parameters" element="tns:DuplicateAccounts_SaveResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetReceptionistAllSoapIn">
+    <wsdl:part name="parameters" element="tns:GetReceptionistAll" />
+  </wsdl:message>
+  <wsdl:message name="GetReceptionistAllSoapOut">
+    <wsdl:part name="parameters" element="tns:GetReceptionistAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="Buildings_GetAllSoapIn">
+    <wsdl:part name="parameters" element="tns:Buildings_GetAll" />
+  </wsdl:message>
+  <wsdl:message name="Buildings_GetAllSoapOut">
+    <wsdl:part name="parameters" element="tns:Buildings_GetAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="ReceptionistBuildings_SaveSoapIn">
+    <wsdl:part name="parameters" element="tns:ReceptionistBuildings_Save" />
+  </wsdl:message>
+  <wsdl:message name="ReceptionistBuildings_SaveSoapOut">
+    <wsdl:part name="parameters" element="tns:ReceptionistBuildings_SaveResponse" />
+  </wsdl:message>
+  <wsdl:message name="ReceptionistBuildings_GetByUserIDSoapIn">
+    <wsdl:part name="parameters" element="tns:ReceptionistBuildings_GetByUserID" />
+  </wsdl:message>
+  <wsdl:message name="ReceptionistBuildings_GetByUserIDSoapOut">
+    <wsdl:part name="parameters" element="tns:ReceptionistBuildings_GetByUserIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetVisitSummaryWLocationSoapIn">
+    <wsdl:part name="parameters" element="tns:GetVisitSummaryWLocation" />
+  </wsdl:message>
+  <wsdl:message name="GetVisitSummaryWLocationSoapOut">
+    <wsdl:part name="parameters" element="tns:GetVisitSummaryWLocationResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetVisitSummaryWLocation_WithDateSoapIn">
+    <wsdl:part name="parameters" element="tns:GetVisitSummaryWLocation_WithDate" />
+  </wsdl:message>
+  <wsdl:message name="GetVisitSummaryWLocation_WithDateSoapOut">
+    <wsdl:part name="parameters" element="tns:GetVisitSummaryWLocation_WithDateResponse" />
+  </wsdl:message>
+  <wsdl:message name="VipVisitSummary_WithDateSoapIn">
+    <wsdl:part name="parameters" element="tns:VipVisitSummary_WithDate" />
+  </wsdl:message>
+  <wsdl:message name="VipVisitSummary_WithDateSoapOut">
+    <wsdl:part name="parameters" element="tns:VipVisitSummary_WithDateResponse" />
+  </wsdl:message>
+  <wsdl:message name="VipVisitSummarySoapIn">
+    <wsdl:part name="parameters" element="tns:VipVisitSummary" />
+  </wsdl:message>
+  <wsdl:message name="VipVisitSummarySoapOut">
+    <wsdl:part name="parameters" element="tns:VipVisitSummaryResponse" />
+  </wsdl:message>
+  <wsdl:message name="CompanyGroup_GetByAssignedBuildingsSoapIn">
+    <wsdl:part name="parameters" element="tns:CompanyGroup_GetByAssignedBuildings" />
+  </wsdl:message>
+  <wsdl:message name="CompanyGroup_GetByAssignedBuildingsSoapOut">
+    <wsdl:part name="parameters" element="tns:CompanyGroup_GetByAssignedBuildingsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetUsersToAssignBuildingsSoapIn">
+    <wsdl:part name="parameters" element="tns:GetUsersToAssignBuildings" />
+  </wsdl:message>
+  <wsdl:message name="GetUsersToAssignBuildingsSoapOut">
+    <wsdl:part name="parameters" element="tns:GetUsersToAssignBuildingsResponse" />
+  </wsdl:message>
+  <wsdl:message name="Users_GetByUserTypeSoapIn">
+    <wsdl:part name="parameters" element="tns:Users_GetByUserType" />
+  </wsdl:message>
+  <wsdl:message name="Users_GetByUserTypeSoapOut">
+    <wsdl:part name="parameters" element="tns:Users_GetByUserTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="VIP_Visits_NotificationSoapIn">
+    <wsdl:part name="parameters" element="tns:VIP_Visits_Notification" />
+  </wsdl:message>
+  <wsdl:message name="VIP_Visits_NotificationSoapOut">
+    <wsdl:part name="parameters" element="tns:VIP_Visits_NotificationResponse" />
+  </wsdl:message>
+  <wsdl:message name="SysUsers_ReceptionistActivityReportSoapIn">
+    <wsdl:part name="parameters" element="tns:SysUsers_ReceptionistActivityReport" />
+  </wsdl:message>
+  <wsdl:message name="SysUsers_ReceptionistActivityReportSoapOut">
+    <wsdl:part name="parameters" element="tns:SysUsers_ReceptionistActivityReportResponse" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_EmployeeSearchSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_EmployeeSearch" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_EmployeeSearchSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_EmployeeSearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_EmployeeSearchByEmpIDSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_EmployeeSearchByEmpID" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_EmployeeSearchByEmpIDSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_EmployeeSearchByEmpIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="VIP_SysUsers_GetFocalPointSoapIn">
+    <wsdl:part name="parameters" element="tns:VIP_SysUsers_GetFocalPoint" />
+  </wsdl:message>
+  <wsdl:message name="VIP_SysUsers_GetFocalPointSoapOut">
+    <wsdl:part name="parameters" element="tns:VIP_SysUsers_GetFocalPointResponse" />
+  </wsdl:message>
+  <wsdl:message name="Host_CheckAvailabilitySoapIn">
+    <wsdl:part name="parameters" element="tns:Host_CheckAvailability" />
+  </wsdl:message>
+  <wsdl:message name="Host_CheckAvailabilitySoapOut">
+    <wsdl:part name="parameters" element="tns:Host_CheckAvailabilityResponse" />
+  </wsdl:message>
+  <wsdl:portType name="SysUsersServiceSoap">
+    <wsdl:operation name="ValidateLogin">
+      <wsdl:input message="tns:ValidateLoginSoapIn" />
+      <wsdl:output message="tns:ValidateLoginSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidateLoginByLoginName">
+      <wsdl:input message="tns:ValidateLoginByLoginNameSoapIn" />
+      <wsdl:output message="tns:ValidateLoginByLoginNameSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidateLoginByEmail">
+      <wsdl:input message="tns:ValidateLoginByEmailSoapIn" />
+      <wsdl:output message="tns:ValidateLoginByEmailSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAppDetails">
+      <wsdl:input message="tns:GetAppDetailsSoapIn" />
+      <wsdl:output message="tns:GetAppDetailsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMenueByGroupID">
+      <wsdl:input message="tns:GetMenueByGroupIDSoapIn" />
+      <wsdl:output message="tns:GetMenueByGroupIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitSummary">
+      <wsdl:input message="tns:GetVisitSummarySoapIn" />
+      <wsdl:output message="tns:GetVisitSummarySoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMainLinksByUserName">
+      <wsdl:input message="tns:GetMainLinksByUserNameSoapIn" />
+      <wsdl:output message="tns:GetMainLinksByUserNameSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHostsByCompanyGrp">
+      <wsdl:input message="tns:GetHostsByCompanyGrpSoapIn" />
+      <wsdl:output message="tns:GetHostsByCompanyGrpSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Applications_NotificationCount">
+      <wsdl:input message="tns:Applications_NotificationCountSoapIn" />
+      <wsdl:output message="tns:Applications_NotificationCountSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAlertByUserID">
+      <wsdl:input message="tns:GetAlertByUserIDSoapIn" />
+      <wsdl:output message="tns:GetAlertByUserIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UserSearch">
+      <wsdl:input message="tns:UserSearchSoapIn" />
+      <wsdl:output message="tns:UserSearchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllUserType">
+      <wsdl:input message="tns:GetAllUserTypeSoapIn" />
+      <wsdl:output message="tns:GetAllUserTypeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteUsers">
+      <wsdl:input message="tns:DeleteUsersSoapIn" />
+      <wsdl:output message="tns:DeleteUsersSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteGroups">
+      <wsdl:input message="tns:DeleteGroupsSoapIn" />
+      <wsdl:output message="tns:DeleteGroupsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PrivilegeGroups_Delete">
+      <wsdl:input message="tns:PrivilegeGroups_DeleteSoapIn" />
+      <wsdl:output message="tns:PrivilegeGroups_DeleteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAll">
+      <wsdl:input message="tns:GetAllSoapIn" />
+      <wsdl:output message="tns:GetAllSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetByDivisionIDSectionID">
+      <wsdl:input message="tns:GetByDivisionIDSectionIDSoapIn" />
+      <wsdl:output message="tns:GetByDivisionIDSectionIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Updateprofile">
+      <wsdl:input message="tns:UpdateprofileSoapIn" />
+      <wsdl:output message="tns:UpdateprofileSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="LoadUserData">
+      <wsdl:input message="tns:LoadUserDataSoapIn" />
+      <wsdl:output message="tns:LoadUserDataSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllAGroups">
+      <wsdl:input message="tns:GetAllAGroupsSoapIn" />
+      <wsdl:output message="tns:GetAllAGroupsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetAll">
+      <wsdl:input message="tns:CompanyGroup_GetAllSoapIn" />
+      <wsdl:output message="tns:CompanyGroup_GetAllSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetByID">
+      <wsdl:input message="tns:CompanyGroup_GetByIDSoapIn" />
+      <wsdl:output message="tns:CompanyGroup_GetByIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_Save">
+      <wsdl:input message="tns:CompanyGroup_SaveSoapIn" />
+      <wsdl:output message="tns:CompanyGroup_SaveSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetAll_ExceptLoginUserGroup">
+      <wsdl:input message="tns:CompanyGroup_GetAll_ExceptLoginUserGroupSoapIn" />
+      <wsdl:output message="tns:CompanyGroup_GetAll_ExceptLoginUserGroupSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CompanyUserType_GetAll">
+      <wsdl:input message="tns:CompanyUserType_GetAllSoapIn" />
+      <wsdl:output message="tns:CompanyUserType_GetAllSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SysGroups_Search">
+      <wsdl:input message="tns:SysGroups_SearchSoapIn" />
+      <wsdl:output message="tns:SysGroups_SearchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllNewGroups">
+      <wsdl:input message="tns:GetAllNewGroupsSoapIn" />
+      <wsdl:output message="tns:GetAllNewGroupsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ApprovalGroup_GetAll">
+      <wsdl:input message="tns:ApprovalGroup_GetAllSoapIn" />
+      <wsdl:output message="tns:ApprovalGroup_GetAllSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllApprovalGroup">
+      <wsdl:input message="tns:GetAllApprovalGroupSoapIn" />
+      <wsdl:output message="tns:GetAllApprovalGroupSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetApprovalGroupByID">
+      <wsdl:input message="tns:GetApprovalGroupByIDSoapIn" />
+      <wsdl:output message="tns:GetApprovalGroupByIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveApprovalGroup">
+      <wsdl:input message="tns:SaveApprovalGroupSoapIn" />
+      <wsdl:output message="tns:SaveApprovalGroupSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteApproveGroup">
+      <wsdl:input message="tns:DeleteApproveGroupSoapIn" />
+      <wsdl:output message="tns:DeleteApproveGroupSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ApprovalGroup_Delete">
+      <wsdl:input message="tns:ApprovalGroup_DeleteSoapIn" />
+      <wsdl:output message="tns:ApprovalGroup_DeleteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteApprovalGroups">
+      <wsdl:input message="tns:DeleteApprovalGroupsSoapIn" />
+      <wsdl:output message="tns:DeleteApprovalGroupsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetActiveWID">
+      <wsdl:input message="tns:GetActiveWIDSoapIn" />
+      <wsdl:output message="tns:GetActiveWIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupByID">
+      <wsdl:input message="tns:GetGroupByIDSoapIn" />
+      <wsdl:output message="tns:GetGroupByIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupPrivileges">
+      <wsdl:input message="tns:GetGroupPrivilegesSoapIn" />
+      <wsdl:output message="tns:GetGroupPrivilegesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLoadModules">
+      <wsdl:input message="tns:GetLoadModulesSoapIn" />
+      <wsdl:output message="tns:GetLoadModulesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetFormsBelongModule">
+      <wsdl:input message="tns:GetFormsBelongModuleSoapIn" />
+      <wsdl:output message="tns:GetFormsBelongModuleSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveUser">
+      <wsdl:input message="tns:SaveUserSoapIn" />
+      <wsdl:output message="tns:SaveUserSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveUserGroup">
+      <wsdl:input message="tns:SaveUserGroupSoapIn" />
+      <wsdl:output message="tns:SaveUserGroupSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllFormsGroups">
+      <wsdl:input message="tns:GetAllFormsGroupsSoapIn" />
+      <wsdl:output message="tns:GetAllFormsGroupsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveFormsHistoryRecord">
+      <wsdl:input message="tns:SaveFormsHistoryRecordSoapIn" />
+      <wsdl:output message="tns:SaveFormsHistoryRecordSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllUsersFromGroup">
+      <wsdl:input message="tns:GetAllUsersFromGroupSoapIn" />
+      <wsdl:output message="tns:GetAllUsersFromGroupSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="HostSearch">
+      <wsdl:input message="tns:HostSearchSoapIn" />
+      <wsdl:output message="tns:HostSearchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EmployeeSearch">
+      <wsdl:input message="tns:EmployeeSearchSoapIn" />
+      <wsdl:output message="tns:EmployeeSearchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VisitorSearch">
+      <wsdl:input message="tns:VisitorSearchSoapIn" />
+      <wsdl:output message="tns:VisitorSearchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CompanyEmpType_GetAll">
+      <wsdl:input message="tns:CompanyEmpType_GetAllSoapIn" />
+      <wsdl:output message="tns:CompanyEmpType_GetAllSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DuplicateAccounts_Search">
+      <wsdl:input message="tns:DuplicateAccounts_SearchSoapIn" />
+      <wsdl:output message="tns:DuplicateAccounts_SearchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DuplicateAccounts_Delete">
+      <wsdl:input message="tns:DuplicateAccounts_DeleteSoapIn" />
+      <wsdl:output message="tns:DuplicateAccounts_DeleteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DuplicateAccounts_Save">
+      <wsdl:input message="tns:DuplicateAccounts_SaveSoapIn" />
+      <wsdl:output message="tns:DuplicateAccounts_SaveSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetReceptionistAll">
+      <wsdl:input message="tns:GetReceptionistAllSoapIn" />
+      <wsdl:output message="tns:GetReceptionistAllSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Buildings_GetAll">
+      <wsdl:input message="tns:Buildings_GetAllSoapIn" />
+      <wsdl:output message="tns:Buildings_GetAllSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ReceptionistBuildings_Save">
+      <wsdl:input message="tns:ReceptionistBuildings_SaveSoapIn" />
+      <wsdl:output message="tns:ReceptionistBuildings_SaveSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ReceptionistBuildings_GetByUserID">
+      <wsdl:input message="tns:ReceptionistBuildings_GetByUserIDSoapIn" />
+      <wsdl:output message="tns:ReceptionistBuildings_GetByUserIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitSummaryWLocation">
+      <wsdl:input message="tns:GetVisitSummaryWLocationSoapIn" />
+      <wsdl:output message="tns:GetVisitSummaryWLocationSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitSummaryWLocation_WithDate">
+      <wsdl:input message="tns:GetVisitSummaryWLocation_WithDateSoapIn" />
+      <wsdl:output message="tns:GetVisitSummaryWLocation_WithDateSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitSummary_WithDate">
+      <wsdl:input message="tns:VipVisitSummary_WithDateSoapIn" />
+      <wsdl:output message="tns:VipVisitSummary_WithDateSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitSummary">
+      <wsdl:input message="tns:VipVisitSummarySoapIn" />
+      <wsdl:output message="tns:VipVisitSummarySoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetByAssignedBuildings">
+      <wsdl:input message="tns:CompanyGroup_GetByAssignedBuildingsSoapIn" />
+      <wsdl:output message="tns:CompanyGroup_GetByAssignedBuildingsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetUsersToAssignBuildings">
+      <wsdl:input message="tns:GetUsersToAssignBuildingsSoapIn" />
+      <wsdl:output message="tns:GetUsersToAssignBuildingsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetByUserType">
+      <wsdl:input message="tns:Users_GetByUserTypeSoapIn" />
+      <wsdl:output message="tns:Users_GetByUserTypeSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VIP_Visits_Notification">
+      <wsdl:input message="tns:VIP_Visits_NotificationSoapIn" />
+      <wsdl:output message="tns:VIP_Visits_NotificationSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SysUsers_ReceptionistActivityReport">
+      <wsdl:input message="tns:SysUsers_ReceptionistActivityReportSoapIn" />
+      <wsdl:output message="tns:SysUsers_ReceptionistActivityReportSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_EmployeeSearch">
+      <wsdl:input message="tns:TemporaryAccess_EmployeeSearchSoapIn" />
+      <wsdl:output message="tns:TemporaryAccess_EmployeeSearchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_EmployeeSearchByEmpID">
+      <wsdl:input message="tns:TemporaryAccess_EmployeeSearchByEmpIDSoapIn" />
+      <wsdl:output message="tns:TemporaryAccess_EmployeeSearchByEmpIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VIP_SysUsers_GetFocalPoint">
+      <wsdl:input message="tns:VIP_SysUsers_GetFocalPointSoapIn" />
+      <wsdl:output message="tns:VIP_SysUsers_GetFocalPointSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Host_CheckAvailability">
+      <wsdl:input message="tns:Host_CheckAvailabilitySoapIn" />
+      <wsdl:output message="tns:Host_CheckAvailabilitySoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="SysUsersServiceSoap" type="tns:SysUsersServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ValidateLogin">
+      <soap:operation soapAction="http://tempuri.org/ValidateLogin" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidateLoginByLoginName">
+      <soap:operation soapAction="http://tempuri.org/ValidateLoginByLoginName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidateLoginByEmail">
+      <soap:operation soapAction="http://tempuri.org/ValidateLoginByEmail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAppDetails">
+      <soap:operation soapAction="http://tempuri.org/GetAppDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMenueByGroupID">
+      <soap:operation soapAction="http://tempuri.org/GetMenueByGroupID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitSummary">
+      <soap:operation soapAction="http://tempuri.org/GetVisitSummary" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMainLinksByUserName">
+      <soap:operation soapAction="http://tempuri.org/GetMainLinksByUserName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHostsByCompanyGrp">
+      <soap:operation soapAction="http://tempuri.org/GetHostsByCompanyGrp" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Applications_NotificationCount">
+      <soap:operation soapAction="http://tempuri.org/Applications_NotificationCount" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAlertByUserID">
+      <soap:operation soapAction="http://tempuri.org/GetAlertByUserID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserSearch">
+      <soap:operation soapAction="http://tempuri.org/UserSearch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllUserType">
+      <soap:operation soapAction="http://tempuri.org/GetAllUserType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteUsers">
+      <soap:operation soapAction="http://tempuri.org/DeleteUsers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteGroups">
+      <soap:operation soapAction="http://tempuri.org/DeleteGroups" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PrivilegeGroups_Delete">
+      <soap:operation soapAction="http://tempuri.org/PrivilegeGroups_Delete" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAll">
+      <soap:operation soapAction="http://tempuri.org/GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetByDivisionIDSectionID">
+      <soap:operation soapAction="http://tempuri.org/GetByDivisionIDSectionID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Updateprofile">
+      <soap:operation soapAction="http://tempuri.org/Updateprofile" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LoadUserData">
+      <soap:operation soapAction="http://tempuri.org/LoadUserData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllAGroups">
+      <soap:operation soapAction="http://tempuri.org/GetAllAGroups" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetAll">
+      <soap:operation soapAction="http://tempuri.org/CompanyGroup_GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetByID">
+      <soap:operation soapAction="http://tempuri.org/CompanyGroup_GetByID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_Save">
+      <soap:operation soapAction="http://tempuri.org/CompanyGroup_Save" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetAll_ExceptLoginUserGroup">
+      <soap:operation soapAction="http://tempuri.org/CompanyGroup_GetAll_ExceptLoginUserGroup" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyUserType_GetAll">
+      <soap:operation soapAction="http://tempuri.org/CompanyUserType_GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SysGroups_Search">
+      <soap:operation soapAction="http://tempuri.org/SysGroups_Search" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllNewGroups">
+      <soap:operation soapAction="http://tempuri.org/GetAllNewGroups" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ApprovalGroup_GetAll">
+      <soap:operation soapAction="http://tempuri.org/ApprovalGroup_GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllApprovalGroup">
+      <soap:operation soapAction="http://tempuri.org/GetAllApprovalGroup" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetApprovalGroupByID">
+      <soap:operation soapAction="http://tempuri.org/GetApprovalGroupByID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveApprovalGroup">
+      <soap:operation soapAction="http://tempuri.org/SaveApprovalGroup" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteApproveGroup">
+      <soap:operation soapAction="http://tempuri.org/DeleteApproveGroup" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ApprovalGroup_Delete">
+      <soap:operation soapAction="http://tempuri.org/ApprovalGroup_Delete" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteApprovalGroups">
+      <soap:operation soapAction="http://tempuri.org/DeleteApprovalGroups" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetActiveWID">
+      <soap:operation soapAction="http://tempuri.org/GetActiveWID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupByID">
+      <soap:operation soapAction="http://tempuri.org/GetGroupByID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupPrivileges">
+      <soap:operation soapAction="http://tempuri.org/GetGroupPrivileges" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLoadModules">
+      <soap:operation soapAction="http://tempuri.org/GetLoadModules" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFormsBelongModule">
+      <soap:operation soapAction="http://tempuri.org/GetFormsBelongModule" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveUser">
+      <soap:operation soapAction="http://tempuri.org/SaveUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveUserGroup">
+      <soap:operation soapAction="http://tempuri.org/SaveUserGroup" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllFormsGroups">
+      <soap:operation soapAction="http://tempuri.org/GetAllFormsGroups" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveFormsHistoryRecord">
+      <soap:operation soapAction="http://tempuri.org/SaveFormsHistoryRecord" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllUsersFromGroup">
+      <soap:operation soapAction="http://tempuri.org/GetAllUsersFromGroup" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="HostSearch">
+      <soap:operation soapAction="http://tempuri.org/HostSearch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EmployeeSearch">
+      <soap:operation soapAction="http://tempuri.org/EmployeeSearch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VisitorSearch">
+      <soap:operation soapAction="http://tempuri.org/VisitorSearch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyEmpType_GetAll">
+      <soap:operation soapAction="http://tempuri.org/CompanyEmpType_GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DuplicateAccounts_Search">
+      <soap:operation soapAction="http://tempuri.org/DuplicateAccounts_Search" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DuplicateAccounts_Delete">
+      <soap:operation soapAction="http://tempuri.org/DuplicateAccounts_Delete" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DuplicateAccounts_Save">
+      <soap:operation soapAction="http://tempuri.org/DuplicateAccounts_Save" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetReceptionistAll">
+      <soap:operation soapAction="http://tempuri.org/GetReceptionistAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Buildings_GetAll">
+      <soap:operation soapAction="http://tempuri.org/Buildings_GetAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReceptionistBuildings_Save">
+      <soap:operation soapAction="http://tempuri.org/ReceptionistBuildings_Save" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReceptionistBuildings_GetByUserID">
+      <soap:operation soapAction="http://tempuri.org/ReceptionistBuildings_GetByUserID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitSummaryWLocation">
+      <soap:operation soapAction="http://tempuri.org/GetVisitSummaryWLocation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitSummaryWLocation_WithDate">
+      <soap:operation soapAction="http://tempuri.org/GetVisitSummaryWLocation_WithDate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitSummary_WithDate">
+      <soap:operation soapAction="http://tempuri.org/VipVisitSummary_WithDate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitSummary">
+      <soap:operation soapAction="http://tempuri.org/VipVisitSummary" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetByAssignedBuildings">
+      <soap:operation soapAction="http://tempuri.org/CompanyGroup_GetByAssignedBuildings" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUsersToAssignBuildings">
+      <soap:operation soapAction="http://tempuri.org/GetUsersToAssignBuildings" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetByUserType">
+      <soap:operation soapAction="http://tempuri.org/Users_GetByUserType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VIP_Visits_Notification">
+      <soap:operation soapAction="http://tempuri.org/VIP_Visits_Notification" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SysUsers_ReceptionistActivityReport">
+      <soap:operation soapAction="http://tempuri.org/SysUsers_ReceptionistActivityReport" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_EmployeeSearch">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccess_EmployeeSearch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_EmployeeSearchByEmpID">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccess_EmployeeSearchByEmpID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VIP_SysUsers_GetFocalPoint">
+      <soap:operation soapAction="http://tempuri.org/VIP_SysUsers_GetFocalPoint" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Host_CheckAvailability">
+      <soap:operation soapAction="http://tempuri.org/Host_CheckAvailability" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="SysUsersServiceSoap12" type="tns:SysUsersServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ValidateLogin">
+      <soap12:operation soapAction="http://tempuri.org/ValidateLogin" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidateLoginByLoginName">
+      <soap12:operation soapAction="http://tempuri.org/ValidateLoginByLoginName" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidateLoginByEmail">
+      <soap12:operation soapAction="http://tempuri.org/ValidateLoginByEmail" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAppDetails">
+      <soap12:operation soapAction="http://tempuri.org/GetAppDetails" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMenueByGroupID">
+      <soap12:operation soapAction="http://tempuri.org/GetMenueByGroupID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitSummary">
+      <soap12:operation soapAction="http://tempuri.org/GetVisitSummary" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMainLinksByUserName">
+      <soap12:operation soapAction="http://tempuri.org/GetMainLinksByUserName" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHostsByCompanyGrp">
+      <soap12:operation soapAction="http://tempuri.org/GetHostsByCompanyGrp" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Applications_NotificationCount">
+      <soap12:operation soapAction="http://tempuri.org/Applications_NotificationCount" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAlertByUserID">
+      <soap12:operation soapAction="http://tempuri.org/GetAlertByUserID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UserSearch">
+      <soap12:operation soapAction="http://tempuri.org/UserSearch" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllUserType">
+      <soap12:operation soapAction="http://tempuri.org/GetAllUserType" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteUsers">
+      <soap12:operation soapAction="http://tempuri.org/DeleteUsers" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteGroups">
+      <soap12:operation soapAction="http://tempuri.org/DeleteGroups" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PrivilegeGroups_Delete">
+      <soap12:operation soapAction="http://tempuri.org/PrivilegeGroups_Delete" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAll">
+      <soap12:operation soapAction="http://tempuri.org/GetAll" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetByDivisionIDSectionID">
+      <soap12:operation soapAction="http://tempuri.org/GetByDivisionIDSectionID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Updateprofile">
+      <soap12:operation soapAction="http://tempuri.org/Updateprofile" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LoadUserData">
+      <soap12:operation soapAction="http://tempuri.org/LoadUserData" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllAGroups">
+      <soap12:operation soapAction="http://tempuri.org/GetAllAGroups" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetAll">
+      <soap12:operation soapAction="http://tempuri.org/CompanyGroup_GetAll" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetByID">
+      <soap12:operation soapAction="http://tempuri.org/CompanyGroup_GetByID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_Save">
+      <soap12:operation soapAction="http://tempuri.org/CompanyGroup_Save" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetAll_ExceptLoginUserGroup">
+      <soap12:operation soapAction="http://tempuri.org/CompanyGroup_GetAll_ExceptLoginUserGroup" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyUserType_GetAll">
+      <soap12:operation soapAction="http://tempuri.org/CompanyUserType_GetAll" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SysGroups_Search">
+      <soap12:operation soapAction="http://tempuri.org/SysGroups_Search" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllNewGroups">
+      <soap12:operation soapAction="http://tempuri.org/GetAllNewGroups" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ApprovalGroup_GetAll">
+      <soap12:operation soapAction="http://tempuri.org/ApprovalGroup_GetAll" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllApprovalGroup">
+      <soap12:operation soapAction="http://tempuri.org/GetAllApprovalGroup" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetApprovalGroupByID">
+      <soap12:operation soapAction="http://tempuri.org/GetApprovalGroupByID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveApprovalGroup">
+      <soap12:operation soapAction="http://tempuri.org/SaveApprovalGroup" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteApproveGroup">
+      <soap12:operation soapAction="http://tempuri.org/DeleteApproveGroup" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ApprovalGroup_Delete">
+      <soap12:operation soapAction="http://tempuri.org/ApprovalGroup_Delete" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteApprovalGroups">
+      <soap12:operation soapAction="http://tempuri.org/DeleteApprovalGroups" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetActiveWID">
+      <soap12:operation soapAction="http://tempuri.org/GetActiveWID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupByID">
+      <soap12:operation soapAction="http://tempuri.org/GetGroupByID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupPrivileges">
+      <soap12:operation soapAction="http://tempuri.org/GetGroupPrivileges" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLoadModules">
+      <soap12:operation soapAction="http://tempuri.org/GetLoadModules" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFormsBelongModule">
+      <soap12:operation soapAction="http://tempuri.org/GetFormsBelongModule" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveUser">
+      <soap12:operation soapAction="http://tempuri.org/SaveUser" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveUserGroup">
+      <soap12:operation soapAction="http://tempuri.org/SaveUserGroup" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllFormsGroups">
+      <soap12:operation soapAction="http://tempuri.org/GetAllFormsGroups" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveFormsHistoryRecord">
+      <soap12:operation soapAction="http://tempuri.org/SaveFormsHistoryRecord" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllUsersFromGroup">
+      <soap12:operation soapAction="http://tempuri.org/GetAllUsersFromGroup" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="HostSearch">
+      <soap12:operation soapAction="http://tempuri.org/HostSearch" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EmployeeSearch">
+      <soap12:operation soapAction="http://tempuri.org/EmployeeSearch" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VisitorSearch">
+      <soap12:operation soapAction="http://tempuri.org/VisitorSearch" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyEmpType_GetAll">
+      <soap12:operation soapAction="http://tempuri.org/CompanyEmpType_GetAll" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DuplicateAccounts_Search">
+      <soap12:operation soapAction="http://tempuri.org/DuplicateAccounts_Search" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DuplicateAccounts_Delete">
+      <soap12:operation soapAction="http://tempuri.org/DuplicateAccounts_Delete" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DuplicateAccounts_Save">
+      <soap12:operation soapAction="http://tempuri.org/DuplicateAccounts_Save" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetReceptionistAll">
+      <soap12:operation soapAction="http://tempuri.org/GetReceptionistAll" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Buildings_GetAll">
+      <soap12:operation soapAction="http://tempuri.org/Buildings_GetAll" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReceptionistBuildings_Save">
+      <soap12:operation soapAction="http://tempuri.org/ReceptionistBuildings_Save" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReceptionistBuildings_GetByUserID">
+      <soap12:operation soapAction="http://tempuri.org/ReceptionistBuildings_GetByUserID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitSummaryWLocation">
+      <soap12:operation soapAction="http://tempuri.org/GetVisitSummaryWLocation" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitSummaryWLocation_WithDate">
+      <soap12:operation soapAction="http://tempuri.org/GetVisitSummaryWLocation_WithDate" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitSummary_WithDate">
+      <soap12:operation soapAction="http://tempuri.org/VipVisitSummary_WithDate" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitSummary">
+      <soap12:operation soapAction="http://tempuri.org/VipVisitSummary" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompanyGroup_GetByAssignedBuildings">
+      <soap12:operation soapAction="http://tempuri.org/CompanyGroup_GetByAssignedBuildings" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUsersToAssignBuildings">
+      <soap12:operation soapAction="http://tempuri.org/GetUsersToAssignBuildings" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Users_GetByUserType">
+      <soap12:operation soapAction="http://tempuri.org/Users_GetByUserType" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VIP_Visits_Notification">
+      <soap12:operation soapAction="http://tempuri.org/VIP_Visits_Notification" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SysUsers_ReceptionistActivityReport">
+      <soap12:operation soapAction="http://tempuri.org/SysUsers_ReceptionistActivityReport" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_EmployeeSearch">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccess_EmployeeSearch" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_EmployeeSearchByEmpID">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccess_EmployeeSearchByEmpID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VIP_SysUsers_GetFocalPoint">
+      <soap12:operation soapAction="http://tempuri.org/VIP_SysUsers_GetFocalPoint" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Host_CheckAvailability">
+      <soap12:operation soapAction="http://tempuri.org/Host_CheckAvailability" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="SysUsersService">
+    <wsdl:port name="SysUsersServiceSoap" binding="tns:SysUsersServiceSoap">
+      <soap:address location="http://localhost:60106/SysUsersService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="SysUsersServiceSoap12" binding="tns:SysUsersServiceSoap12">
+      <soap12:address location="http://localhost:60106/SysUsersService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

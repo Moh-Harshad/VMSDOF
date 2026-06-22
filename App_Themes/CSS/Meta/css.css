@@ -1,0 +1,408 @@
+.dgheader
+{
+	font-weight: bold;
+	font-size: 9pt;
+	color: white;
+	font-family: Tahoma;
+	background-color: #5c7f3f;
+}
+
+.dgitems
+{
+	font-size: 8pt;
+	font-family: Tahoma;
+	background-color: white;
+}
+.RedStyle
+{
+	
+	FONT-WEIGHT: bold;
+    FONT-SIZE: 9pt;
+    COLOR:Red;
+    FONT-FAMILY:Verdana;
+    border:BorderStyle="Groove"
+}	
+
+.BlueStyle
+{
+	
+ /*FONT-WEIGHT: bold;*/
+    FONT-SIZE: 9pt;
+    COLOR:blue;
+    FONT-FAMILY:Verdana;
+   
+}	
+
+
+
+.oppbody 
+	{
+	SCROLLBAR-FACE-COLOR: #0267a9;
+	SCROLLBAR-HIGHLIGHT-COLOR: #15bdff;
+	SCROLLBAR-SHADOW-COLOR: #15bdff;
+	SCROLLBAR-3DLIGHT-COLOR: #15bdff;
+	SCROLLBAR-ARROW-COLOR: #15bdff; 
+	SCROLLBAR-TRACK-COLOR: #006aa9; 
+	SCROLLBAR-DARKSHADOW-COLOR: #000000
+	}
+
+. BODY 
+	{
+      scrollbar-face-color: #848684;/*#DBDEEA;*/
+      scrollbar-arrow-color: #6663AB;
+      scrollbar-base-color: #989CC5;
+      scrollbar-track-color: #989CC5;
+      font-family: Arial;
+      font-size: 8pt;
+    }
+
+
+.title
+	{   
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 10pt;
+    COLOR: #000000;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+	}
+
+
+.marq
+	{
+ /*FONT-WEIGHT: bold;*/
+    FONT-SIZE: 8pt;
+    COLOR: #000000;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none	
+	}
+.text
+	{
+    FONT-SIZE: 9pt;
+    COLOR: #000000;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+	}
+
+.textr
+	{
+    FONT-SIZE: 9pt;
+    COLOR: #ff0000;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+	}
+.tit1
+	{
+	    FONT-WEIGHT: bold;
+		FONT-SIZE:9pt;
+		COLOR: #024181;
+		FONT-FAMILY: tahoma;
+		TEXT-DECORATION: none
+	}
+
+.links
+{
+    FONT-SIZE: 10pt;
+    COLOR: #0000ff;
+    font-weight:bold;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+.pagetxt
+{
+
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 8pt;
+    COLOR: #848684;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+
+.titletxt
+{
+
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 8pt;
+    COLOR: #024168;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+.titletxt123
+{
+
+    /*FONT-WEIGHT: bold;*/
+    FONT-SIZE: 5pt;
+    COLOR: #024168;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+
+.titletxt1234
+{
+
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 8pt;
+    COLOR: #024168;
+   /* FONT-FAMILY: tahoma;*/
+    TEXT-DECORATION: none
+}
+
+
+.normaltxt
+{
+    FONT-SIZE:8pt;
+    COLOR: COLOR:#848684; /*#024181;*/
+    FONT-FAMILY: tahoma;
+   /*  font-weight:bold;*/
+  
+    TEXT-DECORATION: none
+}
+.helptxt
+{
+    FONT-SIZE:10pt;
+    COLOR: COLOR:#848684; /*#024181;*/
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+.helptitle
+{
+    FONT-SIZE:9pt;
+    font-weight:bold;
+    COLOR: COLOR:#848684; /*#024181;*/
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+
+.hnormaltxt
+{
+	FONT-WEIGHT: bold;
+FONT-SIZE:11pt;
+    COLOR: #000000;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none	
+}
+
+.bnormaltxt
+{
+	FONT-WEIGHT: bold;
+FONT-SIZE:9pt;
+    COLOR: black;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none	
+}
+
+.msg2
+{	font-family:Tahoma ;
+	color:blue;
+	/*font-weight:none;*/
+	FONT-SIZE: 8pt;	
+}
+
+.admintitle
+{   color:#000000;/*#00309C;*/
+	font-size:11pt;
+	
+	font-family:Tahoma;
+	font-weight:bold;
+	
+}
+.error1
+{
+	font-family:Tahoma ;
+	color:red;
+	
+	font-weight:bold;
+	FONT-SIZE: 8pt;	
+}
+.tableprop
+{
+}
+.thanx
+{
+	font-weight:bold ;
+	font-size:11pt;
+	font-family:Tahoma ;
+	color:#00293C;
+	
+	
+}
+.tableheader
+{
+	font-family:Tahoma;
+	color:Black;
+	
+	font-size:10pt;
+}
+.tablenormal
+{
+	font-family:Tahoma;
+	color:#000066;
+	font-size:8pt;
+}	
+
+
+.glinks
+{
+	FONT-SIZE: 9pt;
+   /* COLOR: #0000ff;*/
+   COLOR: #024168;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none;
+    
+    
+	font-weight: none;
+	/*font-size: 9pt;
+	COLOR: #0000ff;
+	font-family: tahoma;
+	text-decoration: none;*/
+}
+
+.menulinks
+{
+    FONT-SIZE: 6pt;
+     font-weight:bold;
+    COLOR: #000000;
+     /*COLOR:#848684;*/
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+.menulinks123
+{
+    FONT-SIZE: 8pt;
+     font-weight:bold;
+    /*COLOR: #000000;*/
+     COLOR:#848684;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+.menulinkscomp
+{
+    FONT-SIZE: 8pt;
+     font-weight:bold;
+    /*COLOR: #000000;*/
+     COLOR:#000000;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+
+
+
+
+.alllinks
+{
+    FONT-SIZE: 9pt;
+     font-weight:bold;
+    /*COLOR: #000000;*/
+     COLOR:#848684;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+.alllinks123
+{
+    FONT-SIZE: 8pt;
+     font-weight:bold;
+    COLOR: #000000;
+    /* COLOR:#848684;*/
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+
+.nmenulinks
+{
+    FONT-SIZE: 6pt;
+     font-weight:bold;
+    COLOR: #000000;
+     /*COLOR:#848684;*/
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+.mainmenulink
+{
+    FONT-SIZE: 8pt;
+     font-weight:bold;
+    /*COLOR: #000000;*/
+     COLOR:#000000;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none
+}
+
+
+.llinks
+{
+	 border-left-color: #0097d5;
+	 BORDER-BOTTOM-COLOR: black;
+ BORDER-RIGHT-COLOR: black;
+   BORDER-TOP-COLOR: #0097d5;
+   
+	 border-width:thick;
+	 FONT: 8pt verdana; 
+	 color:black;
+	 WIDTH: 80px;
+	
+	   HEIGHT: 25px; BACKGROUND-COLOR:#b2aabf; 
+	  
+	 /*
+    FONT-SIZE: 9pt;
+    COLOR: #0000ff;
+    FONT-FAMILY: tahoma;*/
+    TEXT-DECORATION: none
+}
+.button
+{
+	background-color:#D4D0C8;
+	color:Black;
+	font-weight:bold;
+}
+.htitlelab
+{
+	FONT-WEIGHT: bold;
+FONT-SIZE:8pt;
+    COLOR: #000000;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none	
+}
+.hnormallab
+{
+	FONT-WEIGHT: normal;
+FONT-SIZE:8pt;
+    COLOR: #000000;
+    FONT-FAMILY: tahoma;
+    TEXT-DECORATION: none	
+}
+
+.hbutton
+{
+	background-color:#c7e2b1;
+	color:Black;
+	font-weight:bold;
+}
+
+.hotlinks {
+	FONT-SIZE: 12px; COLOR: #33414a; FONT-FAMILY: Tahoma; TEXT-DECORATION: none
+}
+.bluetxt
+{
+	font-weight: bold;
+	font-size: 8pt;
+	color: blue;
+	font-family: tahoma;
+	text-decoration: none;
+}
+.tableStyle
+{
+	border-right: #5c7f3f thin outset;
+	border-top: #5c7f3f thin outset;
+	border-left: #5c7f3f thin outset;
+	border-bottom: #5c7f3f thin outset;
+}

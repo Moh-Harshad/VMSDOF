@@ -1,0 +1,585 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="btnClearResource1.Text" xml:space="preserve">
+    <value>تفريغ الحقول</value>
+  </data>
+  <data name="btnClearResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnPreviewResource1.Text" xml:space="preserve">
+    <value>تحديث الشعار</value>
+  </data>
+  <data name="btnPreviewResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="btnSaveResource1.Text" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="btnSaveResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.Calendar.CellDayFormat" xml:space="preserve">
+    <value>%d</value>
+  </data>
+  <data name="dteCloseResource1.Calendar.ColumnHeaderImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.Calendar.ColumnHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.Calendar.DateRangeSeparator" xml:space="preserve">
+    <value> - </value>
+  </data>
+  <data name="dteCloseResource1.Calendar.DayCellToolTipFormat" xml:space="preserve">
+    <value>dddd, MMMM dd, yyyy</value>
+  </data>
+  <data name="dteCloseResource1.Calendar.FastNavigationNextImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.Calendar.FastNavigationNextText" xml:space="preserve">
+    <value>&amp;gt;&amp;gt;</value>
+  </data>
+  <data name="dteCloseResource1.Calendar.FastNavigationPrevImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.Calendar.FastNavigationPrevText" xml:space="preserve">
+    <value>&amp;lt;&amp;lt;</value>
+  </data>
+  <data name="dteCloseResource1.Calendar.NavigationNextImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.Calendar.NavigationNextText" xml:space="preserve">
+    <value>&amp;gt;</value>
+  </data>
+  <data name="dteCloseResource1.Calendar.NavigationPrevImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.Calendar.NavigationPrevText" xml:space="preserve">
+    <value>&amp;lt;</value>
+  </data>
+  <data name="dteCloseResource1.Calendar.RowHeaderImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.Calendar.RowHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.Calendar.TitleFormat" xml:space="preserve">
+    <value>MMMM yyyy</value>
+  </data>
+  <data name="dteCloseResource1.Calendar.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.Calendar.ViewSelectorImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.Calendar.ViewSelectorText" xml:space="preserve">
+    <value>x</value>
+  </data>
+  <data name="dteCloseResource1.DateInput.Label" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.DateInput.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.DatePopupButton.ToolTip" xml:space="preserve">
+    <value>Open the calendar popup.</value>
+  </data>
+  <data name="dteCloseResource1.TimePopupButton.ToolTip" xml:space="preserve">
+    <value>Open the time view popup.</value>
+  </data>
+  <data name="dteCloseResource1.TimeView.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.TimeView.HeaderText" xml:space="preserve">
+    <value>Time Picker</value>
+  </data>
+  <data name="dteCloseResource1.TimeView.TimeFormat" xml:space="preserve">
+    <value>t</value>
+  </data>
+  <data name="dteCloseResource1.TimeView.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteCloseResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.Calendar.CellDayFormat" xml:space="preserve">
+    <value>%d</value>
+  </data>
+  <data name="dteDisableResource1.Calendar.ColumnHeaderImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.Calendar.ColumnHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.Calendar.DateRangeSeparator" xml:space="preserve">
+    <value> - </value>
+  </data>
+  <data name="dteDisableResource1.Calendar.DayCellToolTipFormat" xml:space="preserve">
+    <value>dddd, MMMM dd, yyyy</value>
+  </data>
+  <data name="dteDisableResource1.Calendar.FastNavigationNextImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.Calendar.FastNavigationNextText" xml:space="preserve">
+    <value>&amp;gt;&amp;gt;</value>
+  </data>
+  <data name="dteDisableResource1.Calendar.FastNavigationPrevImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.Calendar.FastNavigationPrevText" xml:space="preserve">
+    <value>&amp;lt;&amp;lt;</value>
+  </data>
+  <data name="dteDisableResource1.Calendar.NavigationNextImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.Calendar.NavigationNextText" xml:space="preserve">
+    <value>&amp;gt;</value>
+  </data>
+  <data name="dteDisableResource1.Calendar.NavigationPrevImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.Calendar.NavigationPrevText" xml:space="preserve">
+    <value>&amp;lt;</value>
+  </data>
+  <data name="dteDisableResource1.Calendar.RowHeaderImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.Calendar.RowHeaderText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.Calendar.TitleFormat" xml:space="preserve">
+    <value>MMMM yyyy</value>
+  </data>
+  <data name="dteDisableResource1.Calendar.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.Calendar.ViewSelectorImage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.Calendar.ViewSelectorText" xml:space="preserve">
+    <value>x</value>
+  </data>
+  <data name="dteDisableResource1.DateInput.Label" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.DateInput.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.DatePopupButton.ToolTip" xml:space="preserve">
+    <value>فتح التقويم المنبثقة.</value>
+  </data>
+  <data name="dteDisableResource1.TimePopupButton.ToolTip" xml:space="preserve">
+    <value>Open the time view popup.</value>
+  </data>
+  <data name="dteDisableResource1.TimeView.Caption" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.TimeView.HeaderText" xml:space="preserve">
+    <value>Time Picker</value>
+  </data>
+  <data name="dteDisableResource1.TimeView.TimeFormat" xml:space="preserve">
+    <value>t</value>
+  </data>
+  <data name="dteDisableResource1.TimeView.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="dteDisableResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="fuLogoResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="imgLogoResource1.AlternateText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="imgLogoResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblActive0Resource1.Text" xml:space="preserve">
+    <value>السماح بتسجيل الزيارات لمضيف غير موجود</value>
+  </data>
+  <data name="lblActive0Resource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblActive1Resource1.Text" xml:space="preserve">
+    <value>ايقاف البطاقات بشكل اوتوماتيكي</value>
+  </data>
+  <data name="lblActive1Resource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblActive2Resource1.Text" xml:space="preserve">
+    <value>اغلاق الزيارات غير المغلقة بشكل اوتوماتيكي</value>
+  </data>
+  <data name="lblActive2Resource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblActive3Resource1.Text" xml:space="preserve">
+    <value>يوجد ترابط مع برنامج التحكم بالدخول والخروج</value>
+  </data>
+  <data name="lblActive3Resource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblArabicNameResource1.Text" xml:space="preserve">
+    <value>اسم المؤسسة باللغة العربية</value>
+  </data>
+  <data name="lblArabicNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblEnableEIDAResource1.Text" xml:space="preserve">
+    <value>تفعيل الترابط مع قارئ بطاقة الامارات للهوية</value>
+  </data>
+  <data name="lblEnableEIDAResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblEnglishNameResource1.Text" xml:space="preserve">
+    <value>اسم المؤسسة باللغة الانجليزية</value>
+  </data>
+  <data name="lblEnglishNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ListItemResource1.Text" xml:space="preserve">
+    <value>نعم</value>
+  </data>
+  <data name="ListItemResource1.Value" xml:space="preserve">
+    <value>True</value>
+  </data>
+  <data name="ListItemResource10.Text" xml:space="preserve">
+    <value>لا</value>
+  </data>
+  <data name="ListItemResource10.Value" xml:space="preserve">
+    <value>False</value>
+  </data>
+  <data name="ListItemResource2.Text" xml:space="preserve">
+    <value>لا</value>
+  </data>
+  <data name="ListItemResource2.Value" xml:space="preserve">
+    <value>False</value>
+  </data>
+  <data name="ListItemResource3.Text" xml:space="preserve">
+    <value>نعم</value>
+  </data>
+  <data name="ListItemResource3.Value" xml:space="preserve">
+    <value>True</value>
+  </data>
+  <data name="ListItemResource4.Text" xml:space="preserve">
+    <value>لا</value>
+  </data>
+  <data name="ListItemResource4.Value" xml:space="preserve">
+    <value>False</value>
+  </data>
+  <data name="ListItemResource5.Text" xml:space="preserve">
+    <value>نعم</value>
+  </data>
+  <data name="ListItemResource5.Value" xml:space="preserve">
+    <value>True</value>
+  </data>
+  <data name="ListItemResource6.Text" xml:space="preserve">
+    <value>لا</value>
+  </data>
+  <data name="ListItemResource6.Value" xml:space="preserve">
+    <value>False</value>
+  </data>
+  <data name="ListItemResource7.Text" xml:space="preserve">
+    <value>نعم</value>
+  </data>
+  <data name="ListItemResource7.Value" xml:space="preserve">
+    <value>True</value>
+  </data>
+  <data name="ListItemResource8.Text" xml:space="preserve">
+    <value>لا</value>
+  </data>
+  <data name="ListItemResource8.Value" xml:space="preserve">
+    <value>False</value>
+  </data>
+  <data name="ListItemResource9.Text" xml:space="preserve">
+    <value>نعم</value>
+  </data>
+  <data name="ListItemResource9.Value" xml:space="preserve">
+    <value>True</value>
+  </data>
+  <data name="PageResource1.Title" xml:space="preserve">
+    <value>:: Visitor Management Portal ::</value>
+  </data>
+  <data name="rblAllowUnAvailableResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rblAutoCloseResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rblAutoDisableResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rblEnableEIDAResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="rblIntegratedResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtCompanyArabNameResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtCompanyArabNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtCompanyNameResource1.Text" xml:space="preserve">
+    <value />
+  </data>
+  <data name="txtCompanyNameResource1.ToolTip" xml:space="preserve">
+    <value />
+  </data>
+  <data name="lblEnableVIPWelcomeNotificationResource1.Text" xml:space="preserve">
+    <value>تمكين كبار الشخصيات ترحيب الإشعار</value>
+  </data>
+  <data name="lblParcelDeliveryNotificationResource1.Text" xml:space="preserve">
+    <value>تمكين الطرود الإشعار التسليم إلى المضيف (العربية)</value>
+  </data>
+  <data name="lblPreRegistrationToApproverResource1.Text" xml:space="preserve">
+    <value>تمكين ماقبل تسجيل الإشعار إلى الموافق</value>
+  </data>
+  <data name="lblVisitorCheckInNotificationResource1.Text" xml:space="preserve">
+    <value>إرسال إشعار إلى المضيف عند تسجيل الدخول</value>
+  </data>
+  <data name="lblVisitorCheckOutNotificationResource1.Text" xml:space="preserve">
+    <value>إرسال إشعار إلى المضيف عند تسجيل الخروج</value>
+  </data>
+  <data name="lblVisitorPreRegistrationResource1.Text" xml:space="preserve">
+    <value>تمكين الإشعار المسبق التسجيل في الزوار</value>
+  </data>
+  <data name="lblEnableDSResource1.Text" xml:space="preserve">
+    <value>تمكين مسح الوثيقة</value>
+  </data>
+  <data name="lbllblAutoscan.text" xml:space="preserve">
+    <value>مسح تلقائيا</value>
+  </data>
+  <data name="chkEmailResource1.Text" xml:space="preserve">
+    <value>  </value>
+  </data>
+  <data name="chkSmsResource1.ToolTip" xml:space="preserve">
+    <value>رسالة نصية</value>
+  </data>
+  <data name="lblCompanyDetailsResource1.Text" xml:space="preserve">
+    <value>بيانات الشركة</value>
+  </data>
+  <data name="lblCompanyLogoResource1.Text" xml:space="preserve">
+    <value>شعار المؤسسة</value>
+  </data>
+  <data name="lblNotificationsResource1.Text" xml:space="preserve">
+    <value>الاشعارات</value>
+  </data>
+  <data name="lblTimeInternalSettingsResource1.Text" xml:space="preserve">
+    <value>اعدادات الوقت</value>
+  </data>
+  <data name="lblVisitIntervalResource1.Text" xml:space="preserve">
+    <value>تعيين عداد الزيارة (دقائق)</value>
+  </data>
+  <data name="lblVisitTimeResource1.Text" xml:space="preserve">
+    <value>تعيين وقت الزيارة (دقائق)</value>
+  </data>
+  <data name="lblAutoCloseVistTimeResource1.Text" xml:space="preserve">
+    <value>وقت اغلاق الزيارات بشكل اوتوماتيكي</value>
+  </data>
+  <data name="MsgSuccssAdd" xml:space="preserve">
+    <value>تمت عملية الحفظ بنجاح</value>
+  </data>
+  <data name="chkEmailResource1.ToolTip" xml:space="preserve">
+    <value>البريد الالكتروني</value>
+  </data>
+  <data name="chkSmsResource1.text" xml:space="preserve">
+    <value>  </value>
+  </data>
+  <data name="lblEndVisitHour.text" xml:space="preserve">
+    <value>تعيين ساعة انتهاء الزيارة</value>
+  </data>
+  <data name="lblStartVisitHour.text" xml:space="preserve">
+    <value>تعيين بدء ساعة الزيارة </value>
+  </data>
+  <data name="lblGP.Text" xml:space="preserve">
+    <value>الفترة المسموحة (دقائق)</value>
+  </data>
+  <data name="ddlPleaseSelect" xml:space="preserve">
+    <value>--اختر--</value>
+  </data>
+  <data name="lblVisitTypeRes.Text" xml:space="preserve">
+    <value>نوع الزيارة</value>
+  </data>
+  <data name="lblWorkflowSettingRes.Text" xml:space="preserve">
+    <value>إعداد سير العمل</value>
+  </data>
+  <data name="lblApproveReject.Text" xml:space="preserve">
+    <value>الموافقة / الرفض</value>
+  </data>
+  <data name="lblVisitRequestorRes.Text" xml:space="preserve">
+    <value>طالب الزيارة</value>
+  </data>
+  <data name="lblMedia.text" xml:space="preserve">
+    <value>اعدادات الميديا</value>
+  </data>
+  <data name="lblFromDate.text" xml:space="preserve">
+    <value>من</value>
+  </data>
+  <data name="lblToDate.text" xml:space="preserve">
+    <value>الى</value>
+  </data>
+  <data name="lblSurevyLink.Text" xml:space="preserve">
+    <value>رابط الأستبيان</value>
+  </data>
+  <data name="lblSurevySetting.Text" xml:space="preserve">
+    <value>اعدادات الأستبيان</value>
+  </data>
+  <data name="lblSurveyRes.Text" xml:space="preserve">
+    <value>اعدادات إستببيان</value>
+  </data>
+  <data name="lblVideoPath.Text" xml:space="preserve">
+    <value>مكان الفيديو</value>
+  </data>
+  <data name="MsgErrExists" xml:space="preserve">
+    <value>Already Exists</value>
+  </data>
+  <data name="MsgErrSaving" xml:space="preserve">
+    <value>Error While Saving</value>
+  </data>
+  <data name="MsgErrupdate" xml:space="preserve">
+    <value>Error While Updating</value>
+  </data>
+  <data name="MsgSuccssAdd1" xml:space="preserve">
+    <value>تمت عملية الحفظ بنجاح</value>
+  </data>
+  <data name="MsgSuccssupdate" xml:space="preserve">
+    <value>تمت عملية الحفظ بنجاح</value>
+  </data>
+  <data name="lblVehGraceFrom.Text" xml:space="preserve">
+    <value>الفترة المسموحة للمركبات من (دقائق)</value>
+  </data>
+  <data name="lblVehGraceTo.Text" xml:space="preserve">
+    <value>الفترة المسموحة للمركبات الى (دقائق)</value>
+  </data>
+  <data name="lblTermsandCondition.Text" xml:space="preserve">
+    <value>أحكام وشروط</value>
+  </data>
+  <data name="lblbody_Ar.Text" xml:space="preserve">
+    <value>أحكام وشروط</value>
+  </data>
+  <data name="lblbody_en.Text" xml:space="preserve">
+    <value>أحكام وشروط</value>
+  </data>
+  <data name="lblCutOfTime.text" xml:space="preserve">
+    <value>وقت الخروج النهائي</value>
+  </data>
+</root>

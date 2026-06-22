@@ -1,0 +1,111 @@
+
+.wizard-steps-panel {
+    position: relative;
+    height: auto;
+    display: block;
+    border-bottom: 0px solid #862b68;
+    margin: 15px 0 5px 0;
+    background-color: #fff;
+    padding: 15px 5px 5px 5px;
+    box-shadow: 2px 4px 10px -4px #c3c3c9;
+}
+ 
+
+  .wizard-steps-panel .step-number{
+    display: inline-block;
+    text-align: center;
+    font-size: 26px;
+    position: relative;
+  }
+
+  .wizard-steps-panel .step-number .number{
+    width: 1.7em;
+    height: 1.7em;
+    background-color: #fff;
+    color: #dedede;
+    margin-left: calc(50% - 1.8em / 2 );
+    border: 2px solid #dedede;
+    border-radius: 1.7em;
+  }
+
+.wizard-steps-panel .step-number.doing .number,
+.wizard-steps-panel .step-number.doing .number:after,
+.wizard-steps-panel .step-number.doing .number:before {
+    background-color: #fff;
+    border: 2px solid #4caf50;
+    color: #4caf50;
+}
+
+.wizard-steps-panel .step-number.done .number,
+.wizard-steps-panel .step-number.done .number:after,
+.wizard-steps-panel .step-number.done .number:before {
+    background-color: #fff;
+    border: 2px solid #4caf50;
+    color: #4caf50;
+}
+  
+  .wizard-steps-panel .step-number .number:before {
+    content: ' ';
+    position: absolute;
+    border: 2px solid #dedede;
+    border-radius: 4px;
+    left: -4px;
+    right: calc( 50% + 1.7em/2 );
+    top: calc( 1.7em / 2 );
+  }
+
+  .wizard-steps-panel .step-number .number:after  {
+    content: ' ';
+    position: absolute;
+    border: 2px solid #dedede;
+    border-radius: 4px;
+    left: calc( 50% + 1.5em/2 );
+    right: -4px;
+    top: calc( 1.7em / 2 );
+  }
+
+  .wizard-steps-panel.steps-quantity-1 .step-number {
+    width: 99%;
+  }
+
+  .wizard-steps-panel.steps-quantity-2 .step-number {
+    width: 49%;
+  }
+
+  .wizard-steps-panel.steps-quantity-3 .step-number {
+    width:calc((100% - 11px) / 3);
+  }
+
+  .wizard-steps-panel.steps-quantity-4 .step-number {
+    width: 24%;
+  }
+
+  .wizard-steps-panel.steps-quantity-5 .step-number {
+    width: 19%;
+  }
+
+  .wizard-steps-panel.steps-quantity-6 .step-number {
+    width: 15%;
+  }
+  .number .steps
+  {
+      text-align: center;
+    font-size: 13px;
+    margin: 0;
+    padding: 0;
+    display: block;
+    padding: 6px 0;
+    cursor:default;
+    text-decoration:none;
+    color:#6b6b6b;
+    font-weight:600;
+  }
+   .number .steps:hover, .number .steps:active,  .number .steps:focus
+   {
+         text-decoration:none;         
+    color:#6b6b6b;
+       }
+       
+       
+ 
+ 

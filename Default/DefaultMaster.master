@@ -1,0 +1,377 @@
+﻿<%@ Master Language="VB" CodeFile="DefaultMaster.master.vb" Inherits="Default_DefaultMaster" %>
+
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="ajaxToolkit" %>
+<%@ Import Namespace="Smartv.UTILITIES" %>
+<%@ Register Src="~/UserControls/NewTop.ascx" TagName="NewTop" TagPrefix="uc1" %>
+<!DOCTYPE html>
+<html lang="en">
+<head id="Head1" runat="server">
+    <title>:: Visitor Management Portal::</title>
+    <meta content="" charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=11" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1" />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <link rel="icon" href="../assets/img/favicon.png" />
+    <!-- Favicon -->
+    <script type="text/javascript">
+        function HideModalBackground() {
+            $(".modal-backdrop").hide();
+        }
+
+        function ShowMessage1(message, messagetype) {
+            try {
+                Lobibox.alert(messagetype, //AVAILABLE TYPES: "error", "info", "success", "warning"
+                    {
+                        msg: message,
+                        width: "401",
+                        autoload: true,     // Auto load from given url when window is created
+                        loadMethod: 'GET',    // Ajax method to load content
+                        showAfterLoad: true
+                    });
+
+            } catch (e) {
+            }
+        }
+        function ShowMessage(message, messagetype) {
+            Lobibox.notify(messagetype, {
+                sound: false,
+                msg: message,
+                delayIndicator: false
+            });
+        }
+
+        function ShowConfirm(ctrl, message, ctrlType) {
+            Lobibox.confirm({
+                msg: message,
+                title: 'Notification',
+                callback: function ($this, type, ev) {
+                    if (type == 'yes') {
+                        
+                        var x = $(ctrl).parent(ctrlType).find('input[data-cancel="cancel"]');
+                        x.click();
+
+
+                    }
+                    else {
+                        return false;
+                    }
+                    //Your code goes here
+                }
+            });
+            return false;
+        }
+
+        function confirmDelete(gvName) {
+            var TargetBaseControl = null;
+            try {
+                //get target base control.
+                TargetBaseControl = document.getElementById(gvName);
+
+            }
+            catch (err) {
+                TargetBaseControl = null;
+            }
+
+            if (TargetBaseControl == null) {
+                alert('No Data')
+                return false;
+            }
+            //get all the control of the type INPUT in the base control.
+            var Inputs = TargetBaseControl.getElementsByTagName("input");
+            var TargetChildControl = "chk";
+            for (var n = 0; n < Inputs.length; ++n) {
+                
+                if (Inputs[n].type == 'checkbox' && Inputs[n].checked && Inputs[n].id.indexOf(TargetChildControl, 0) >= 0) {
+                    return confirm($("#hfDeleteMsg").val());
+                   
+                }
+            }
+            var lang = $("#hfMasterLang").val();
+            if (lang == 0) {
+                alert('Please select from the list');
+            }
+            else {
+                alert('الرجاء الاختيار من القائمة');
+            }
+            
+            return false;
+        }
+
+
+    </script>
+    <!--====new CSS Added=====-->
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="../assets/css/custom.css" rel="stylesheet" />
+    <link href="../assets/css/animations.css" rel="stylesheet" />
+    <link href="../assets/css/animate.css" rel="stylesheet" />
+    <link href="../assets/css/font-awesome.min.css" rel="stylesheet" />
+    
+   
+    <!--====new CSS Added=====-->
+    <link href="../Styles/jquery.timepicker.css" rel="stylesheet" type="text/css" />
+    <link href="../Styles/Load.css" rel="stylesheet" type="text/css" />
+    <link href="../Styles/lobibox.css" rel="stylesheet" type="text/css" />
+    <link href="../Styles/SearchableDropDownList.css" rel="stylesheet" type="text/css" />
+    <%-- theme css --%>
+    <link href="../App_Themes/blue/blue.css" type="text/css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+ 
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div id="divloading" class="loading" style="z-index: 999999 !important;">
+            <div class="lds-facebook center-loading">
+                <div>
+                </div>
+                <div>
+                </div>
+                <div>
+                </div>
+            </div>
+            <%-- <div class="mesh-loader">
+            <div class="set-one">
+                <div class="circle">
+                </div>
+                <div class="circle">
+                </div>
+            </div>
+            <div class="set-two">
+                <div class="circle">
+                </div>
+                <div class="circle">
+                </div>
+            </div>
+        </div>--%>
+            <%-- <asp:Image ID="imgRequestLoad" runat="server" ImageUrl="~/Images/loading.gif" />--%>
+        </div>
+        <AjaxToolkit:ToolkitScriptManager ID="ToolkitScriptManager1" runat="server" CombineScripts="false" EnablePartialRendering="true">
+            <Scripts>
+                <asp:ScriptReference Path="~/Scripts/jquery-2.1.4.js" />
+                <asp:ScriptReference Path="~/Scripts/jquery.timepicker.js" />
+                <asp:ScriptReference Path="~/Scripts/Lobibox.js" />
+                <asp:ScriptReference Path="~/assets/js/bootstrap.min.js" />
+                <asp:ScriptReference Path="~/assets/js/svCustom.js" />
+                <asp:ScriptReference Path="~/assets/js/jquery-ui.js" />
+                <asp:ScriptReference Path="~/Scripts/SearchableDropDownList.js" />
+                <asp:ScriptReference Path="~/Scripts/moment.js" />
+                <asp:ScriptReference Path="~/Scripts/bootstrap-multiselect.js" />
+              
+            </Scripts>
+            
+        </AjaxToolkit:ToolkitScriptManager>
+        <script type="text/javascript">
+            Sys.WebForms.PageRequestManager.getInstance().add_beginRequest(startRequest);
+            Sys.WebForms.PageRequestManager.getInstance().add_endRequest(function (evt, args) {
+                endRequest();
+                ActiveTab();
+            });
+            function startRequest(sender, e) {
+                document.getElementById('divloading').style.height = document.body.scrollHeight;
+                document.getElementById('divloading').style.display = "block";
+
+            }
+            function endRequest() {
+                document.getElementById('divloading').style.display = "none";
+                try {
+                    $("select").select2();
+                }
+                catch (ex) {
+                }
+            }
+            function ActiveTab() {
+                $('a[data-toggle="tab"]').click(function () {
+                    $("#hfTab").val("");
+                    $("#hfTab").val($(this).attr('href'));
+                });
+
+                var lastTab = $("#hfTab").val();
+                if (lastTab) {
+                    $('[href="' + lastTab.replace(/,/g, "") + '"]').tab('show');
+                }
+            }
+            //$(document).ready(() => {
+            //     var lang = $("#hfMasterLang").val();
+            //    $("body").removeClass();
+
+            //    if (lang == 0) {
+            //        $("body").addClass("english");
+            //    }
+            //    else {
+            //        $("body").addClass("arabic");
+            //    }
+            //});
+           
+           
+        </script>
+        <!--
+        <script>
+            $(document).ready(function () {
+                if ($('.ui-autocomplete').css('display') == 'block') {
+                    $('.ui-autocomplete').addClass('ui-autocomplete1');
+                    alert('windowsopen');
+                }
+            });
+        </script>
+        -->
+        
+        <div class="header" id="header">
+            <div class="container-fluid">
+                <%--<a href="#menu-toggle" id="menu-toggle" class="toggleicomoons"><span class="icon-toggle">
+            </span></a>--%>
+                <a href="#menu-toggle" id="menu-toggle"><i class="fa fa-navicon"></i></a>
+                <div class="navbar navbar-default" role="navigation">
+                    <asp:HyperLink ID="hlHome" runat="server" NavigateUrl="~/Default/Default.aspx" CssClass="l-logo">
+                        <asp:Image ID="imgBuildingLogo" ImageUrl="../assets/img/logo-adoff.png" runat="server" />
+                        <div class="clear">
+                        </div>
+                    </asp:HyperLink>
+                    <div class="logocenter">
+                        <asp:Label ID="lblVMS" runat="server" CssClass="topheaderlbl"></asp:Label>
+                    </div>
+                    <div class="right_menu">
+                        <div class="loginDetails">
+                            <ul>
+                                <li>
+                                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                                        <span class="sr-only">Toggle navigation</span> <span class="icon-bar"></span><span
+                                            class="icon-bar"></span><span class="icon-bar"></span>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="collapse navbar-collapse RadMenu_Default-bg wrapperarea" id="bs-example-navbar-collapse-1">
+                        <div id="content-1" class="content-bar-scroll">
+                            <uc1:NewTop ID="NewTop1" runat="server" />
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+        <div class="header-signout-block clearfix">
+            <div class="pull-right menu-icons-img">
+                <div class="menu-icons-img-inner"></div>
+            </div>
+            <div class="drd-header first-drdheader">
+                <asp:HyperLink ID="hlLogOut" runat="server" CssClass="rmRootLink" NavigateUrl="~/Default/Logout.aspx" meta:resourcekey="lblLogout">
+                <span class="rmText">
+                        <span class="icon-signout icontxt">
+                            <span class="iconlabel"></span>
+                        </span>
+                    </span>
+                </asp:HyperLink>
+            </div>
+
+            <div class="drd-header">
+                <a href="#" class="avatar-img-block" title="">
+                    <span class="avatar-user-logo">
+                        <img src="../assets/img/user-avatar.jpg" alt="[Image: User Avatar]" title="User Avatar">
+                    </span>
+                    <span class="avatar-user-content">
+                        <asp:Label ID="lblLoginName" runat="server"></asp:Label>
+                    </span>
+                </a>
+            </div>
+
+            <div class="drd-header">
+                <asp:HyperLink ID="hlNotification" runat="server" CssClass="notfications">
+                    <i class="fa fa-bell-o" aria-hidden="true"></i>
+                    <span id="spanNotification" runat="server" class="number"></span>
+                </asp:HyperLink>
+            </div>
+            <div class="drd-header">
+                <asp:DropDownList ID="ddlLang" runat="server" AutoPostBack="true"></asp:DropDownList>
+            </div>
+            <!--
+             <div class="drd-header">
+                 <input type="text" class="form-control" placeholder="Search" />
+                 <i class="fa fa-search" aria-hidden="true"></i>
+             </div>
+           -->
+        </div>
+
+        <div class="clear">
+        </div>
+        <div class="container-interfluid">
+            <div class="container-fluid    " id="wrapper">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+                <asp:HiddenField ID="hfMasterLang" runat="server" ClientIDMode="Static" />
+                <asp:HiddenField ID="hfDeleteMsg" runat="server" ClientIDMode="Static" />
+            </div>
+            <div class="footer" id="footer">
+                Copyright &copy;
+            <script>            document.write(new Date().getFullYear());</script>
+                | Smart Vision for Information Systems | All Rights Reserved
+            <asp:Label ID="Lbversion" SkinID="versiontxt" runat="server">الإصدار 1.0</asp:Label>
+            </div>
+        </div>
+    </form>
+    <script>
+        if (Sys.WebForms.PageRequestManager) {
+            var prm = Sys.WebForms.PageRequestManager.getInstance();
+            prm._findNearestElement = function (uniqueID) {
+                while (uniqueID.length > 0) {
+                    var clientID = this._uniqueIDToClientID(uniqueID);
+                    var element = document.getElementById(clientID);
+                    if (element) {
+                        return element;
+                    }
+                    var indexOfFirstDollar = uniqueID.indexOf('$', 1);
+                    if (indexOfFirstDollar === -1) {
+                        return null;
+                    }
+                    uniqueID = uniqueID.substring(indexOfFirstDollar + 1, uniqueID.length);
+                }
+                return null;
+            };
+        }
+        $(document).ready(function () {
+            try {
+                $("select").select2();
+            }
+            catch (ex) {
+            }
+
+            ActiveTab()
+
+        });
+    </script>
+    <script type="text/javascript">
+        $("#menu-toggle").click(function (e) {
+            e.preventDefault();
+            var element = $(".wrapperarea");
+            element.toggleClass("toggled");
+            if (element.hasClass("toggled")) {
+                localStorage.setItem('toggled', 'true');
+            } else {
+                localStorage.setItem('toggled', 'false');
+            }
+        });
+
+        var element = $(".wrapperarea");
+        var toggled = localStorage.getItem('toggled');;
+        element.toggleClass("toggled");
+
+        if (toggled == "true")
+            element.addClass("toggled");
+        else
+            element.removeClass("toggled");
+
+    </script>
+    <script>
+        $(".menu-icons-img").click(function () {
+            $(".header-signout-block").toggleClass("header-signout-block-add");
+            $(".container-interfluid").toggleClass("container-interfluid-add");
+            $(".navbar-default").toggleClass("navbar-default-add");
+            $(".menu-icons-img").toggleClass("menu-icons-img-add");
+        });
+    </script>
+    </body>
+</html>

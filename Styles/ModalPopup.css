@@ -1,0 +1,19 @@
+﻿  .modalBackground
+        {
+            background-color: Black;
+            filter: alpha(opacity=60);
+            opacity: 0.6;
+            
+        }
+
+ 
+       .modalPopup {
+background-color: #FFFFFF;
+width: 480px;
+border-radius: 12px;
+padding: 0;
+position:fixed !important;
+left:50%;
+margin-left:-175px;
+top:100px;
+}

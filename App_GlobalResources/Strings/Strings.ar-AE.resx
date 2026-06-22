@@ -1,0 +1,855 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="imgClear" xml:space="preserve">
+    <value>مسح</value>
+  </data>
+  <data name="imgSearch" xml:space="preserve">
+    <value>بحث</value>
+  </data>
+  <data name="lblAddH" xml:space="preserve">
+    <value>إضافة سجل جديد</value>
+  </data>
+  <data name="lblSearchH" xml:space="preserve">
+    <value>البحث في البيانات</value>
+  </data>
+  <data name="lnkClose" xml:space="preserve">
+    <value>إغلاق</value>
+  </data>
+  <data name="PageDir" xml:space="preserve">
+    <value>rtl</value>
+  </data>
+  <data name="ImgDel" xml:space="preserve">
+    <value>احذف هذا</value>
+  </data>
+  <data name="imgEdit" xml:space="preserve">
+    <value>عدل هذا</value>
+  </data>
+  <data name="imgView" xml:space="preserve">
+    <value>اعرض هذا</value>
+  </data>
+  <data name="imgBack" xml:space="preserve">
+    <value>رجوع / الغاء هذا</value>
+  </data>
+  <data name="btnClear" xml:space="preserve">
+    <value>مسح</value>
+  </data>
+  <data name="btnSave" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="btnMDelete" xml:space="preserve">
+    <value>حذف متعدد</value>
+  </data>
+  <data name="SearchCriteria" xml:space="preserve">
+    <value>يوجد أكثر من 25 سجل في النظام ، يرجى كتابة معايير أكثر للبحث..</value>
+  </data>
+  <data name="DeleteConfirm" xml:space="preserve">
+    <value>هل أنت متأكد من الحذف؟</value>
+  </data>
+  <data name="DeleteNone" xml:space="preserve">
+    <value>لا يوجد بيانات</value>
+  </data>
+  <data name="DeleteSelectOne" xml:space="preserve">
+    <value>الرجاء الاختيار من القائمة</value>
+  </data>
+  <data name="btnAdd" xml:space="preserve">
+    <value>اختر</value>
+  </data>
+  <data name="btnCancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="btnPrint" xml:space="preserve">
+    <value>طباعة</value>
+  </data>
+  <data name="btnGenerate" xml:space="preserve">
+    <value>إصدار التقرير</value>
+  </data>
+  <data name="SelectPrivileges" xml:space="preserve">
+    <value>الرجاء اختيار صلاحية على الأقل لهذه المجموعة</value>
+  </data>
+  <data name="UserManual" xml:space="preserve">
+    <value>دليل المستخدم</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>إضافة/عرض الملاحظات</value>
+  </data>
+  <data name="btnHistory" xml:space="preserve">
+    <value>عرض الحركات السابق</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>--اختر--</value>
+  </data>
+  <data name="btnDownload" xml:space="preserve">
+    <value>تحميل</value>
+  </data>
+  <data name="Finish" xml:space="preserve">
+    <value>إنهاء</value>
+  </data>
+  <data name="lblAsc" xml:space="preserve">
+    <value>تصاعدي</value>
+  </data>
+  <data name="lblDesc" xml:space="preserve">
+    <value>تنازل</value>
+  </data>
+  <data name="lblExportToExcel" xml:space="preserve">
+    <value>تصدير إلى Excel</value>
+  </data>
+  <data name="lblExportToWord" xml:space="preserve">
+    <value>تصدير إلى Word</value>
+  </data>
+  <data name="lblHistoryName" xml:space="preserve">
+    <value>وصف التقرير</value>
+  </data>
+  <data name="lblOperator" xml:space="preserve">
+    <value>اختر العملية</value>
+  </data>
+  <data name="lblOrderBy" xml:space="preserve">
+    <value>الترتيب</value>
+  </data>
+  <data name="lblReportList" xml:space="preserve">
+    <value>قائمة التقارير</value>
+  </data>
+  <data name="lblSorting" xml:space="preserve">
+    <value>اختيار الحقول للفرز</value>
+  </data>
+  <data name="lblValue" xml:space="preserve">
+    <value>ادخل رقم</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>التالي</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>السابق</value>
+  </data>
+  <data name="viewDetails" xml:space="preserve">
+    <value>عرض التفاصيل</value>
+  </data>
+  <data name="btnAttachment" xml:space="preserve">
+    <value>تحميل المرفقات</value>
+  </data>
+  <data name="btnDelete" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="btnFinish" xml:space="preserve">
+    <value>إنهاء المستند</value>
+  </data>
+  <data name="oneMonth" xml:space="preserve">
+    <value>لشهر</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>المجموع</value>
+  </data>
+  <data name="btnPreview" xml:space="preserve">
+    <value>عرض</value>
+  </data>
+  <data name="btnSearch" xml:space="preserve">
+    <value>بحث</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>إعادة التحميل</value>
+  </data>
+  <data name="lbrequiredtxt" xml:space="preserve">
+    <value>*</value>
+  </data>
+  <data name="lblPageSize" xml:space="preserve">
+    <value>Page Size</value>
+  </data>
+  <data name="ddlPleaseSelect" xml:space="preserve">
+    <value>--إختر--</value>
+  </data>
+  <data name="Company" xml:space="preserve">
+    <value>الشركة</value>
+  </data>
+  <data name="Floor" xml:space="preserve">
+    <value>الطابق</value>
+  </data>
+  <data name="Host" xml:space="preserve">
+    <value>الموظف / المضيف</value>
+  </data>
+  <data name="VisitTime" xml:space="preserve">
+    <value>وقت الزيارة</value>
+  </data>
+  <data name="VisitDate" xml:space="preserve">
+    <value>تاريخ </value>
+  </data>
+  <data name="VisitorName" xml:space="preserve">
+    <value>اسم الزائر</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>إغلاق</value>
+  </data>
+  <data name="Print" xml:space="preserve">
+    <value>طباعة</value>
+  </data>
+  <data name="btnReadOwnerData" xml:space="preserve">
+    <value>قراءة البيانات</value>
+  </data>
+  <data name="Division" xml:space="preserve">
+    <value>الإدارة</value>
+  </data>
+  <data name="Function" xml:space="preserve">
+    <value>القسم</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>لا يوجد بيانات</value>
+  </data>
+  <data name="Groups" xml:space="preserve">
+    <value>الشركات</value>
+  </data>
+  <data name="Building" xml:space="preserve">
+    <value>المبنى</value>
+  </data>
+  <data name="ComingVisitorStatus" xml:space="preserve">
+    <value>حالة الزائر</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>أخرى</value>
+  </data>
+  <data name="MeetingLocation" xml:space="preserve">
+    <value>مكان الاجتماع</value>
+  </data>
+  <data name="RequestDate" xml:space="preserve">
+    <value>تاريخ الطلب</value>
+  </data>
+  <data name="RequestNo" xml:space="preserve">
+    <value>رقم الطلب</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="AR" xml:space="preserve">
+    <value>عربي</value>
+  </data>
+  <data name="EN" xml:space="preserve">
+    <value>انجليزي</value>
+  </data>
+  <data name="ActionHistory" xml:space="preserve">
+    <value>الطلبات المنتهية</value>
+  </data>
+  <data name="ApprovedApp" xml:space="preserve">
+    <value>إعتماد الطلب</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>الغاء</value>
+  </data>
+  <data name="CancelledApp" xml:space="preserve">
+    <value>اغلاق الطلب</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>تعديل</value>
+  </data>
+  <data name="FromDate" xml:space="preserve">
+    <value>من التاريخ</value>
+  </data>
+  <data name="FromTime" xml:space="preserve">
+    <value>من الوقت</value>
+  </data>
+  <data name="Inbox" xml:space="preserve">
+    <value>صندوق الوارد</value>
+  </data>
+  <data name="MeetingReason" xml:space="preserve">
+    <value>موضوع الاجتماع</value>
+  </data>
+  <data name="NewApp" xml:space="preserve">
+    <value>طلب جديد</value>
+  </data>
+  <data name="PendingApp" xml:space="preserve">
+    <value>ارسال الطلب للاعتماد</value>
+  </data>
+  <data name="RejectedApp" xml:space="preserve">
+    <value>رفض الطلب</value>
+  </data>
+  <data name="ToDate" xml:space="preserve">
+    <value>الى التاريخ</value>
+  </data>
+  <data name="ToTime" xml:space="preserve">
+    <value>الى الوقت</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>مشاهدة</value>
+  </data>
+  <data name="VisitNo" xml:space="preserve">
+    <value>رقم الزيارة</value>
+  </data>
+  <data name="Visitors" xml:space="preserve">
+    <value>الزوار</value>
+  </data>
+  <data name="DocumentExpiryDate" xml:space="preserve">
+    <value>انتهاء الوثيقة</value>
+  </data>
+  <data name="DocumentNo" xml:space="preserve">
+    <value>رقم الوثيقة</value>
+  </data>
+  <data name="DocumentType" xml:space="preserve">
+    <value>نوع الوثيقة</value>
+  </data>
+  <data name="MobileNo" xml:space="preserve">
+    <value>رقم الموبايل</value>
+  </data>
+  <data name="Nationality" xml:space="preserve">
+    <value>الجنسية</value>
+  </data>
+  <data name="ReadEida" xml:space="preserve">
+    <value>الهوية الاماراتية</value>
+  </data>
+  <data name="ReadMoi" xml:space="preserve">
+    <value>وزارة الداخلية</value>
+  </data>
+  <data name="ReadPassport" xml:space="preserve">
+    <value>جواز السفر</value>
+  </data>
+  <data name="VisitorsBulk" xml:space="preserve">
+    <value>اضافة زوار</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>فعال</value>
+  </data>
+  <data name="ArabicName" xml:space="preserve">
+    <value>الاسم بالعربي</value>
+  </data>
+  <data name="EnglishName" xml:space="preserve">
+    <value>الاسم بالانجليزي</value>
+  </data>
+  <data name="rfCompanyGroup" xml:space="preserve">
+    <value>اختر الشركة</value>
+  </data>
+  <data name="UserID" xml:space="preserve">
+    <value>اسم المستخدم</value>
+  </data>
+  <data name="ApprovalGroup" xml:space="preserve">
+    <value>مجموعة الموافقة</value>
+  </data>
+  <data name="PageCulture" xml:space="preserve">
+    <value>arabic</value>
+  </data>
+  <data name="UserPin" xml:space="preserve">
+    <value>كود المستخدم</value>
+  </data>
+  <data name="PrivilagesGroups" xml:space="preserve">
+    <value>مجموعة الصلاحيات</value>
+  </data>
+  <data name="UserType" xml:space="preserve">
+    <value>نوع المستخدم</value>
+  </data>
+  <data name="AccessControlIntegration" xml:space="preserve">
+    <value>الربط مع البوابات</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>الكل</value>
+  </data>
+  <data name="ASC" xml:space="preserve">
+    <value>تصاعدي</value>
+  </data>
+  <data name="Brows" xml:space="preserve">
+    <value>بحث</value>
+  </data>
+  <data name="BuildingDetails" xml:space="preserve">
+    <value>تفاصيل المبنى</value>
+  </data>
+  <data name="CEOVIPParking" xml:space="preserve">
+    <value>مواقف خاصة تنفيذية</value>
+  </data>
+  <data name="DashboardCheckOut" xml:space="preserve">
+    <value>تفعيل الخروج من المبنى</value>
+  </data>
+  <data name="DESC" xml:space="preserve">
+    <value>تنازلي</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>البريد الالكتروني</value>
+  </data>
+  <data name="ExecutiveVisitorsService" xml:space="preserve">
+    <value>خدمة الزوار التنفيذيين</value>
+  </data>
+  <data name="Extension" xml:space="preserve">
+    <value>رقم التحويلة</value>
+  </data>
+  <data name="First" xml:space="preserve">
+    <value>الاول</value>
+  </data>
+  <data name="FullDay" xml:space="preserve">
+    <value>يوم كامل</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>الاسم كامل</value>
+  </data>
+  <data name="GateInformation" xml:space="preserve">
+    <value>معلومات البوابة</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>الاخير</value>
+  </data>
+  <data name="MeetingRooms" xml:space="preserve">
+    <value>قاعات الاجتماع</value>
+  </data>
+  <data name="MultiVisit" xml:space="preserve">
+    <value>تكرار الزيارة</value>
+  </data>
+  <data name="Notes" xml:space="preserve">
+    <value>ملاحظات</value>
+  </data>
+  <data name="PrintVisitorCard" xml:space="preserve">
+    <value>طباعة بطاقة الزائر</value>
+  </data>
+  <data name="RbsIntegration" xml:space="preserve">
+    <value>الربط مع نظام القاعات</value>
+  </data>
+  <data name="RequestActions" xml:space="preserve">
+    <value>انهاء الطلب</value>
+  </data>
+  <data name="RequestHistory" xml:space="preserve">
+    <value>مسار الطلب</value>
+  </data>
+  <data name="rfArabicName" xml:space="preserve">
+    <value>ادخل الاسم بالعربي</value>
+  </data>
+  <data name="rfEnglishName" xml:space="preserve">
+    <value>ادخل الاسم بالانجليزي</value>
+  </data>
+  <data name="SaveAsDraft" xml:space="preserve">
+    <value>حفظ كمسودة</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="UseBuildingAccessCards" xml:space="preserve">
+    <value>استخدام بطاقات المبنى</value>
+  </data>
+  <data name="VIPParking" xml:space="preserve">
+    <value>مواقف خاصة</value>
+  </data>
+  <data name="VisitDetails" xml:space="preserve">
+    <value>تفاصيل الزيارة</value>
+  </data>
+  <data name="VisitorsDetails" xml:space="preserve">
+    <value>الزوار</value>
+  </data>
+  <data name="VisitorsService" xml:space="preserve">
+    <value>خدمة الزوار</value>
+  </data>
+  <data name="WifiIntegration" xml:space="preserve">
+    <value>الربط مع الواي فاي</value>
+  </data>
+  <data name="WithContract" xml:space="preserve">
+    <value>مع عقد</value>
+  </data>
+  <data name="WithoutContract" xml:space="preserve">
+    <value>بدون عقد</value>
+  </data>
+  <data name="AccessCardNo" xml:space="preserve">
+    <value>بطاقة الدخول</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>اضافة جديد</value>
+  </data>
+  <data name="CardNo" xml:space="preserve">
+    <value>رقم البطاقة</value>
+  </data>
+  <data name="DOB" xml:space="preserve">
+    <value>تاريخ الميلاد</value>
+  </data>
+  <data name="ExpiryDate" xml:space="preserve">
+    <value>تاريخ الانتهاء</value>
+  </data>
+  <data name="Gender" xml:space="preserve">
+    <value>الجنس</value>
+  </data>
+  <data name="IssueDate" xml:space="preserve">
+    <value>تاريخ الاصدار</value>
+  </data>
+  <data name="Photo" xml:space="preserve">
+    <value>الصورة</value>
+  </data>
+  <data name="Receptionist" xml:space="preserve">
+    <value>الاستقبال</value>
+  </data>
+  <data name="ResidencyNo" xml:space="preserve">
+    <value>رقم الاقامة</value>
+  </data>
+  <data name="rfAccessCardNo" xml:space="preserve">
+    <value>ادخل بطاقة الدخول</value>
+  </data>
+  <data name="rfDocNo" xml:space="preserve">
+    <value>ادخل رقم الوثيقة</value>
+  </data>
+  <data name="rfDocType" xml:space="preserve">
+    <value>اختر نوع الوثيقة</value>
+  </data>
+  <data name="rfEmail" xml:space="preserve">
+    <value>ادخل البريد الالكتروني</value>
+  </data>
+  <data name="rfExpiryDate" xml:space="preserve">
+    <value>اختر تاريخ الانتهاء</value>
+  </data>
+  <data name="rfMobileNo" xml:space="preserve">
+    <value>ادخل الموبايل</value>
+  </data>
+  <data name="rfNationality" xml:space="preserve">
+    <value>اختر الجنسية</value>
+  </data>
+  <data name="EVS" xml:space="preserve">
+    <value>خدمة الزوار التنفيذيين</value>
+  </data>
+  <data name="FocalPoint-EVS" xml:space="preserve">
+    <value>الشخص المسؤول- EVS</value>
+  </data>
+  <data name="FocalPoint-VS" xml:space="preserve">
+    <value>الشخص المسؤول- VS</value>
+  </data>
+  <data name="Secretary" xml:space="preserve">
+    <value>الامن</value>
+  </data>
+  <data name="VS" xml:space="preserve">
+    <value>VS</value>
+  </data>
+  <data name="Attachments" xml:space="preserve">
+    <value>المرفقات</value>
+  </data>
+  <data name="BuildingLogo" xml:space="preserve">
+    <value>شعار البناء</value>
+  </data>
+  <data name="CEO-ParkingEmail" xml:space="preserve">
+    <value>CEO- البريد الالكتروني للمواقف</value>
+  </data>
+  <data name="CEO-VIPParking" xml:space="preserve">
+    <value>CEO- موقف كبار الشخصيات</value>
+  </data>
+  <data name="ControlCenterEmail" xml:space="preserve">
+    <value>البريد الإلكتروني لمركز التحكم</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>التحميل</value>
+  </data>
+  <data name="DressCode" xml:space="preserve">
+    <value>اللباس الواجب ارتداؤه</value>
+  </data>
+  <data name="EVSVisitType" xml:space="preserve">
+    <value>EVS نوع الزيارة</value>
+  </data>
+  <data name="FooterImage" xml:space="preserve">
+    <value>صورة الذيل</value>
+  </data>
+  <data name="GoogleImage" xml:space="preserve">
+    <value>صورة غوغل</value>
+  </data>
+  <data name="HeaderImage" xml:space="preserve">
+    <value>صورة الراس</value>
+  </data>
+  <data name="VIPParkingEmail" xml:space="preserve">
+    <value>الايميل  موقف-كبار الشخصيات</value>
+  </data>
+  <data name="VIPSettings" xml:space="preserve">
+    <value>إعدادات VIP</value>
+  </data>
+  <data name="VIPVisitPolicy" xml:space="preserve">
+    <value>شروط زيارة كبار الشخصيات</value>
+  </data>
+  <data name="VSVisitType" xml:space="preserve">
+    <value>VS نوع الزيارة</value>
+  </data>
+  <data name="WalletLockScreen" xml:space="preserve">
+    <value>شاشة قفل المحفظة</value>
+  </data>
+  <data name="WalletLogo" xml:space="preserve">
+    <value>شعار المحفظة</value>
+  </data>
+  <data name="rfCompanyName" xml:space="preserve">
+    <value>ادخل اسم الشركة</value>
+  </data>
+  <data name="SequenceNumber" xml:space="preserve">
+    <value>الرقم التسلسلي</value>
+  </data>
+  <data name="GroupName" xml:space="preserve">
+    <value>اسم المجموعة</value>
+  </data>
+  <data name="NotActive" xml:space="preserve">
+    <value>ليس فعال</value>
+  </data>
+  <data name="CheckInTime" xml:space="preserve">
+    <value>وقت الدخول</value>
+  </data>
+  <data name="CheckOutTime" xml:space="preserve">
+    <value>وقت الخروج</value>
+  </data>
+  <data name="TemplateDownload" xml:space="preserve">
+    <value>تنزيل النموذج</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>الموقع</value>
+  </data>
+  <data name="CheckInVisitors" xml:space="preserve">
+    <value>عدد الدخول</value>
+  </data>
+  <data name="CheckOutVisitors" xml:space="preserve">
+    <value>عدد الخروج</value>
+  </data>
+  <data name="ExpectedVisitors" xml:space="preserve">
+    <value>المتوقع قدومهم</value>
+  </data>
+  <data name="TotalVisitors" xml:space="preserve">
+    <value>العدد الكلي</value>
+  </data>
+  <data name="rfBuilding" xml:space="preserve">
+    <value>اختر المبنى</value>
+  </data>
+  <data name="rfFloor" xml:space="preserve">
+    <value>اختر الطابق</value>
+  </data>
+  <data name="CssFileName" xml:space="preserve">
+    <value>arabic.css</value>
+  </data>
+  <data name="DayName" xml:space="preserve">
+    <value>اليوم</value>
+  </data>
+  <data name="Female" xml:space="preserve">
+    <value>انثى</value>
+  </data>
+  <data name="Male" xml:space="preserve">
+    <value>ذكر</value>
+  </data>
+  <data name="MoiIntegration" xml:space="preserve">
+    <value>الربط مع وزارة الداخلية</value>
+  </data>
+  <data name="QR" xml:space="preserve">
+    <value>رقم الاستجابة السريع</value>
+  </data>
+  <data name="TransactionSource" xml:space="preserve">
+    <value>مصدر الحركة</value>
+  </data>
+  <data name="VisitorTransaction" xml:space="preserve">
+    <value>حركات الزائر</value>
+  </data>
+  <data name="SendNotifications" xml:space="preserve">
+    <value>ارسال اشعارات</value>
+  </data>
+  <data name="ControlCenter" xml:space="preserve">
+    <value>مركز التحكم</value>
+  </data>
+  <data name="CheckHostStatus" xml:space="preserve">
+    <value>حالة المضيف</value>
+  </data>
+  <data name="SecurityEmail" xml:space="preserve">
+    <value>ايميل الامن</value>
+  </data>
+  <data name="Security" xml:space="preserve">
+    <value>الأمن</value>
+  </data>
+  <data name="Vip" xml:space="preserve">
+    <value>كبار الزوار</value>
+  </data>
+  <data name="Emirates" xml:space="preserve">
+    <value>الامارات</value>
+  </data>
+  <data name="rfEmirates" xml:space="preserve">
+    <value>اختر الامارة</value>
+  </data>
+  <data name="ActionTime" xml:space="preserve">
+    <value>وقت الاجراء</value>
+  </data>
+  <data name="VisitType" xml:space="preserve">
+    <value>نوع الزيارة</value>
+  </data>
+  <data name="lblFocalPointInfo" xml:space="preserve">
+    <value>الشخص المسؤول</value>
+  </data>
+  <data name="Maximum100Characters" xml:space="preserve">
+    <value>100 حرف على الاكثر</value>
+  </data>
+  <data name="IsPermanent" xml:space="preserve">
+    <value>دائم</value>
+  </data>
+  <data name="lblAvilableFields" xml:space="preserve">
+    <value>الحقول المتاحة</value>
+  </data>
+  <data name="lblBuildConditions" xml:space="preserve">
+    <value>الشروط</value>
+  </data>
+  <data name="lblEnterValue" xml:space="preserve">
+    <value>ادخل قيمة</value>
+  </data>
+  <data name="lblSearchTools" xml:space="preserve">
+    <value>ادوات البحث</value>
+  </data>
+  <data name="lblSelectDataSource" xml:space="preserve">
+    <value>يرجى تحديد مصدر البيانات:</value>
+  </data>
+  <data name="lblSelectedFields" xml:space="preserve">
+    <value>تحديد الحقول</value>
+  </data>
+  <data name="lblSelectField" xml:space="preserve">
+    <value>تحديد حقل</value>
+  </data>
+  <data name="lblSELECTFIELDSTODISPLAY" xml:space="preserve">
+    <value>تحديد الحقل</value>
+  </data>
+  <data name="lblSelectFieldsToSort" xml:space="preserve">
+    <value>تحديد حقل للترتيب</value>
+  </data>
+  <data name="lblSelectOperator" xml:space="preserve">
+    <value>تحديد معامل</value>
+  </data>
+  <data name="KIOSK" xml:space="preserve">
+    <value>KIOSK</value>
+  </data>
+  <data name="SpUserDocuments" xml:space="preserve">
+    <value> وثائق المستخدم</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>بحث</value>
+  </data>
+  <data name="CheckOutRejected" xml:space="preserve">
+    <value>تم الرفض</value>
+  </data>
+  <data name="FaceVerificationFailed" xml:space="preserve">
+    <value>لم يتم التعرف على الوجه</value>
+  </data>
+  <data name="Normal" xml:space="preserve">
+    <value>طبيعي</value>
+  </data>
+  <data name="PendingApproval" xml:space="preserve">
+    <value>انتظار الموافقة</value>
+  </data>
+  <data name="ApproveApp" xml:space="preserve">
+    <value>إعتماد الطلب</value>
+  </data>
+  <data name="CheckIn" xml:space="preserve">
+    <value>دخول</value>
+  </data>
+  <data name="CheckOut" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  <data name="IsEvs" xml:space="preserve">
+    <value>الموافقة على طلبات كبار الزوار</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>لا</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>نعم</value>
+  </data>
+  <data name="rfMeetingReason" xml:space="preserve">
+    <value>اختر سبب الزيارة</value>
+  </data>
+  <data name="rfVisitStartDate" xml:space="preserve">
+    <value>اختر تاريخ بدء الزيارة</value>
+  </data>
+</root>

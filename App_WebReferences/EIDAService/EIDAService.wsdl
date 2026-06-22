@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="Insert">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="v" type="tns:VisitorsEIDA" />
+            <s:element minOccurs="0" maxOccurs="1" name="c" type="tns:VisitorsInOut" />
+            <s:element minOccurs="0" maxOccurs="1" name="IDs" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="VisitorsEIDA">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="BuildingNo" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="EIDAID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AppNo" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="NameEN" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NameAr" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TitleEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TitleAr" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="IssueDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ExpiryDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MaritalStatus" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResidencyType" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="IDType" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="IDN" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CardNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NationalityEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NationalityAr" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="NationalityID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Sex" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DOB" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="HusbandIDN" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResidencyNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Occupation" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MotherNameEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="MotherNameAr" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FamilyID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SponsorType" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SponsorName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SponsorNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResidencyExpiry" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="OccupationField" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Signature" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Photo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AreaCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AreaDescEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AreaDescAr" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CityCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CityDescEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CityDescAr" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Email" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PassportNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PassportIssueDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PassportExpireDate" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="PassportIssuePlace" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Phone" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="FlatNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="LocationCode" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="POBox" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="StreetEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="StreetAr" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="BookID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="DocType" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="VisitorsInOut">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="TransID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="VisitDate" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="StatusID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="CheckInDateTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="CheckOutDateTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="CardNo" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="InsertResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="InsertResult" type="tns:MessageResultOfVisitorsEIDA" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfVisitorsEIDA">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfVisitorsEIDA" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:VisitorsEIDA" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfVisitorsEIDA">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="VisitorsEIDA" nillable="true" type="tns:VisitorsEIDA" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetCardNo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="IDN" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetCardNoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetCardNoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CardSearch">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="BuildingID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="CardNo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CardSearchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CardSearchResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="InsertSoapIn">
+    <wsdl:part name="parameters" element="tns:Insert" />
+  </wsdl:message>
+  <wsdl:message name="InsertSoapOut">
+    <wsdl:part name="parameters" element="tns:InsertResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetCardNoSoapIn">
+    <wsdl:part name="parameters" element="tns:GetCardNo" />
+  </wsdl:message>
+  <wsdl:message name="GetCardNoSoapOut">
+    <wsdl:part name="parameters" element="tns:GetCardNoResponse" />
+  </wsdl:message>
+  <wsdl:message name="CardSearchSoapIn">
+    <wsdl:part name="parameters" element="tns:CardSearch" />
+  </wsdl:message>
+  <wsdl:message name="CardSearchSoapOut">
+    <wsdl:part name="parameters" element="tns:CardSearchResponse" />
+  </wsdl:message>
+  <wsdl:portType name="EIDAServiceSoap">
+    <wsdl:operation name="Insert">
+      <wsdl:input message="tns:InsertSoapIn" />
+      <wsdl:output message="tns:InsertSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCardNo">
+      <wsdl:input message="tns:GetCardNoSoapIn" />
+      <wsdl:output message="tns:GetCardNoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CardSearch">
+      <wsdl:input message="tns:CardSearchSoapIn" />
+      <wsdl:output message="tns:CardSearchSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="EIDAServiceSoap" type="tns:EIDAServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Insert">
+      <soap:operation soapAction="http://tempuri.org/Insert" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCardNo">
+      <soap:operation soapAction="http://tempuri.org/GetCardNo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CardSearch">
+      <soap:operation soapAction="http://tempuri.org/CardSearch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="EIDAServiceSoap12" type="tns:EIDAServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Insert">
+      <soap12:operation soapAction="http://tempuri.org/Insert" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCardNo">
+      <soap12:operation soapAction="http://tempuri.org/GetCardNo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CardSearch">
+      <soap12:operation soapAction="http://tempuri.org/CardSearch" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="EIDAService">
+    <wsdl:port name="EIDAServiceSoap" binding="tns:EIDAServiceSoap">
+      <soap:address location="https://192.168.4.169/Vms_DofServicesNew/EIDAService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="EIDAServiceSoap12" binding="tns:EIDAServiceSoap12">
+      <soap12:address location="https://192.168.4.169/Vms_DofServicesNew/EIDAService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,65 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('fonts/icomoon.eot?1ns89k');
+  src:  url('fonts/icomoon.eot?1ns89k#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?1ns89k') format('truetype'),
+    url('fonts/icomoon.woff?1ns89k') format('woff'),
+    url('fonts/icomoon.svg?1ns89k#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-pen:before {
+  content: "\e903";
+}
+.icon-dashboardicon:before {
+  content: "\e90f";
+}
+.icon-editicon:before {
+  content: "\e900";
+}
+.icon-homeicon:before {
+  content: "\e901";
+}
+.icon-listicon:before {
+  content: "\e902";
+}
+.icon-profile:before {
+  content: "\e907";
+}
+.icon-profileico:before {
+  content: "\e908";
+}
+.icon-reporticon:before {
+  content: "\e909";
+}
+.icon-settings:before {
+  content: "\e90a";
+}
+.icon-settingsicon:before {
+  content: "\e90b";
+}
+.icon-signout:before {
+  content: "\e90c";
+}
+.icon-toggle:before {
+  content: "\e90d";
+}
+.icon-visitediticon:before {
+  content: "\e90e";
+}

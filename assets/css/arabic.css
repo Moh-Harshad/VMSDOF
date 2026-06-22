@@ -1,0 +1,475 @@
+﻿/*-- Arabic-CSS: START -- */
+body {
+    direction: rtl;
+    font-family: 'Noto Sans Arabic', sans-serif !important;
+}
+body .voucher-count .voucherdaysarea .box {
+    width: 20%;
+    float: right;
+    padding: 20px 10px 20px 10px;
+}
+body .dashboard-icons-header {
+    right: auto;
+    top: 80px;
+    left: -80px;
+}
+.dashboard-icons-header:hover, .dashboard-icons-header:focus {
+    right: auto;
+    transition: 0.6s ease;
+    border: 1px solid #cccccc;
+    width: 90px;
+    left: 0;
+}
+
+body .container-interfluid {
+    padding-right: 17%;
+    padding-left: 1%;
+}
+
+    body .navbar-default {
+        right: 0;
+        left: auto;
+    }
+
+    body .drd-header {
+        float: left;
+    }
+
+    body .menu-icons-img {
+        float: left !important;
+    }
+
+    body .header-signout-block {
+        padding: 15px 17% 0 1%;
+    }
+
+    body .drd-header .notfications {
+        margin: 4px 30px 0 15px;
+    }
+
+        body .drd-header .notfications .number {
+            right: auto;
+            left: 30px;
+        }
+
+    body .RadMenu_Default .rmRootGroup .rmItem .rmRootLink:after {
+        right: auto;
+        left: 5px;
+    }
+
+    body .icontxt {
+        text-align: right;
+    }
+
+    body .RadMenu_Default .rmHorizontal .rmRootLink span.rmText {
+        padding-right: 20px;
+    }
+
+    body .iconlabel {
+        margin-right: 30px;
+        margin-left: 0;
+        font-family: 'Noto Sans Arabic', sans-serif !important;
+    }
+
+    body .inline-calender {
+        text-align: left;
+    }
+
+    body .no-notifications-list .gridview td a {
+        text-align: right !important;
+    }
+
+    body .no-notifications-list .badge {
+        float: left;
+    }
+
+    body .logocenter .SVlabel {
+        font-family: 'Noto Sans Arabic', sans-serif !important;
+    }
+
+    body .RadMenu .rmGroup .rmText:before {
+        right: 5%;
+        left: auto;
+    }
+
+    body .RadMenu .rmGroup .rmText {
+        padding: 0 40px 0 15px !important;
+        margin: 0 15px 0 4px;
+    }
+
+    body .SVlabel {
+        font-family: 'Noto Sans Arabic', sans-serif !important;
+    }
+
+    body .pull-left {
+        float: right !important;
+    }
+
+    body .help1 {
+        right: auto;
+        left: 0;
+    }
+
+    body .mandatorynew {
+        right: 0px;
+        left: auto;
+    }
+
+    body .col {
+        float: right;
+    }
+
+    body .dashbaord-icons {
+        margin-left: 20px;
+        margin-right: 0;
+    }
+
+    body [class*="col-"] {
+        float: right;
+    }
+
+    body .ui-timepicker-input {
+        background: url(../img/radcomboarrow.png) no-repeat left 6px center;
+    }
+
+    body .select2-container--default .select2-selection--single .select2-selection__arrow {
+        top: 3px;
+        right: auto;
+        left: 6px;
+    }
+
+    body .select2-container--default .select2-selection--single .select2-selection__rendered {
+        text-align: right;
+    }
+
+    body .heading_txt {
+        text-align: right;
+        border-right: 3px solid #862b68 !important;
+    }
+
+    body .Svpanel .nav {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    body .nav-tabs > li {
+        float: right;
+    }
+
+    body .visit-list-button .list-inline {
+        padding-left: 5px;
+        padding-right: 0;
+    }
+
+    body .pull-right {
+        float: left !important;
+    }
+
+    body .pull-left {
+        float: right !important;
+    }
+
+    /*body .ui-autocomplete {
+        right: 20%;
+        left: auto !important;
+    }*/
+
+    body .drd-header .select2 {
+        padding: 1px 15px 0 40px;
+    }
+
+    body .new-application .SVlabel:nth-child(2),
+    body .newrequest .newrequest-application .bg2 .SVlabel:nth-child(2),
+    body .newrequest .newrequest-application .bg1 .SVlabel:nth-child(2),
+    body .newrequest .newrequest-application .bg3 .SVlabel:nth-child(2), body .inbox .SVlabel:nth-child(2),
+    body .newrequest .SVlabel:nth-child(2) {
+        float: left;
+    }
+
+    body .inbox-application .bg1 a:first-child:before,
+    body .inbox-application .bg3 a:first-child:before,
+    body .newrequest .newrequest-application .bg1 a:first-child:before,
+    body .newrequest .newrequest-application .bg2 a:first-child:before,
+    body .newrequest .newrequest-application .bg3 a:first-child:before {
+        margin: 0 0 0 10px;
+    }
+
+    body .ui-radio td {
+        margin-left: 34px;
+        margin-right: 0;
+    }
+
+    body .ui-radio input[type="radio"] + span:before,
+    body .ui-radio input[type="radio"] + label:before {
+        margin-right: -20px;
+        margin-left: 20px;
+    }
+
+    body .ui-radio input[type="radio"]:checked + span:after, body .ui-radio input[type="radio"]:checked + label:after {
+        left: 0;
+        right: -19px;
+        top: 3px;
+    }
+
+    body .RadMenu_Default .rmRootGroup .rmItem .rmRootLink:after {
+        transform: translate(0%, -50%) rotate(180deg);
+    }
+
+    body .RadMenu_Default .rmRootGroup .rmItem .rmExpanded:after {
+        transform: translate(0%, -50%) rotate(90deg);
+    }
+
+    body .ui-checkbox input[type="checkbox"] + span:before,
+    body .ui-checkbox input[type="checkbox"] + label:before {
+        margin-left: 10px;
+        margin-right: -20px;
+    }
+
+    body .ui-checkbox input[type="checkbox"]:checked + span:after,
+    body .ui-checkbox input[type="checkbox"]:checked + label:after {
+        right: -15px;
+        left: auto;
+    }
+
+    body .close-icons-pos {
+        right: auto;
+        left: 5px;
+    }
+
+    body .btn-list-block-sub {
+        margin-left: 0;
+        margin-right: -10px;
+    }
+
+    body .navbar-default-add {
+        right: -100% !important;
+    }
+
+    body .container-interfluid-add {
+        padding-right: 1.2% !important;
+        padding-left: 1.2% !important;
+    }
+
+    body .header-signout-block-add {
+        padding: 15px 1.2% 0 1.2% !important;
+    }
+    body .dashboard-icons-angle-left .fa-angle-left {
+        transform: rotate(180deg);
+    }
+    body .dashboard-icons-header:hover .dashboard-icons-angle-left .fa-angle-left {
+        transform: rotate(0deg);
+    }
+    body .refresh_logtym {
+        float: left;
+    }
+
+    body .tick .ui-radio input[type="radio"] + span:before,
+    body .tick .ui-radio input[type="radio"] + label:before {
+        right: 0;
+        left: auto;
+        border-radius: 3px 3px 3px 0px;
+    }
+
+    body .Svpanel h3 .SVlabel, body .visit-table-block table tr td .SVlabel {
+        font-family: 'Noto Sans Arabic', sans-serif !important;
+    }
+    body .select2-results__option {
+        text-align: right;
+    }
+    body .header .icontxt:before {
+        float: right;
+    }
+    .btn-inner-form {
+        right: auto;
+        transform: translate(0%,-38%);
+        left: 0;
+    }
+    body .minlbl .SVlabel {
+        left: 0;
+        right: auto;
+    }
+    body .btn-addon-form input[type="text"] {
+        padding-right: 5px;
+        padding-left: 15px;
+    }
+    body .img-profile-parent .img-profile-user {
+        float: left;
+    }
+    body .dashbaord-print-modal .modal-header .close {
+        right: auto;
+        left: 14px;
+    }
+    body .cardwrapper td[align="right"] {
+        text-align: left;
+    }
+    body .cardwrapper .SVlabel {
+        text-align: start;
+    }
+    body .cardwrapper td[align="right"] {
+        text-align: left;
+    }
+    body .RadListBox .rlbButtonAreaRight {
+        float: left;
+    }
+    body .RadListBox_Default .rlbGroup {
+        margin-right: 0 !important;
+        margin-left: 30px;
+    }
+    body .WizardClass td, body .WizardClass th {
+        text-align: right !important;
+    }
+    body .label-heading-data h3 span {
+        direction: ltr;
+    }
+    body .RadPickerRTL table.rcTable .rcInputCell {
+        padding: 0 0 0 0;
+    }
+    body .Svpanel2 button[data-toggle="modal"] {
+        left: 10px;
+        right: auto;
+    }
+    body .visitorsdidemenu .sidenav {
+        right: auto;
+        left: 0;
+        box-shadow: rgba(130,130,130,0.33) -8px 15px 12px 13px !important;
+    }
+    body .positionhead {
+        right: 15px;
+        left: auto;
+    }
+    body .popuppropic {
+        float: right;
+    }
+    body .visitorsdidemenu .sidenav .closebtn {
+        right: auto;
+        left: 0;
+        padding: 8px 32px 8px 8px;
+    }
+    body .lobibox-notify-wrapper.right {
+        left: 0;
+        right: auto;
+        z-index: 999999999;
+    }
+    body .lobibox-notify .lobibox-close {
+        left: 0;
+        top: 5px;
+        right: auto;
+    }
+    body .footer {
+        padding: 10px 15% 10px 0;
+    }
+@media (max-width: 1199px) {
+    body [class*="col-"] {
+            float: none;
+            width: 100%;
+        }
+    }
+
+    @media (max-width: 767px) {
+        body .drd-header {
+            float: none;
+        }
+
+            body .drd-header .notfications .number {
+                right: auto;
+                left: 47%;
+                transform: translate(-50%,-0%);
+            }
+
+        .header-signout-block .iconlabel:after {
+            right: auto;
+            left: 40px;
+        }
+
+        .RadMenu_Default .rmRootGroup .rmItem .rmRootLink {
+            padding: 6px 30px 6px 30px !important;
+        }
+
+        body .RadMenu_Default .rmRootGroup .rmItem .rmRootLink:after {
+            right: auto;
+            left: 0;
+        }
+
+        body .icontxt {
+            text-align: right !important;
+        }
+
+        body .voucher-count .voucherdaysarea .box {
+            width: 100%;
+            float: none;
+            padding: 20px 10px 20px 10px;
+        }
+    }
+    @media only screen and (min-width: 992px) and (max-width: 1199px) {
+        body .header-signout-block {
+            padding: 15px 22% 0 1%;
+        }
+        body .container-interfluid {
+            padding-right: 20%;
+            padding-left: 1%;
+        }
+        body .RadMenu_Default .rmRootGroup .rmItem .rmRootLink:after {
+            right: auto;
+            left: 10px;
+        }
+    }
+    @media only screen and (min-width: 767px) and (max-width: 1199px) {
+        body .voucher-count .voucherdaysarea .box {
+            width: 50%;
+        }
+
+        body .inner-section-box {
+            padding: 45px 20px;
+        }
+
+        body .minheight199 .inline {
+            font-size: 18px;
+        }
+
+
+        body .logocenter .SVlabel {
+            font-size: 16px;
+        }
+
+        body .iconlabel {
+            font-size: 14px;
+        }
+
+        body .header .icontxt:before {
+            height: 18px;
+            width: 18px;
+        }
+    }
+
+    @media only screen and (min-width: 1200px) and (max-width: 1530px) {
+        body .dashbaord-icons img {
+            max-width: 50%;
+        }
+
+        body .dashbaord-icons {
+            height: 42px;
+            width: 42px;
+            margin-right: 5px;
+        }
+
+        body .voucher-count .voucherdaysarea .box .SVlabel {
+            font-size: 21px !important;
+        }
+
+        body .todaytxt {
+            font-size: 9px;
+        }
+
+        body .inner-section-box {
+            padding: 45px 6px;
+        }
+
+        body .logocenter .SVlabel {
+            font-size: 16px;
+        }
+
+        body .iconlabel {
+            font-size: 14px;
+        }
+    }
+    /*-- Arabic-CSS: END -- */

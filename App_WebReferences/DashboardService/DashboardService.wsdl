@@ -1,0 +1,1295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:s1="http://microsoft.com/wsdl/types/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:import namespace="http://microsoft.com/wsdl/types/" />
+      <s:element name="GetDashBoardList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitNo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="IDNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorEmail" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanygrpID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="HostUserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageIndex" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageSize" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortBy" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortDirection" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="AccessCardNo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetDashBoardListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetDashBoardListResult" type="tns:MessageResultOfDashboard" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfDashboard">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfDashboard" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:Dashboard" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfDashboard">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="Dashboard" nillable="true" type="tns:Dashboard" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="Dashboard">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="AccessCardNo" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="BookID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="DOB" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="NatID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="NatAr" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="NatEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Phone" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="DocumentIssueDate" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="DocumentExpiryDate" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="ResidencyNo" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="DocumentType" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Email" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DocumentNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AppNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitorID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName3" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName4" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName3" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName4" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="SEX" type="s1:char" />
+          <s:element minOccurs="0" maxOccurs="1" name="NationalityName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitTime" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="CheckIn" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="CheckOut" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="Photo" type="s:base64Binary" />
+          <s:element minOccurs="0" maxOccurs="1" name="CompanyName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="BuildingID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="IDNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CardNo" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="ScheduleFromDate" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="ScheduleToDate" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="TransID" nillable="true" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="AssetsCount" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitorName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="VisitType" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="CompanyGrpID" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="SecurityDashboard">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitNo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="IDNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorEmail" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanygrpID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="HostUserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageIndex" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageSize" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortBy" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortDirection" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="AccessCardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="BuildingID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SecurityDashboardResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SecurityDashboardResult" type="tns:MessageResultOfDashboard" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetNotCheckIn">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetNotCheckInResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetNotCheckInResult" type="tns:MessageResultOfVisitorsDetails" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfVisitorsDetails">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfVisitorsDetails" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:VisitorsDetails" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfVisitorsDetails">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="VisitorsDetails" nillable="true" type="tns:VisitorsDetails" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="VisitorsDetails">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="IsCompanyEmployee" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ScheduleFrom" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Termsagree" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AllowAddVehicle" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitorCompany" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AppNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitorID" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="BookID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="ProfessionID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="CompanyId" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="MobileNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Email" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName3" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="ArName4" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName1" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName2" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName3" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EnName4" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="SEX" type="s1:char" />
+          <s:element minOccurs="1" maxOccurs="1" name="DOB" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="Nationality" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="NationalityName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CompanyName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="DocumentType" nillable="true" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="DocumentNo" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="IDIssuDate" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="IDExpiryDate" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="SponsorName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="SponsorAddress" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Comments" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Image" type="s:base64Binary" />
+          <s:element minOccurs="1" maxOccurs="1" name="LastCheckInDateTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="LastCheckOutDateTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="UpdateUserID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UpdateUserFullName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="UpdateDateTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="CreationDateTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="ProfessionName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="DocumentName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitorName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="EIDACardNo" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="GateNo" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="GateExpirDate" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="VisitTypeID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="VisitorStatus" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="IsBlackList" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitTypeName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitTime" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="VisitNo" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="HostName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitorStatusName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="VisitCount" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="GetFullDetailsByID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetFullDetailsByIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetFullDetailsByIDResult" type="tns:MessageResultOfVisitorsDetails" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetByVisitorID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetByVisitorIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetByVisitorIDResult" type="tns:MessageResultOfVisitorsAssets" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfVisitorsAssets">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfVisitorsAssets" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:VisitorsAssets" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfVisitorsAssets">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="VisitorsAssets" nillable="true" type="tns:VisitorsAssets" />
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="VisitorsAssets">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="AssetID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="AppNo" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="AsstCatID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ItemDesc" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="Qnt" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="UpdateUserID" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="UpdateUserFullName" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="UpdateDateTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="CreationDateTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="0" maxOccurs="1" name="AssetCatNameEn" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="AssetCatNameAr" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="MatchedIn" type="s:boolean" />
+          <s:element minOccurs="1" maxOccurs="1" name="MatchedOut" type="s:boolean" />
+          <s:element minOccurs="0" maxOccurs="1" name="CatName" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="VisitorName" type="s:string" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="EmployeeCheckIn">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:long" />
+            <s:element minOccurs="0" maxOccurs="1" name="EmpCardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitDate" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="TransactionDoneBy" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="IsVisitorCardUsed" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="AccessCardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="BuildingID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EmployeeCheckInResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EmployeeCheckInResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PreVisitorCheckIn">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:long" />
+            <s:element minOccurs="1" maxOccurs="1" name="BookID" type="s:long" />
+            <s:element minOccurs="0" maxOccurs="1" name="TransactionDoneBy" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="BuildingID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="AccessCardNo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PreVisitorCheckInResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PreVisitorCheckInResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VisitorCheckIn">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="v" type="tns:Dashboard" />
+            <s:element minOccurs="0" maxOccurs="1" name="TransactionDoneBy" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="IsVisitorCardUsed" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VisitorCheckInResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorCheckInResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VisitorBook_Save">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="v" type="tns:Dashboard" />
+            <s:element minOccurs="0" maxOccurs="1" name="TransactionDoneBy" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="IsVisitorCardUsed" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VisitorBook_SaveResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorBook_SaveResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetVisitBookByVisitorID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetVisitBookByVisitorIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetVisitBookByVisitorIDResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FaceVerify_GetAllFailed">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitNo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="IDNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorEmail" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanygrpID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="LangID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FaceVerify_GetAllFailedResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FaceVerify_GetAllFailedResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FaceVerify_GetByVisitorID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FaceVerify_GetByVisitorIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FaceVerify_GetByVisitorIDResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FaceVerify_Matching">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:long" />
+            <s:element minOccurs="0" maxOccurs="1" name="TransactionDoneBy" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="NewImage" type="s:base64Binary" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="FaceVerify_MatchingResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="FaceVerify_MatchingResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VisitorCheckOut">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TransID" type="s:long" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:long" />
+            <s:element minOccurs="0" maxOccurs="1" name="TransactionDoneBy" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VisitorCheckOutResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorCheckOutResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Visitor_GetTransactions">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:long" />
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Visitor_GetTransactionsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Visitor_GetTransactionsResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEvacuationList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanygrpID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="BuildingID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="FloorID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="SectionID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DivisionID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="HostUserID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorEmail" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitNo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="AccessCardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageIndex" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageSize" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortBy" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortDirection" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetEvacuationListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetEvacuationListResult" type="tns:MessageResultOfDashboard" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PrintEvacuationList">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanygrpID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="BuildingID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="FloorID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="SectionID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DivisionID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="HostUserID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorEmail" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitNo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="AccessCardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PrintEvacuationListResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PrintEvacuationListResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EvacuationNotificationSend">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Status" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="CompanygrpID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="BuildingID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="FloorID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="SectionID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="DivisionID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="HostUserID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorEmail" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="CardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitNo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="AccessCardNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="TransType" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="UsedFor" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EvacuationNotificationSendResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EvacuationNotificationSendResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VIP_Dashboard_Search">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="VipVisitType" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="BuildingID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="HostID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitDateFrom" nillable="true" type="s:dateTime" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitDateTo" nillable="true" type="s:dateTime" />
+            <s:element minOccurs="0" maxOccurs="1" name="AppNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VisitorName" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Company" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ContactNo" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageIndex" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageSize" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortBy" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortDirection" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="QRID" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="GatePassNo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VIP_Dashboard_SearchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VIP_Dashboard_SearchResult" type="tns:MessageResultOfDashboard" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VipVisitorCheckIn">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:long" />
+            <s:element minOccurs="0" maxOccurs="1" name="TransactionDoneBy" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="DocumentType" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="DocumentNo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="GatePassNo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VipVisitorCheckInResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VipVisitorCheckInResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VipVisitorCheckOut">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TransID" type="s:long" />
+            <s:element minOccurs="1" maxOccurs="1" name="VisitorID" type="s:long" />
+            <s:element minOccurs="0" maxOccurs="1" name="TransactionDoneBy" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="VipVisitorCheckOutResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="VipVisitorCheckOutResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Dashboard_Live">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="Lang" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Dashboard_LiveResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Dashboard_LiveResult" type="tns:MessageResultOfDashboard" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://microsoft.com/wsdl/types/">
+      <s:simpleType name="char">
+        <s:restriction base="s:unsignedShort" />
+      </s:simpleType>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="GetDashBoardListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetDashBoardList" />
+  </wsdl:message>
+  <wsdl:message name="GetDashBoardListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetDashBoardListResponse" />
+  </wsdl:message>
+  <wsdl:message name="SecurityDashboardSoapIn">
+    <wsdl:part name="parameters" element="tns:SecurityDashboard" />
+  </wsdl:message>
+  <wsdl:message name="SecurityDashboardSoapOut">
+    <wsdl:part name="parameters" element="tns:SecurityDashboardResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetNotCheckInSoapIn">
+    <wsdl:part name="parameters" element="tns:GetNotCheckIn" />
+  </wsdl:message>
+  <wsdl:message name="GetNotCheckInSoapOut">
+    <wsdl:part name="parameters" element="tns:GetNotCheckInResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetFullDetailsByIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetFullDetailsByID" />
+  </wsdl:message>
+  <wsdl:message name="GetFullDetailsByIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetFullDetailsByIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetByVisitorIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetByVisitorID" />
+  </wsdl:message>
+  <wsdl:message name="GetByVisitorIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetByVisitorIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="EmployeeCheckInSoapIn">
+    <wsdl:part name="parameters" element="tns:EmployeeCheckIn" />
+  </wsdl:message>
+  <wsdl:message name="EmployeeCheckInSoapOut">
+    <wsdl:part name="parameters" element="tns:EmployeeCheckInResponse" />
+  </wsdl:message>
+  <wsdl:message name="PreVisitorCheckInSoapIn">
+    <wsdl:part name="parameters" element="tns:PreVisitorCheckIn" />
+  </wsdl:message>
+  <wsdl:message name="PreVisitorCheckInSoapOut">
+    <wsdl:part name="parameters" element="tns:PreVisitorCheckInResponse" />
+  </wsdl:message>
+  <wsdl:message name="VisitorCheckInSoapIn">
+    <wsdl:part name="parameters" element="tns:VisitorCheckIn" />
+  </wsdl:message>
+  <wsdl:message name="VisitorCheckInSoapOut">
+    <wsdl:part name="parameters" element="tns:VisitorCheckInResponse" />
+  </wsdl:message>
+  <wsdl:message name="VisitorBook_SaveSoapIn">
+    <wsdl:part name="parameters" element="tns:VisitorBook_Save" />
+  </wsdl:message>
+  <wsdl:message name="VisitorBook_SaveSoapOut">
+    <wsdl:part name="parameters" element="tns:VisitorBook_SaveResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetVisitBookByVisitorIDSoapIn">
+    <wsdl:part name="parameters" element="tns:GetVisitBookByVisitorID" />
+  </wsdl:message>
+  <wsdl:message name="GetVisitBookByVisitorIDSoapOut">
+    <wsdl:part name="parameters" element="tns:GetVisitBookByVisitorIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="FaceVerify_GetAllFailedSoapIn">
+    <wsdl:part name="parameters" element="tns:FaceVerify_GetAllFailed" />
+  </wsdl:message>
+  <wsdl:message name="FaceVerify_GetAllFailedSoapOut">
+    <wsdl:part name="parameters" element="tns:FaceVerify_GetAllFailedResponse" />
+  </wsdl:message>
+  <wsdl:message name="FaceVerify_GetByVisitorIDSoapIn">
+    <wsdl:part name="parameters" element="tns:FaceVerify_GetByVisitorID" />
+  </wsdl:message>
+  <wsdl:message name="FaceVerify_GetByVisitorIDSoapOut">
+    <wsdl:part name="parameters" element="tns:FaceVerify_GetByVisitorIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="FaceVerify_MatchingSoapIn">
+    <wsdl:part name="parameters" element="tns:FaceVerify_Matching" />
+  </wsdl:message>
+  <wsdl:message name="FaceVerify_MatchingSoapOut">
+    <wsdl:part name="parameters" element="tns:FaceVerify_MatchingResponse" />
+  </wsdl:message>
+  <wsdl:message name="VisitorCheckOutSoapIn">
+    <wsdl:part name="parameters" element="tns:VisitorCheckOut" />
+  </wsdl:message>
+  <wsdl:message name="VisitorCheckOutSoapOut">
+    <wsdl:part name="parameters" element="tns:VisitorCheckOutResponse" />
+  </wsdl:message>
+  <wsdl:message name="Visitor_GetTransactionsSoapIn">
+    <wsdl:part name="parameters" element="tns:Visitor_GetTransactions" />
+  </wsdl:message>
+  <wsdl:message name="Visitor_GetTransactionsSoapOut">
+    <wsdl:part name="parameters" element="tns:Visitor_GetTransactionsResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetEvacuationListSoapIn">
+    <wsdl:part name="parameters" element="tns:GetEvacuationList" />
+  </wsdl:message>
+  <wsdl:message name="GetEvacuationListSoapOut">
+    <wsdl:part name="parameters" element="tns:GetEvacuationListResponse" />
+  </wsdl:message>
+  <wsdl:message name="PrintEvacuationListSoapIn">
+    <wsdl:part name="parameters" element="tns:PrintEvacuationList" />
+  </wsdl:message>
+  <wsdl:message name="PrintEvacuationListSoapOut">
+    <wsdl:part name="parameters" element="tns:PrintEvacuationListResponse" />
+  </wsdl:message>
+  <wsdl:message name="EvacuationNotificationSendSoapIn">
+    <wsdl:part name="parameters" element="tns:EvacuationNotificationSend" />
+  </wsdl:message>
+  <wsdl:message name="EvacuationNotificationSendSoapOut">
+    <wsdl:part name="parameters" element="tns:EvacuationNotificationSendResponse" />
+  </wsdl:message>
+  <wsdl:message name="VIP_Dashboard_SearchSoapIn">
+    <wsdl:part name="parameters" element="tns:VIP_Dashboard_Search" />
+  </wsdl:message>
+  <wsdl:message name="VIP_Dashboard_SearchSoapOut">
+    <wsdl:part name="parameters" element="tns:VIP_Dashboard_SearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="VipVisitorCheckInSoapIn">
+    <wsdl:part name="parameters" element="tns:VipVisitorCheckIn" />
+  </wsdl:message>
+  <wsdl:message name="VipVisitorCheckInSoapOut">
+    <wsdl:part name="parameters" element="tns:VipVisitorCheckInResponse" />
+  </wsdl:message>
+  <wsdl:message name="VipVisitorCheckOutSoapIn">
+    <wsdl:part name="parameters" element="tns:VipVisitorCheckOut" />
+  </wsdl:message>
+  <wsdl:message name="VipVisitorCheckOutSoapOut">
+    <wsdl:part name="parameters" element="tns:VipVisitorCheckOutResponse" />
+  </wsdl:message>
+  <wsdl:message name="Dashboard_LiveSoapIn">
+    <wsdl:part name="parameters" element="tns:Dashboard_Live" />
+  </wsdl:message>
+  <wsdl:message name="Dashboard_LiveSoapOut">
+    <wsdl:part name="parameters" element="tns:Dashboard_LiveResponse" />
+  </wsdl:message>
+  <wsdl:portType name="DashboardServiceSoap">
+    <wsdl:operation name="GetDashBoardList">
+      <wsdl:input message="tns:GetDashBoardListSoapIn" />
+      <wsdl:output message="tns:GetDashBoardListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SecurityDashboard">
+      <wsdl:input message="tns:SecurityDashboardSoapIn" />
+      <wsdl:output message="tns:SecurityDashboardSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetNotCheckIn">
+      <wsdl:input message="tns:GetNotCheckInSoapIn" />
+      <wsdl:output message="tns:GetNotCheckInSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetFullDetailsByID">
+      <wsdl:input message="tns:GetFullDetailsByIDSoapIn" />
+      <wsdl:output message="tns:GetFullDetailsByIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetByVisitorID">
+      <wsdl:input message="tns:GetByVisitorIDSoapIn" />
+      <wsdl:output message="tns:GetByVisitorIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EmployeeCheckIn">
+      <wsdl:input message="tns:EmployeeCheckInSoapIn" />
+      <wsdl:output message="tns:EmployeeCheckInSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PreVisitorCheckIn">
+      <wsdl:input message="tns:PreVisitorCheckInSoapIn" />
+      <wsdl:output message="tns:PreVisitorCheckInSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VisitorCheckIn">
+      <wsdl:input message="tns:VisitorCheckInSoapIn" />
+      <wsdl:output message="tns:VisitorCheckInSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VisitorBook_Save">
+      <wsdl:input message="tns:VisitorBook_SaveSoapIn" />
+      <wsdl:output message="tns:VisitorBook_SaveSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitBookByVisitorID">
+      <wsdl:input message="tns:GetVisitBookByVisitorIDSoapIn" />
+      <wsdl:output message="tns:GetVisitBookByVisitorIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FaceVerify_GetAllFailed">
+      <wsdl:input message="tns:FaceVerify_GetAllFailedSoapIn" />
+      <wsdl:output message="tns:FaceVerify_GetAllFailedSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FaceVerify_GetByVisitorID">
+      <wsdl:input message="tns:FaceVerify_GetByVisitorIDSoapIn" />
+      <wsdl:output message="tns:FaceVerify_GetByVisitorIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="FaceVerify_Matching">
+      <wsdl:input message="tns:FaceVerify_MatchingSoapIn" />
+      <wsdl:output message="tns:FaceVerify_MatchingSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VisitorCheckOut">
+      <wsdl:input message="tns:VisitorCheckOutSoapIn" />
+      <wsdl:output message="tns:VisitorCheckOutSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Visitor_GetTransactions">
+      <wsdl:input message="tns:Visitor_GetTransactionsSoapIn" />
+      <wsdl:output message="tns:Visitor_GetTransactionsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetEvacuationList">
+      <wsdl:input message="tns:GetEvacuationListSoapIn" />
+      <wsdl:output message="tns:GetEvacuationListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PrintEvacuationList">
+      <wsdl:input message="tns:PrintEvacuationListSoapIn" />
+      <wsdl:output message="tns:PrintEvacuationListSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EvacuationNotificationSend">
+      <wsdl:input message="tns:EvacuationNotificationSendSoapIn" />
+      <wsdl:output message="tns:EvacuationNotificationSendSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VIP_Dashboard_Search">
+      <wsdl:input message="tns:VIP_Dashboard_SearchSoapIn" />
+      <wsdl:output message="tns:VIP_Dashboard_SearchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitorCheckIn">
+      <wsdl:input message="tns:VipVisitorCheckInSoapIn" />
+      <wsdl:output message="tns:VipVisitorCheckInSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitorCheckOut">
+      <wsdl:input message="tns:VipVisitorCheckOutSoapIn" />
+      <wsdl:output message="tns:VipVisitorCheckOutSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Dashboard_Live">
+      <wsdl:input message="tns:Dashboard_LiveSoapIn" />
+      <wsdl:output message="tns:Dashboard_LiveSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="DashboardServiceSoap" type="tns:DashboardServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetDashBoardList">
+      <soap:operation soapAction="http://tempuri.org/GetDashBoardList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SecurityDashboard">
+      <soap:operation soapAction="http://tempuri.org/SecurityDashboard" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetNotCheckIn">
+      <soap:operation soapAction="http://tempuri.org/GetNotCheckIn" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFullDetailsByID">
+      <soap:operation soapAction="http://tempuri.org/GetFullDetailsByID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetByVisitorID">
+      <soap:operation soapAction="http://tempuri.org/GetByVisitorID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EmployeeCheckIn">
+      <soap:operation soapAction="http://tempuri.org/EmployeeCheckIn" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PreVisitorCheckIn">
+      <soap:operation soapAction="http://tempuri.org/PreVisitorCheckIn" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VisitorCheckIn">
+      <soap:operation soapAction="http://tempuri.org/VisitorCheckIn" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VisitorBook_Save">
+      <soap:operation soapAction="http://tempuri.org/VisitorBook_Save" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitBookByVisitorID">
+      <soap:operation soapAction="http://tempuri.org/GetVisitBookByVisitorID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FaceVerify_GetAllFailed">
+      <soap:operation soapAction="http://tempuri.org/FaceVerify_GetAllFailed" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FaceVerify_GetByVisitorID">
+      <soap:operation soapAction="http://tempuri.org/FaceVerify_GetByVisitorID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FaceVerify_Matching">
+      <soap:operation soapAction="http://tempuri.org/FaceVerify_Matching" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VisitorCheckOut">
+      <soap:operation soapAction="http://tempuri.org/VisitorCheckOut" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Visitor_GetTransactions">
+      <soap:operation soapAction="http://tempuri.org/Visitor_GetTransactions" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEvacuationList">
+      <soap:operation soapAction="http://tempuri.org/GetEvacuationList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PrintEvacuationList">
+      <soap:operation soapAction="http://tempuri.org/PrintEvacuationList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EvacuationNotificationSend">
+      <soap:operation soapAction="http://tempuri.org/EvacuationNotificationSend" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VIP_Dashboard_Search">
+      <soap:operation soapAction="http://tempuri.org/VIP_Dashboard_Search" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitorCheckIn">
+      <soap:operation soapAction="http://tempuri.org/VipVisitorCheckIn" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitorCheckOut">
+      <soap:operation soapAction="http://tempuri.org/VipVisitorCheckOut" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Dashboard_Live">
+      <soap:operation soapAction="http://tempuri.org/Dashboard_Live" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="DashboardServiceSoap12" type="tns:DashboardServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetDashBoardList">
+      <soap12:operation soapAction="http://tempuri.org/GetDashBoardList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SecurityDashboard">
+      <soap12:operation soapAction="http://tempuri.org/SecurityDashboard" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetNotCheckIn">
+      <soap12:operation soapAction="http://tempuri.org/GetNotCheckIn" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetFullDetailsByID">
+      <soap12:operation soapAction="http://tempuri.org/GetFullDetailsByID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetByVisitorID">
+      <soap12:operation soapAction="http://tempuri.org/GetByVisitorID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EmployeeCheckIn">
+      <soap12:operation soapAction="http://tempuri.org/EmployeeCheckIn" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PreVisitorCheckIn">
+      <soap12:operation soapAction="http://tempuri.org/PreVisitorCheckIn" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VisitorCheckIn">
+      <soap12:operation soapAction="http://tempuri.org/VisitorCheckIn" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VisitorBook_Save">
+      <soap12:operation soapAction="http://tempuri.org/VisitorBook_Save" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitBookByVisitorID">
+      <soap12:operation soapAction="http://tempuri.org/GetVisitBookByVisitorID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FaceVerify_GetAllFailed">
+      <soap12:operation soapAction="http://tempuri.org/FaceVerify_GetAllFailed" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FaceVerify_GetByVisitorID">
+      <soap12:operation soapAction="http://tempuri.org/FaceVerify_GetByVisitorID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FaceVerify_Matching">
+      <soap12:operation soapAction="http://tempuri.org/FaceVerify_Matching" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VisitorCheckOut">
+      <soap12:operation soapAction="http://tempuri.org/VisitorCheckOut" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Visitor_GetTransactions">
+      <soap12:operation soapAction="http://tempuri.org/Visitor_GetTransactions" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEvacuationList">
+      <soap12:operation soapAction="http://tempuri.org/GetEvacuationList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PrintEvacuationList">
+      <soap12:operation soapAction="http://tempuri.org/PrintEvacuationList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EvacuationNotificationSend">
+      <soap12:operation soapAction="http://tempuri.org/EvacuationNotificationSend" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VIP_Dashboard_Search">
+      <soap12:operation soapAction="http://tempuri.org/VIP_Dashboard_Search" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitorCheckIn">
+      <soap12:operation soapAction="http://tempuri.org/VipVisitorCheckIn" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VipVisitorCheckOut">
+      <soap12:operation soapAction="http://tempuri.org/VipVisitorCheckOut" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Dashboard_Live">
+      <soap12:operation soapAction="http://tempuri.org/Dashboard_Live" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="DashboardService">
+    <wsdl:port name="DashboardServiceSoap" binding="tns:DashboardServiceSoap">
+      <soap:address location="http://192.168.4.169/Vms_DofServicesNew/DashboardService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="DashboardServiceSoap12" binding="tns:DashboardServiceSoap12">
+      <soap12:address location="http://192.168.4.169/Vms_DofServicesNew/DashboardService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

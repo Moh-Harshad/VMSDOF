@@ -1,0 +1,114 @@
+﻿.navbar-default {
+    background-color: #862b68 !important;
+}
+
+.header {
+    background: #862b68 !important;
+}
+
+.RadMenu_Default .rmRootGroup, .RadMenu_Default a.rmLink, .RadMenu_Default .rmGroup .rmText, .RadMenu_Default .rmVertical .rmText, .RadMenu_Default .rmLeftArrow, .RadMenu_Default .rmRightArrow, .RadMenu_Default .rmTopArrow, .RadMenu_Default .rmBottomArrow, .RadMenu_Default .rmIcon {
+    background-color: #862b68 !important;
+}
+
+.RadMenu_Default .rmGroup a.rmLink, .RadMenu_Default .rmGroup .rmText, .RadMenu_Default .rmGroup .rmItem a.rmDisabled, .RadMenu_Default .rmGroup .rmItem a.rmDisabled:hover, .RadMenu_Default .rmGroup .rmItem a.rmDisabled .rmText, .RadMenu_Default .rmGroup .rmItem a.rmDisabled:hover .rmText {
+    background: #dce3f5 !important;
+}
+
+.bg_panel {
+    background: #862b68 !important;
+}
+
+.voucher-count h3 .todaydate .SVlabel:nth-child(1) {
+    background: #862b68;
+}
+
+.voucher-count h3 .todaydate .SVlabel:nth-child(2) {
+    background: #862b68 !important;
+}
+
+.userfullname .SVlabel {
+    color: #6b6b6b !important;
+}
+
+.well a {
+    color: #1e3b6b !important;
+}
+
+.well {
+    background: #862b68 !important;
+}
+
+    .well h4 .fa {
+        background: #862b68 !important;
+    }
+
+.tick .ui-radio input[type="radio"] + span:before, .tick .ui-radio input[type="radio"] + label:before {
+    background: #fff !important;
+}
+
+button, html input[type="button"], input[type="reset"], input[type="submit"] {
+    background-color: #862b68;
+}
+/*
+.gridview .HeaderStyle {
+         border-top: 3px solid #1946bb !important;
+}*/
+.changebg .nav-tabs > li > a:hover {
+    background-color: cornsilk !important;
+}
+
+.heading_txt {
+    border-left: 3px solid #862b68 !important;
+}
+
+.SvAjaxTabStyle .ajax__tab_hover .ajax__tab_outer {
+    background-color: #862b68;
+}
+.SvAjaxTabStyle .ajax__tab_hover .ajax__tab_outer .ajax__tab_inner .ajax__tab_tab, 
+.SvAjaxTabStyle .ajax__tab_hover .ajax__tab_outer a, 
+.SvAjaxTabStyle .ajax__tab_hover .ajax__tab_outer a .SVlabel {
+    color: #fff;
+}
+
+.SvAjaxTabStyle .ajax__tab_active .ajax__tab_outer .ajax__tab_inner .ajax__tab_tab {
+    color: #6b6b6b !important;
+}
+
+.btn-browse, .btn-browse:hover, .btn-browse:active, .btn-browse:focus {
+    background: #862b68 !important;
+}
+
+.userfullname1 .SVlabel {
+    color: #6b6b6b !important;
+}
+
+.RadMenu_Default a.rmExpanded, .RadMenu_Default a.rmExpanded {
+    background: rgba(255,255,255,0.1) !important;
+}
+
+.RadMenu_Default .rmRootLink:hover {
+    background: rgba(255,255,255,0.1) !important;
+}
+
+.RadMenu_Default .rmRootGroup .rmItem .rmRootLink {
+    border-left: 1px solid rgba(0,0,0,0.15) !important;
+}
+
+.RadMenu_Default .rmRootGroup .rmItem.rmLast .rmRootLink {
+    border-right: 1px solid rgba(0,0,0,0.15) !important;
+}
+
+.loginDetails .navbar-toggle {
+    background-color: #862b68 !important;
+    border: 0px;
+}
+
+.RadMenu_Default-bg {
+    background-color: #862b68 !important;
+}
+
+
+/*icons style icomoon*/
+.toggleicomoons, .icon-pen, .icon-profile, .icon-settings {
+    color: #fff !important;
+}

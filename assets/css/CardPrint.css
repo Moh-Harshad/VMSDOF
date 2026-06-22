@@ -1,0 +1,120 @@
+﻿html {
+    background-color: gray;
+    padding: 0px;
+    
+}
+
+body {
+    padding: 0px !important;
+    margin: 0px !important;
+    
+}
+.TableStyle {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding: 0px 5px 0px 5px !important;
+    border-spacing: 0px !important;
+    width: 185px !important;
+    height: 300px !important;
+    background: #fff !important;
+    overflow: hidden !important;
+    font-family: 'Raleway', sans-serif !important;
+   
+}
+.innerTable {
+    padding: 0px !important;
+    border-spacing: 0px !important;
+    width:100%;
+}
+
+.Lables {
+    width: 50% !important;
+    color: #67717e !important;
+    text-align: start !important;
+    font-size: 10px !important;
+    font-family: 'Raleway', sans-serif !important;
+    height: 17px !important;
+    font-weight: 600 !important;
+    padding: 0px 5px 0px 0px !important;
+    margin: 0px !important;
+    white-space: nowrap;
+}
+
+.Data {
+    color: #67717e !important;
+    text-align: start !important;
+    font-size: 10px !important;
+    font-family: 'Raleway', sans-serif !important;
+    height: 17px !important;
+    font-weight: 600 !important;
+    padding: 0px 0px 0px 0px !important;
+    margin: 0px !important;
+    
+}
+
+.tdlogo {
+    padding: 30px 0px 0px 0px !important;
+    margin: 0px !important;
+    text-align: center;
+}
+.logo {
+    width: 155px !important;
+    height: 55px !important;
+}
+
+.tdQr {
+    text-align: center;
+    padding: 10px 0px 10px 0px !important;
+}
+
+.Qr {
+    width: 70px !important;
+    height: 70px !important;
+}
+
+.border-top
+{
+    padding: 0px 5px 0px 5px;
+    border-top:solid 1px black;
+}
+
+.footerleft {
+    width: 50% !important;
+    color: #67717e !important;
+    text-align: start !important;
+    font-size: 10px !important;
+    font-family: 'Raleway', sans-serif !important;
+    height: 17px !important;
+    font-weight: 600 !important;
+    padding: 0px 0px 0px 0px !important;
+    margin: 0px !important;
+}
+
+.footerright {
+    color: #67717e !important;
+    text-align: end !important;
+    font-size: 10px !important;
+    font-family: 'Raleway', sans-serif !important;
+    height: 17px !important;
+    font-weight: 600 !important;
+    padding: 0px 0px 0px 0px !important;
+    margin: 0px !important;
+}
+.footercenter {
+    color: #67717e !important;
+    text-align: center !important;
+    font-size: 10px !important;
+    font-family: 'Raleway', sans-serif !important;
+    height: 17px !important;
+    font-weight: 600 !important;
+    padding: 0px 0px 0px 0px !important;
+    margin: 0px !important;
+}
+
+.printout-truncate {
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    display: block;
+    width: 115px;
+}

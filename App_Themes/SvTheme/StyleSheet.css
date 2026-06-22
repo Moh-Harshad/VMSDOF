@@ -1,0 +1,1864 @@
+﻿body {
+}
+
+
+input {
+    outline: none !important;
+}
+
+.SVlabel {
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-top: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: 'Raleway', sans-serif !important;
+    text-transform: capitalize;
+    color: #67717e;
+    letter-spacing: 0;
+}
+.Svpanel .form-control, .Svpanel .SvCalendar .riSingle .riTextBox[type="text"], .Svpanel .select2 {
+    background-color: #e9e9f3;
+    border: 1px solid #e9e9f3;
+}
+.Svpanel .select2 {
+    padding: 0 10px;
+}
+.Svpanel .SvCalendar .rcCalPopup, .SvCalendar .rcTimePopup {
+    border-right: 1px solid #e9e9f3;
+    border-bottom: 1px solid #e9e9f3;
+    background-color: #e9e9f3 !important;
+    opacity: 1;
+    border-top: 1px solid #e9e9f3;
+}
+.inline-1 {
+    display: inline-block;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    font-size: 13px;
+}
+.overtext {
+    display: inline-block;
+    margin-bottom: 0;
+    margin-top: 0;
+    font-size: 13px;
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: middle;
+}
+
+h3 .SVlabel {
+    margin-bottom: 0px;
+    margin-top: 0px; 
+    font-weight: 600;
+    font-size: 18px;
+    color: #6b6b6b;
+}
+
+.dipblock {
+    display: block !important;
+    width: 100% !important;
+}
+
+.RadComboBox input[type="checkbox"] {
+    display: block !important;
+}
+
+.form-control {
+    width: 100% !important;
+}
+.NoMarBtn button,.NoMarBtn html input[type="button"],.NoMarBtn input[type="reset"],.NoMarBtn input[type="submit"] {
+    margin: 0px;
+}
+button, html input[type="button"], input[type="reset"], input[type="submit"] {
+    color: #fff;
+    display: inline-block;
+    margin-bottom: 0;
+    font-weight: normal;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: 3px !important;
+   /* border-bottom-left-radius: 7px !important;
+    border-left: 4px solid rgba(0,0,0,0.4);*/
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    margin-top: 25px;
+    margin-bottom: 5px;
+    margin-right: 5px;
+    margin-left: 0;
+    transition: all 0.17s ease-in-out;
+    -moz-transition: all 0.17s ease-in-out;
+    -webkit-transition: all 0.17s ease-in-out;
+    -o-transition: all 0.17s ease-in-out;
+    min-width:85px;
+}
+
+.searchButton {
+    background-image: url(img/IconSearchBt.png) !important;
+    background-repeat: no-repeat !important;
+    background-position: 8px 7px;
+    padding-left: 28px !important;
+}
+
+.Bt-Finish {
+    background-image: url(../img/tick.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+}
+
+.Bt-Read {
+    background-image: url(../img/read.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+}
+
+.Bt-Delete {
+    background-image: url(../img/delete.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+}
+
+.Bt-Clear {
+    background-image: url(../img/clear.png);
+    background-position: left 5px bottom 7px;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+}
+
+.Bt-Close {
+    background-image: url(../img/rdClose.png);
+    background-position: 5px;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+}
+
+.Bt-Show {
+    background-image: url(../img/show.png);
+    background-position: left 5px bottom 7px;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+}
+
+.Bt-Refresh {
+    background-image: url(../img/refresh.png);
+    background-position: left 5px bottom 5px;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+}
+
+.Bt-Add {
+    background-image: url(../img/Add.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+}
+
+.Bt-Reject {
+    background-image: url(../img/reject.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+}
+
+button:hover, html input[type="button"]:hover, input[type="reset"]:hover, input[type="submit"]:hover {
+    
+    opacity: .9;
+   
+}
+
+
+.Bt-Upadate {
+    background-image: url(../img/update.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+    background-color: #c41d68 !important;
+}
+
+.Bt-Select {
+    background-image: url(../img/select.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+    background-color: #008752 !important;
+}
+
+.Bt-Save {
+    background-image: url(../img/ticknew.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+    background-color: #1e3b6b;
+}
+
+/*26-08-19*/
+.Bt-create {
+    background-image: url(../img/create.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+   
+}
+.Bt-savedraft {
+    background-image: url(../img/save.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+    background-color: #1ab362 !important;
+}
+
+.Bt-submit {
+    background-image: url(../img/submit.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+    background-color: #4cbd4c !important;
+}
+.Bt-approval {
+    background-image: url(../img/send.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+    background-color: #0dc7a5 !important;
+}
+
+
+
+.RequiredFieldValidator {
+    position: absolute;
+    margin-top: -24px;
+    right: 5px;
+    color: lightcoral;
+}
+
+
+input[type="file"] {
+    width: 30% !important;
+    cursor: pointer;
+    margin: auto;
+    z-index: 99;
+    outline: 0;
+    display: block;
+}
+
+.Svupload-wrap {
+    display: block;
+}
+
+.RadUpload {
+}
+
+
+
+    .RadUpload .ruInputs li {
+        padding: 0px 0px !important;
+        float: left;
+    }
+
+    .RadUpload .ruBrowse {
+        background: #1946bb!important;
+        height: inherit !important;
+        margin: 0px;
+        padding: 7px 16px !important;
+        line-height: 23px;
+        width: inherit !important;
+        display: inline-block;
+        outline: none !important;
+        color: #fff !important;
+    }
+
+    .RadUpload .ruFileWrap {
+        height: initial !important;
+    }
+
+    .RadUpload .ruFakeInput {
+        display: none;
+    }
+
+.Radpanel .RadUpload .ruFakeInput {
+    display: block;
+    padding: 5px;
+    height: 28px !important;
+}
+
+
+.Radpanel .RadUpload, .Radpanel .SVlabel, .Radpanel img, .Radpanel .RadUpload .ruFakeInput {
+    display: inline-block !important;
+    line-height: 20px;
+    float: left;
+}
+
+
+.Radpanel .RadUpload {
+    width: 300px !important;
+    padding-left: 20px;
+}
+
+
+.Radpanel ul {
+    list-style: none;
+    margin: 0px;
+    padding: 10px;
+    display: block;
+    float: left;
+}
+
+    .Radpanel ul li {
+        float: left;
+    }
+
+        .Radpanel ul li img {
+            margin-top: 5px;
+        }
+
+
+
+.RadUpload .ruFileWrap {
+    height: 41px !important;
+}
+
+
+/*.Radpanel .SVlabel {
+    display:inline-block !important;
+}
+
+
+.Radpanel img {
+    display:inline-block !important;
+}*/
+
+.ruRemove {
+    margin: 0px 15px !important;
+    padding: 0px 10px 0px 15px !important;
+    background-image: url(img/close-round.png) !important;
+    color: #ff4c57 !important;
+    background-color: transparent !important;
+    background-position: 0px 0px !important;
+    border: none 0px !important;
+    width: inherit !important;
+    height: inherit !important;
+    font-size: 14px !important;
+    margin-top: 1px !important;
+}
+
+.RadUpload .ruRemove:hover {
+    border: none 0px !important;
+}
+
+input:hover {
+    outline: none !important;
+}
+
+.ruFileWrap ruStyled {
+}
+
+
+.RadUpload .ruButton {
+}
+
+
+.RadUpload .ruStyled .ruFileInput {
+    height: 20px !important;
+}
+
+.RadUpload .ruUploadSuccess, .RadUpload .ruUploadFailure, .RadUpload .ruUploadCancelled {
+    padding-left: 20px !important;
+    background-position: 0px 5px!important;
+}
+
+.RadUpload .ruUploadSuccess {
+    background-image: url(img/success.png) !important;
+}
+
+.RadUpload .ruUploadFailure {
+    background-image: url(img/failure.png) !important;
+}
+
+.RadUpload .ruUploadCancelled {
+    background-image: url(img/Cancel.png) !important;
+}
+
+.gridview {
+    margin-top:5px;
+    width: 100% !important;
+    font-size: 13px;
+}
+
+    .gridview th {
+        font-weight: 600;
+        color: #807F83;
+    }
+
+        .gridview th a {
+            color: #807F83;
+            display:inline-block;
+               white-space: nowrap;
+            text-shadow: none !important;
+        font-size:13px;
+            }
+
+            .gridview th a:hover {
+            }
+
+    .gridview td {
+        position: relative;
+    }
+
+    .gridview tr.even td {
+    }
+
+    .gridview td a {
+        /*font: bold small "Open Sans";*/
+        padding: 0 6px;
+        text-decoration: none;
+        text-align: left;
+        display: inline-block;
+    }
+
+        .gridview td a:hover {
+            color: #6b6b6b;
+            /*font-weight: bold;*/
+            /*text-decoration: underline; opacity: 0.5;*/
+           
+        }
+
+    .gridview input[type="text"] {
+        padding: 7px 9px !important;
+        border-radius: 0px;
+        height: initial;
+        background: #fefefe;
+        border-color: #ccc;
+    }
+
+    .gridview input[type="checkbox"] {
+        padding: 7px 9px !important;
+        border-radius: 0px;
+        height: initial;
+        background: #fefefe;
+        border-color: #ccc;
+    }
+
+
+    .gridview input[type="image"] {
+        padding:0  1px !important;
+        vertical-align: middle;
+    }
+
+    .gridview input[type="submit"] {
+        margin: 0px !important;
+        white-space: nowrap;
+    }
+
+    .gridview .SvCalendar {
+        width: 130px !important;
+    }
+
+
+
+
+    .gridview .RowStyle {
+        background: #fff;
+    }
+
+    .gridview .AltRowStyle {
+        /*border-bottom: 1px solid #ccc;*/
+        background: #f9f9f9;
+    }
+
+
+
+    .gridview .mandatory {
+        position: absolute;
+        right: 0px;
+        margin-top: 4px;
+        color: #999;
+        font-size: 12px;
+    }
+
+    .gridview .RadComboBox select {
+        margin-bottom: inherit !important;
+        height: 35px !important;
+        padding: 6px 15px 6px 10px !important;
+        border-radius: 0px !important;
+        border-color: #ccc;
+        margin-top: 0px;
+    }
+
+.RadComboBox select [disabled], .RadComboBox select:disabled {
+    cursor: not-allowed;
+    background-color: #eeeeee !important;
+    opacity: 1;
+}
+
+
+.gridview .SVlabel {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 14px;
+}
+
+.PagerStyle span {
+    text-align: center;
+    /* width: 20px;
+    height: 20px;*/
+    display: inline-block !important;
+    border-radius: 0%;
+    background-color: #862b68;
+    color: #fff;
+    margin: 0px 3px 0px 0px !important;
+    padding: 5px 8px;
+    font-weight: 300 !important;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+    .PagerStyle a:hover, .PagerStyle span:hover {
+        text-decoration: none !important;
+        font-weight: 300 !important;
+    }
+
+.PagerStyle a {
+    text-align: center;
+   /* width: 20px;
+    height: 20px;*/
+    display: inline-block;
+    border-radius: 0%;
+    /* background-color: #666; */
+    color: #888;
+    margin: 0px 3px 0px 0px;
+    padding: 5px 8px !important;
+    font-weight: 300 !important;
+    text-decoration: none !important;
+    border: 1px solid #ddd;
+}
+
+
+.PagerStyler {
+    text-align: center;
+    width: auto;
+    height: 35px;
+    border-radius: 0;
+    display: inline-block;
+    color: #fff;
+    margin: 10px 2px;
+    background-color: #862b68;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    border: 1px solid #862b68;
+    padding: 0 16px;
+    line-height: 33px;
+}
+.PagerStyler:hover, .PagerStyler:focus {
+    color: #f5f5f5;
+    transition: 0.6s ease;
+}
+.PagerStyler.aspNetDisabled {
+    background: #b1b1b1;
+    border: 1px solid #b1b1b1;
+    color: #fff;
+}
+
+.RadDock {
+    outline: none !important;
+}
+
+    .RadDock .rdTable {
+    }
+
+.RadDockZone {
+    padding: 0px !important;
+}
+
+    .RadDockZone, .RadDockZone * {
+        box-sizing: inherit !important;
+        -moz-box-sizing: inherit !important;
+    }
+
+.RadDock_Default .rdTop .rdLeft, .RadDock_Default .rdTop .rdRight, .RadDock_Default .rdTop .rdCenter, .RadDock_Default .rdBottom .rdLeft, .RadDock_Default .rdBottom .rdRight, .RadDock_Default .rdBottom .rdCenter {
+    background-image: none !important;
+}
+
+.rdTop {
+    background-color: #916c3a;
+}
+
+.rdTitleBar {
+    background-color: #916c3a;
+}
+
+    .rdTitleBar em {
+        color: #fff !important;
+    }
+
+.RadDock .rdTop td.rdRoundedCorner.rdLeft, .rdRight {
+    display: inherit !important;
+}
+
+.RadDockZone_Default {
+    border-color: #eee !important;
+}
+
+.RadDock_Default .rdTitleBar em {
+    display: inline-block !important;
+    padding: 0px 13px !important;
+}
+
+
+
+.rdClose {
+    background-image: url(../img/rdClose.png) !important;
+    background-repeat: no-repeat !important;
+    background-position: 0px 3px !important;
+}
+
+.rdCollapse {
+    background-image: url(../img/rdcollapse.png) !important;
+    background-repeat: no-repeat !important;
+    background-position: 0px 6px !important;
+}
+
+.rdExpand {
+    background-image: url(../img/rdExpand.png) !important;
+    background-repeat: no-repeat !important;
+    background-position: 0px 6px !important;
+}
+
+
+
+/*.RadDock .rdContent {
+ font-size:14px !important;
+ font-weight:normal !important;
+
+}*/
+
+
+
+.rdContent .table-striped > tbody > tr:nth-child(odd) > td, .rdContent .table-striped > tbody > tr:nth-child(odd) > th {
+    background-color: #fff;
+}
+
+
+.homeButton {
+}
+
+    .homeButton a.rmLink, .homeButton .rmHorizontal {
+        background-color: transparent !important;
+        color: #333 !important;
+    }
+
+.errol-lbl {
+    display: block;
+    background-color: lavenderblush !important;
+    color: #f71d50;
+    border: 1px solid #f71d50;
+    padding: 8px 10px;
+    margin: 10px 0px;
+}
+
+.success-lbl {
+    display: block;
+    background-color: lightgreen;
+    color: #0b8a4a;
+    border: 1px solid #0b8a4a;
+    padding: 8px 10px;
+    margin: 10px 0px;
+}
+
+.info-lbl {
+    display: block;
+    background-color: lemonchiffon;
+    color: darkgoldenrod;
+    border: 1px solid darkgoldenrod;
+    padding: 8px 10px;
+    margin: 10px 0px;
+}
+
+
+
+
+
+
+
+/*============Telerik Tab===========*/
+.SvTelTab {
+    margin: 10px 0px !important;
+}
+
+    .SvTelTab .rtsLevel .rtsLink, .SvTelTab .rtsLevel .rtsOut, .SvTelTab .rtsLevel .rtsLink, .SvTelTab .rtsLevel .rtsOut, .RadTabStripToSvTelTab .rtsLevel, .SvTelTab .rtsLevel {
+        background-image: none !important;
+        background-position: 0px !important;
+        background-color: #333;
+        color: #fff;
+    }
+
+    .SvTelTab .rtsLI .rtsSelected {
+        background-color: #1946bb!important;
+    }
+
+
+    .SvTelTab .rtsSelected .rtsOut {
+        background-color: #1946bb!important;
+    }
+
+
+    .SvTelTab .rtsUL, .SvTelTab .rtsUL {
+        border-radius: 6px 8px 0px 0px;
+        border-left: 1px solid #eee;
+    }
+
+    .SvTelTab .rtsLI {
+        border: 1px solid #eee;
+        border-left: 0px;
+    }
+
+    .SvTelTab .rtsLevel .rtsLink {
+        background: #fff;
+        font-size: 13px;
+    }
+
+    .SvTelTab .rtsLevel .rtsOut {
+        background: #fff;
+        color: #444;
+    }
+
+    .SvTelTab .rtsLI .rtsSelected .rtsTxt {
+        color: #fff !important;
+    }
+
+@media (max-width: 768px) {
+    .SvTelTab .rtsLI {
+        width: 50%;
+    }
+
+    .SvTelTab .rtsUL, .SvTelTab .rtsUL {
+        border-radius: 0px 0px;
+    }
+}
+
+@media (max-width: 480px) {
+    .SvTelTab .rtsLI {
+        width: 100%;
+    }
+
+    .SvCalendar {
+        position: relative;
+    }
+
+    .RadCalendarFastNavPopup {
+        left: 30px !important;
+    }
+}
+
+
+
+
+
+
+/*============black Telerik Tab===========*/
+.Svpanel .SvTelTab {
+    margin: 0px 0px !important;
+}
+
+    .Svpanel .SvTelTab .rtsLI .rtsSelected {
+        background-color: #383838 !important;
+    }
+
+
+    .Svpanel .SvTelTab .rtsSelected .rtsOut {
+        background-color: #383838 !important;
+    }
+
+/*============grey inner Telerik Tab===========*/
+
+
+.Svpanel .Svpanel .SvTelTab .rtsLI .rtsSelected {
+    background-color: #999 !important;
+}
+
+
+.Svpanel .Svpanel .SvTelTab .rtsSelected .rtsOut {
+    background-color: #999 !important;
+}
+
+
+/*.SvTelTab .rtsLink, .SvTelTab .rtsLI .rtsDisabled:hover {
+        background-color:darkslategrey !important;
+    }
+
+        .SvTelTab .rtsLink:hover {
+            background-color:darkslategrey !important;
+        }
+
+    .SvTelTab .rtsSelected, .SvTelTab .rtsSelected:hover {
+        background-color:darkslategrey !important;
+    }*/
+
+
+/*.SvCalendar a.rcCalPopup {
+     
+    background: lightseagreen;
+    background-image:none !important;
+display: block;
+padding: 6px;
+margin-left: -4px;
+
+}
+
+.SvCalendar a.rcCalPopup:hover, .SvCalendar a.rcCalPopup:focus, .SvCalendar a.rcCalPopup:active {
+
+    background: lightseagreen;
+    background-image:none !important;
+display: block;
+padding: 6px;
+margin-left: -4px;
+
+}*/
+
+
+.upg {
+    position: absolute;
+    right: 0px;
+    top: 30%;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    background: url(../../assets/img/transs-bg-white.png);
+    z-index: 888;
+    display: block;
+}
+
+    .upg img {
+    }
+
+.CaptchaDiv .upg {
+    position: static;
+}
+
+#header, #foooter {
+    z-index: 99999;
+}
+
+
+.horz-btn {
+    margin-top: 33px !important;
+}
+
+@media (max-width: 960px) {
+    .horz-btn {
+        margin-top: 10px !important;
+    }
+}
+
+
+
+
+.ui-TelericRadEditor {
+    width: 100% !important;
+    border: 1px solid #eee !important;
+}
+
+    .ui-TelericRadEditor .Default.reToolbar .reGrip, .ui-TelericRadEditor .Default .reToolbar li {
+        background-image: none !important;
+        color: #666;
+    }
+
+    .ui-TelericRadEditor .reToolCell {
+    }
+
+    .ui-TelericRadEditor .reContentCell {
+        background: #fff;
+        border-color: #ccc !important;
+    }
+
+    .ui-TelericRadEditor .reToolbar {
+        background: lightgrey;
+        border: 1px solid #eee;
+        border-radius: 0px 6px 0px 0px;
+    }
+
+    .ui-TelericRadEditor .reModule {
+        height: inherit !important;
+        border-color: #eee !important;
+    }
+
+
+
+.SVNumericUpDownExtender div {
+    padding-right: 0px !important;
+    font-size: inherit !important;
+}
+
+    .SVNumericUpDownExtender div table td {
+        width: 100%;
+    }
+
+    .SVNumericUpDownExtender div table tr td input[type="button"] {
+        padding: 0px;
+        font-size: 16px !important;
+        margin: 0px;
+        border: none 0px !important;
+        height: 16px !important;
+        border-radius: 3px;
+        margin-left: 5px;
+        color: #999;
+        background: #fff;
+        min-width: 24px !important;
+        margin-top: -4px;
+    }
+
+.riSingle {
+    width: 100% !important;
+}
+
+.RadNumericTextBox {
+    display: block;
+    width: 100% !important;
+    height: 34px !important;
+    padding: 6px 12px !important;
+    font-size: 14px !important;
+    line-height: 1.42857 !important;
+    color: #767676 !important;
+    background-color: white;
+    background-image: none;
+    border: 1px solid #aaa !important;
+    border-radius: 5px !important;
+    -webkit-border-radius: 5px !important;
+    -moz-border-radius: 5px !important;
+    outline: none !important;
+    -webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+}
+
+html body .riSingle .riTextBox, html body .riSingle .riTextBox[type="text"] {
+    display: block;
+    width: 100% !important;
+    height: 34px !important;
+    padding: 6px !important;
+    font-size: 14px !important;
+    line-height: 1.42857 !important;
+    color: #767676 !important;
+    background-color: white;
+    background-image: none;
+    border: 1px solid #999 ;
+    
+    border-radius: 0 !important;
+    -webkit-border-radius: 0 !important;
+    -moz-border-radius: 0 !important;
+    outline: none !important;
+    -webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+}
+
+
+
+
+
+.modalBackground {
+    background-color: Black;
+    filter: alpha(opacity=60);
+    opacity: 0.6;
+}
+
+/*.modalPopup input[type="button"], .modalPopup input[type="reset"], .modalPopup input[type="submit"] {
+    font-size: 13px;
+padding: 3px 10px;
+min-width: inherit;
+font-weight:normal;
+}*/
+.modalPopup {
+    background-color: #FFFFFF;
+    width: 600px;
+    height: auto;
+    max-height: 550px;
+    border-radius: 12px;
+    padding: 0;
+    position: fixed !important;
+    left: 50%;
+    top: 50%;
+    transform:translate(-50%,-50%);
+    overflow-x: auto;
+box-shadow:none !important;
+}
+
+
+
+@media (max-width: 768px) {
+    .modalPopup {
+      width: 480px;
+    margin-top: 25px;
+    left: 50%;
+    top: 100px;
+    transform: translate(-50%, 10px);
+    }
+}
+
+@media (max-width: 600px) {
+    .modalPopup {
+       width: 400px;
+    margin-top: 25px;
+    left: 50%;
+    top: 100px;
+    transform: translate(-50%, 10px);
+    }
+}
+
+@media (max-width: 480px) {
+    .modalPopup {
+       width: 300px;
+    margin-top: 25px;
+    left: 50%;
+    top: 100px;
+    transform: translate(-50%, 10px);
+    }
+}
+
+
+
+
+
+.modalPopup .header {
+    
+    height: 30px;
+    color: White;
+    line-height: 30px;
+    text-align: center;
+    font-weight: bold;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    border-top: 0px none;
+    padding: 0px 10px;
+}
+
+.modalPopup .body {
+    min-height: 50px;
+    line-height: 30px;
+    text-align: left;
+    /* font-weight: bold;*/
+    padding: 8px 20px;
+    border-left: 1px solid #ccc;
+    border-right: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.modalPopup .footer {
+    padding: 6px !important;
+    border-bottom: 0px none;
+    text-align: right;
+    padding-bottom: 15px !important;
+}
+
+.modalPopup .yes, .modalPopup .no {
+    height: 23px;
+    color: White;
+    line-height: 23px;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.modalPopup .yes {
+    background-color: #916c3a;
+    border: 1px solid #eee;
+}
+
+.modalPopup .no {
+    background-color: #9F9F9F;
+    border: 1px solid #5C5C5C;
+}
+
+.modalPopup .header .close {
+    position: absolute;
+    top: 6px;
+    right: 14px;
+    color: #fff;
+    font-weight: 300;
+    font-size: 18px;
+    opacity: .8;
+}
+
+    .modalPopup .header .close:hover {
+        opacity: 1;
+    }
+
+
+.modalPopup .header .SVlabel {
+    margin: 0px;
+    padding: 0px;
+    display: inherit !important;
+    font-weight: normal;
+}
+
+.modalPopup .body .SVlabel {
+    font-weight: normal;
+}
+
+.modalPopup .SVlabel {
+    font-weight: normal;
+}
+
+.modalPopup td {
+    font-weight: normal;
+    padding: 5px !important;
+}
+
+.modalPopup th {
+    padding: 5px !important;
+}
+
+
+.RadcomboChkbox input[type="text"] {
+    padding: 7px 9px !important;
+    border: 1px solid #ccc;
+}
+
+
+.RadComboBox_Default .rcbFocused .rcbInputCellLeft {
+}
+
+.RadComboBox table td.rcbInputCell {
+    background: transparent !important;
+}
+
+.RadComboBox_Default .rcbInputCell, .RadComboBox_Default .rcbArrowCell {
+    background: transparent !important;
+}
+
+.RadComboBox .rcbArrowCell a {
+    background: url(../../assets/img/radcomboarrow.png) no-repeat;
+    width: 20px;
+    height: 9px !important;
+}
+
+
+.SvAjaxTabStyle .ajax__tab_header {
+    font-size: 14px;
+    font-weight: bold;
+    display: block;
+    /*border-bottom: 1px solid #ccc;*/
+}
+
+    .SvAjaxTabStyle .ajax__tab_header .ajax__tab_outer {
+        padding-left: 10px;
+        margin-right: 3px;
+        border: solid 1px #ccc;
+        border-bottom: 0px;
+        border-radius:  0px;
+    }
+
+    .SvAjaxTabStyle .ajax__tab_header .ajax__tab_inner {
+        border-color: #666;
+        color: #666;
+        padding: 3px 10px 2px 0px;
+    }
+
+
+
+.SvAjaxTabStyle .ajax__tab_hover .ajax__tab_inner {
+    color: #333;
+}
+
+.SvAjaxTabStyle .ajax__tab_active .ajax__tab_outer {
+    border-bottom-color: #ffffff;
+    background-color: #fff;
+}
+
+.SvAjaxTabStyle .ajax__tab_active .ajax__tab_inner {
+    color: #000;
+    border-color: #333;
+}
+
+.SvAjaxTabStyle .ajax__tab_body {
+    font-size: 10pt;
+    background-color: #fff;
+    border-top-width: 0px;
+    border: solid 1px #ccc;
+    /*border-top-color: #ffffff;*/
+    /*margin-bottom: 5px;*/
+    /*padding:15px;*/
+}
+
+.SvAjaxTabStyle .ajax__tab_tab {
+    outline: none !important;
+    font-weight: normal;
+    padding: 5px 0px 0px 0px;
+}
+
+
+/*.ajax__tab_active .ajax__tab_tab  {
+            color:#fff;
+            
+        }*/
+
+.SvAjaxTabStyle .ajax__tab_hover .ajax__tab_outer .ajax__tab_tab {
+    color: #222;
+}
+
+
+.SvAjaxTabStyle .ajax__tab_panel {
+    padding: 20px;
+}
+
+.ajax__tab_panel {
+    border: 0px solid #ccc;
+}
+
+
+.ui-select-asp {
+    color: #333;
+    background-image: none;
+    background-color: #e9e9f3;
+    border: 1px solid #e9e9f3;
+    display: block;
+    width: 100%;
+    height: 34px;
+    padding: 6px 6px;
+    font-size: 14px;
+    line-height: 1.42857;
+}
+.aspNetDisabled 
+{
+    /*background-color: #ddd;*/
+}
+
+
+.SVRadGrid_Default {
+    border: 1px solid #eee;
+    padding: 15px;
+}
+
+    .SVRadGrid_Default .form-control {
+        width: 200px !important;
+        display: inline;
+    }
+
+    .SVRadGrid_Default .btn {
+        margin-top: 0px;
+        background: #333 url(../../assets/img/funnel.png) no-repeat center center !important;
+        min-width: 39px !important;
+    }
+
+    .SVRadGrid_Default .rgRow td {
+        padding: 9px !important;
+        /* background: #eee; */
+        cursor: pointer;
+        color: crimson;
+        background: #fff;
+    }
+
+    .SVRadGrid_Default .rgAltRow td {
+        padding: 9px !important;
+        /* background: #eee; */
+        cursor: pointer;
+        color: #333;
+        background: #fff;
+    }
+
+
+
+
+
+
+.SvCalendar {
+    width: 100% !Important;
+    display: block !important;
+}
+
+    .SvCalendar .riSingle .riTextBox[type="text"] {
+        display: block;
+        width: 100%;
+        height: 34px;
+        padding: 6px  ;
+        font-size: 14px;
+        line-height: 1.42857;
+        color: #767676;
+        background-color: white;
+        background-image: none;
+        border: 1px solid #999;
+          
+        border-radius: 0;
+        -webkit-border-radius: 0;
+        -moz-border-radius: 0;
+        outline: none !important;
+        -webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+        transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    }
+
+
+    .SvCalendar .rcCalPopup, .SvCalendar .rcTimePopup {
+        background: url(../../assets/img/calendar.png) center center no-repeat !important;
+        background-size:18px !important;
+        padding: 5px;
+        margin-left: 2px;
+        opacity: .8;
+        
+        border-top: 1px solid #999;
+    padding: 0px !important;
+    height: 34px !important;
+    margin: 0 !important;
+    border-right: 1px solid #999;
+    border-bottom: 1px solid #999;
+    
+    }
+
+
+
+
+.checklist {
+    min-width: 100% !important;
+}
+
+
+    .checklist td {
+        display: inline-grid !important;
+    }
+
+
+
+
+@media (max-width: 690px) {
+    .checklist {
+        min-width: inherit !important;
+    }
+
+        .checklist td {
+            display: block !important;
+        }
+}
+
+.line {
+    border: 1px solid #eee;
+    margin: 10px 0px;
+}
+
+
+.newstlye {
+    background: none !important;
+}
+
+
+.ajax__tab_tab .SVlabel {
+    display: inline-block !important;
+    margin-top: 0px !important;
+    line-height:22px;
+    margin-bottom: 0px !important;
+}
+
+.ajax__tab_default .ajax__tab_header {
+    /*z-index: 999999999999;*/
+    position: relative;
+    top: 1px;
+}
+
+.ajax__tab_default {
+    position: relative;
+    top: 0px;
+}
+
+.SvAjaxTabStyle .ajax__tab_active .ajax__tab_outer {
+    position: relative;
+}
+
+.ajax__tab_active .ajax__tab_outer:after {
+    content: '';
+    background: #fff;
+    position: absolute;
+    z-index: -9999999;
+    height: 5px;
+    width: 100%;
+    left: 0px;
+    bottom: -2px;
+}
+
+.margin20 {
+    margin: 20px;
+}
+
+.empty-label {
+    height: 25px;
+    display: block;
+}
+
+
+/*.panel-title h4 {
+    margin-bottom: 5px;
+    background: url(../img/menu-expand-arrow-black.png) no-repeat;
+    background-position: right 15px center;
+}*/
+
+/*.panel-title h4:after {
+    content: "\e080"; 
+     background:url(../img/menu-default-arrow.png) no-repeat;
+    background-position:right 15px center;
+}*/
+
+
+.collapse-link {
+    cursor: pointer;
+}
+
+
+.close-link {
+    cursor: pointer;
+}
+
+
+.panel-default > .panel-heading + .panel-collapse .panel-body {
+    border-left: solid 1px #eee;
+    border-right: solid 1px #eee;
+}
+
+
+
+.bold {
+    font-weight: 600;
+}
+
+.newbtn {
+    display: block;
+}
+
+
+
+
+
+
+
+.Bt-return1 .btn-sml {
+    background-image: url(../img/return.png) !important;
+    background-position: 5px center;
+    background-repeat: no-repeat !important;
+    padding-left: 30px !important;
+    background-color: #0370bc !important;
+}
+
+
+
+
+.Bt-Reject1 .btn-sml {
+    background-image: url(../img/reject.png) !important;
+    background-position: 5px center;
+    background-repeat: no-repeat !important;
+    padding-left: 30px !important;
+    background-color: red !important;
+}
+
+.Bt-Finish1 .btn-sml {
+    background-image: url(../img/tick.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+    background-color: #6ea740 !important;
+    color:#fff;
+}
+
+
+.modal-body-SVlabel {
+       font-size: 14px !important;
+    margin: 0 6px 6px 6px !important;
+        display: block;
+}
+
+.Bt-Checkout {
+    background-image: url(../img/checkout.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+    background-color: #802528 !important;
+}
+.Bt-model-close {
+    background-image: url(../img/close-white.png);
+    background-position: 7px center;
+    background-repeat: no-repeat;
+    background-size: 22%;
+    padding-left: 25px !important;
+    background-color: #862b68 !important;
+    color: #fff;
+    border: 1px solid #862b68;
+    box-shadow: 2px 2px 15px 1px #ccc;
+    margin: 10px 0px !important;
+    border-radius: 3px !important;
+}
+.Bt-model-print {
+    background-image: url(../img/print.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 35px !important;
+    background-color: #862b68 !important;
+    color: #fff;
+    border: 1px solid #862b68;
+    box-shadow: 2px 2px 15px 1px #ccc;
+    margin: 10px 0px !important;
+    border-radius: 3px !important;
+}
+
+.Bt-Blacklist {
+    background-image: url(../img/blacklist.png);
+    background-position: 5px center;
+    background-repeat: no-repeat;
+    padding-left: 30px !important;
+    background-color: #cf0a2c !important;
+}
+
+.RequiredFieldValidatornew1 {
+    position: absolute;
+    margin-top: 0px;
+    right: 41px;
+    color: lightcoral;
+}
+
+.red {
+    color: red;
+}
+
+.ui-checkbox td {
+    display: table-cell;
+    min-width: 230px;
+}
+
+.DataList .button, html input[type="button"], input[type="reset"], input[type="submit"] {
+    white-space: normal;
+}
+
+RadListBoxstyle {
+    background: #fff;
+}
+
+.RadListBox_Telerik .rlbGroup .rlbHovered {
+    background: #1946ba !important;
+}
+
+
+.RadListBox_Telerik .rlbGroup .rlbHovered .rlbText {
+    color: #fff !important;
+}
+
+.RadListBox_Telerik .rlbGroup .rlbSelected {
+    background: #1946ba !important;
+}
+
+.RadListBox_Telerik .rlbGroup .rlbSelected .rlbText{
+    color:#fff !important;
+}
+.RadListBox_Telerik .rlbDisabled .rlbButtonText, .RadListBox_Telerik .rlbDisabled:hover .rlbButtonText {
+    color: #916c38;
+}
+
+.gridview .HeaderStyle {
+   
+    border-bottom: 2px solid #fff;
+    background: #fff;
+}
+
+.gridview table .HeaderStyle {
+    border-top: 0px solid #1946bb;
+    border-bottom: 1px solid #c0392b;
+}
+
+.table > thead > tr > th, .table > thead > tr > td, .table > tbody > tr > th, .table > tbody > tr > td, .table > tfoot > tr > th, .table > tfoot > tr > td {
+    padding: 15px 15px !important;
+    border-width: 0;
+    border-style: solid;
+    border-color: #ffffff;
+    text-align: center;
+    color: #000;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.gridview .SVlabel {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 13px;
+    display: inline;
+}
+
+.ui-checkbox input[type="checkbox"] + span:before, .ui-checkbox input[type="checkbox"] + label:before {
+    border: 1px solid #862b68;
+}
+
+.ui-checkbox input[type="checkbox"]:checked + span:before, .ui-checkbox input[type="checkbox"]:checked + label:before {
+    background-color: #862b68;
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.ui-radio input[type="radio"]:checked + span:after, .ui-radio input[type="radio"]:checked + label:after {
+    content: "";
+    width: 16px;
+    height: 17px;
+    position: absolute;
+    top: 2px;
+    left: -19px;
+    background: #862b68 url(../../assets/img/checkmark.png) no-repeat center center;
+    background-size: 10px 14px;
+    display: block;
+}
+.ui-radio input[type="radio"] + span:before, .ui-radio input[type="radio"] + label:before {
+    border: 1px solid #862b68;
+}
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus, 
+.nav-tabs > li > a:hover,
+.nav-tabs > li > a:focus {
+    background-color: #862b68;
+    color: #fff;
+}
+    .nav-tabs > li.active > a .SVlabel,
+    .nav-tabs > li.active > a:hover .SVlabel,
+    .nav-tabs > li.active > a:focus .SVlabel,
+    .nav-tabs > li > a:hover .SVlabel,
+    .nav-tabs > li > a:focus .SVlabel {
+        color: #fff;
+    }
+
+
+    .ui-checkbox input[type="checkbox"]:checked + span:before, .ui-checkbox input[type="checkbox"]:checked + label:before {
+        border-color: rgba(255, 255, 255, 0.3);
+    }
+
+.ui-checkbox input[type="checkbox"] + span:before, .ui-checkbox input[type="checkbox"] + label:before {
+    border-color: #999;
+}
+
+ 
+.gridview .HeaderStyle {
+    border-top: 0px solid #1946bb;
+    border-bottom: 0px solid #fff;
+}
+
+.gridview table .HeaderStyle {
+    border-top: 0px solid #916c3a;
+}
+
+.gridview .gridview {
+    padding: 0px;
+    margin: 0px 0px;
+}
+
+.gridview .TdNopadding {
+    padding: 1px !Important;
+}
+
+
+
+.RadMenu_Default .rmItem .rmSlide .rmGroup .rmItem .rmLink {
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+}
+.inline {
+    display: inline-block;
+    margin-bottom: 5px;
+    color: #000;
+    font-weight: 600;
+    font-size: 24px;
+}
+
+.inline-calender {
+    width: auto;
+    color: #67717e;
+    font-size: 14px;
+    display: block;
+    font-weight: 600;
+    padding: 5px 5px 8px 0;
+    background-color: transparent;
+    background-image: url(../../assets/img/calendar.png);
+    background-size: 24px;
+    border-radius: 0;
+    background-repeat: no-repeat;
+    background-position: right;
+    border-bottom: 1px solid #67717e;
+}
+
+.inline-block {
+    display:inline-block;   
+}
+
+.inline1 {
+    margin:6px 0;
+    display:inline-block;   
+}
+
+
+.navbar-default {
+    padding-bottom: 80px;
+    border: 0;
+}
+.red-plate {
+    border:1px solid rgba(255,255,255,0.2);
+    height:20px;
+    width:20px;
+    display:inline-block;
+    border-radius:4px;
+    background:#ee3636;
+}
+.green-plate {
+    border:1px solid rgba(255,255,255,0.2);
+    height:20px;
+    width:20px;
+    display:inline-block;
+    border-radius:4px;
+    background:#4aae14;
+}
+.gray-plate {
+    border:1px solid rgba(0,0,0,0.5);
+    height:20px;
+    width:20px;
+    display:inline-block;
+    border-radius:4px;
+    background:#ddd;
+}
+.blue-plate {
+    border:1px solid rgba(255,255,255,0.2);
+    height:20px;
+    width:20px;
+    display:inline-block;
+    border-radius:4px;
+    background:blue;
+}
+.userlabel {
+        font-size: 20px;
+    text-transform:capitalize;
+    display: block;
+    color:#000;
+    text-align:center;
+}
+ .Datebox
+ {
+    
+         background: #fff url(../../assets/img/calendar.png) no-repeat right 6px center ;
+    
+}
+
+
+
+ /* Start new calender styles 04-04-19*/
+
+html .rcButtons input[type="button"], .rcButtons input[type="reset"], .rcButtons input[type="submit"] {
+    background: #862b68 !important;
+    border-radius: 0 !important;
+}
+ 
+ table.RadCalendar_Default
+ {
+  border:1px solid #ccc;  
+ }
+ .RadCalendar_Default .rcMainTable .rcRow th, .RadCalendar_Default .rcMainTable .rcRow td
+ {
+     border:1px solid #ececec;
+       text-align: center;
+    margin: 0;
+    padding: 6px;
+ }
+.RadCalendar_Default .rcTitlebar td {
+    padding: 5px 0 5px;
+    border-top: #862b68 3px solid;
+}
+.RadCalendar_Default .rcRow .rcSelected, .RadCalendar_Default .rcRow .rcHover {
+    background: #862b68 !important;
+    color: #fff !important;
+}
+ .RadCalendar_Default .rcRow .rcHover a
+ {
+color:#fff !important;
+ }
+
+.RadCalendar_Default .rcTitlebar {
+    background: #fff !important;
+    border-top: 5px solid #862b68 !important;
+    border-left: 1px solid #ccc !important;
+    border-right: 1px solid #ccc !important;
+    border-bottom: 1px solid #ccc !important;
+}
+ .RadCalendar_Default .rcMain
+ {
+     border-color:#ccc !important;
+ }
+ .RadCalendarMonthView a
+ {
+     padding: 5px !important;
+ }
+.RadCalendarMonthView_Default .rcSelected {
+    border: none !important;
+    background: #862b68 !important;
+    color: #fff !important;
+    text-align: center;
+}
+    .RadCalendarMonthView_Default .rcSelected a {
+        border: none !important;
+        background: #862b68 !important;
+        color: #fff !important;
+        text-align: center;
+    }
+       
+    
+    table.RadCalendarMonthView_Default
+    {
+    border-color: #ececec !important;   
+    border-radius: 8px !important;
+    }
+    .RadCalendar_Default .rcTitlebar .rcFastPrev, .RadCalendar_Default .rcTitlebar .rcPrev, .RadCalendar_Default .rcTitlebar .rcNext, .RadCalendar_Default .rcTitlebar .rcFastNext
+    {
+        margin: 10px !important;
+    }
+    .RadCalendar .rcMain .rcRow a, .RadCalendar .rcMain .rcRow span
+    {
+        padding:2px !important;
+    }
+    .RadCalendar_Default .rcMainTable .rcRow .rcOtherMonth {
+        background: #e9e9f3 !important;
+    }
+    .RadCalendar_Default .rcMainTable .rcRow th, .RadCalendar_Default .rcMainTable .rcWeek th {
+        background: #f7e8f2 !important;
+    }
+    table.RadCalendarMonthView td
+    {
+        border: 1px solid #eee !important;
+    padding: 3px !important;
+    }
+  /*End new calender styles 04-04-19*/ 
+  
+  .help1
+  {font-size: 11px;
+    position: absolute;
+    padding-left: 8px;
+    display: block;
+    opacity: 1;
+    z-index: 0;
+    right: 30px;
+    top: 15px;
+    }
+    .versiontxt
+    {
+        font-size:10px;
+        display:inline-block;
+        font-weight:600;
+    }
+    .versiontxt:before
+    {
+        content:' ( ';
+    }
+     .versiontxt:after
+    {
+        content:' ) ';
+    }
+.Svpanel .SvAjaxTabStyle .ajax__tab_hover .ajax__tab_outer {
+    background-color: #862b68;
+}
+.Svpanel .SvAjaxTabStyle .ajax__tab_hover .ajax__tab_outer a .SVlabel, 
+.Svpanel .SvAjaxTabStyle .ajax__tab_hover .ajax__tab_outer a .fa {
+    color: #fff;
+}

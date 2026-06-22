@@ -1,0 +1,68 @@
+﻿<root>
+  <tools name="MainToolbar" dockable="true" dockingZone="Top" enabled="true">
+
+
+
+    <tool Name="Print" ShortCut="CTRL+P" />
+
+    <tool Name="Cut" ShortCut="CTRL+X" />
+    <tool Name="Copy" ShortCut="CTRL+C" />
+    <tool Name="Paste" ShortCut="CTRL+V" />
+    <tool Name="PasteStrip" />
+    <tool Name="PasteFromWord" />
+    <tool Name="PasteFromWordNoFontsNoSizes" />
+    <tool Name="PastePlainText" />
+    <tool Name="PasteHtml" />
+    <tool Name="PasteAsHtml" />
+
+    <tool Name="Undo" ShortCut="CTRL+Z" />
+    <tool Name="Redo" ShortCut="CTRL+Y" />
+    <tool Name="FormatStripper" />
+
+    <tool Name="StrikeThrough" />
+    <tool Name="Superscript" />
+    <tool Name="Subscript" />
+
+    <tool Name="ForeColor" />
+    <tool Name="BackColor" />
+
+    <tool Name="ToggleTableBorder" />
+    <tool Name="FontName" />
+    <tool Name="RealFontSize" />
+
+
+    <tool Name="Bold" ShortCut="CTRL+B" />
+    <tool Name="Italic" ShortCut="CTRL+I" />
+    <tool Name="Underline" ShortCut="CTRL+U" />
+
+    <tool Name="ConvertToUpper" />
+    <tool Name="ConvertToLower" />
+
+    <tool Name="InsertParagraph" />
+    <tool Name="Indent" />
+    <tool Name="Outdent" />
+
+    <tool Name="JustifyLeft" />
+    <tool Name="JustifyCenter" />
+    <tool Name="JustifyRight" />
+    <tool Name="JustifyFull" />
+
+    <tool Name="InsertUnorderedList" />
+    <tool Name="InsertOrderedList" />
+    <tool Name="InsertHorizontalRule" />
+
+    <tool Name="InsertOrderedList" />
+    <tool Name="InsertUnorderedList" />
+    <tool Name="InsertSymbol" />
+
+    <tool Name="ForeColor" />
+
+    <tool Name="RTL" ShowText="true" ShowIcon="false" />
+    <tool Name="LTR" ShowText="true" ShowIcon="false" />
+
+
+
+
+  </tools>
+
+</root>

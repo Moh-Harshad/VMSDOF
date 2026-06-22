@@ -1,0 +1,1402 @@
+﻿@import url('../sv-assets/css/fonts/jfflat/jfflat.css');
+
+@import url("../SV-Assets/css/open-sans.css");
+/*kk*/
+.NewTabPnlGreen
+{
+    background-color: #E1FFE1;
+    border: 0px Solid #009700;
+    /*padding-bottom: 2px;
+    margin-bottom:1px !important;*/
+    width:100%;
+}
+.NewTabPnlRed
+{
+    background-color: rgb(250, 216, 216);
+    border: 0px Solid rgb(243, 177, 177);
+    width:100%;
+   /* padding-bottom: 2px;
+    margin-bottom:1px !important;*/
+}
+.NewTabPnlBlue
+{
+    background-color: #D5D5FF;
+    border: 0px Solid #5E5EFF;
+    width:100%;
+     /*padding-bottom: 2px;
+   margin-bottom:1px !important;*/
+} 
+.NewTabPnlSep
+{
+    border-top:dotted 1px #7E7E7E;padding:2px;
+}
+body
+{
+	background: #FFFFFF ;/*url('../Images/DesignImgs/bg_login_top.jpg')*/
+	margin: 0;
+	padding: 0;
+	
+} 
+.tdtophead
+{
+	background-color:Green;
+	padding-bottom:1px;
+	padding-top:1px;
+	height:4px; 
+	width:100%;
+}
+.tdbottomphead
+{
+	background-color:Green;
+	padding-bottom:1px;
+	padding-top:1px;
+	height:1px;
+	width:100%; 
+}
+.TblHeaderApprove
+{
+	padding:3px 0px 2px 0px;
+}
+.TdHeaderApprove
+{
+	border:3px double #64A3E1;
+	vertical-align:middle;
+}
+.tblContApprove
+{
+	background-color: #BDD8F2;
+	height: 45px;
+	vertical-align: middle;
+	padding: 10px 15px;
+	border: 1px solid #94BFEB;
+}
+.tblContApprove1
+{
+	background-color :#ABCDEF;
+	vertical-align:middle;	
+	padding:2px 5px;
+	height:22px;
+	border-bottom:solid 1px #ffffff;
+}
+.tblLicInfo
+{
+	border: 1px solid #CECECE;
+	background-color: #DBEAF9;
+	vertical-align: middle;
+	padding: 1px 1px;
+}
+.ImgProfile
+{
+	border: 1px solid #ffffff;
+	background-color: transparent;
+	padding: 1px;
+	vertical-align:middle;
+	height:120px !important;
+	width:100px !important; 
+	text-align:center;
+	max-height:120px !important;max-width:100px !important;
+}
+.txtboxFind
+{
+background: lemonchiffon !important;
+width: 45px;
+font-size: 14px;
+height: 20px;
+padding: 4px 5px;
+margin-right: 3px;
+line-height: 1.42857;
+color: #333;
+/* background-color: white; */
+background-image: none;
+border: 1px solid #ccc;
+border-radius: 5px;
+-webkit-border-radius: 5px;
+-moz-border-radius: 5px;
+outline: none !important;
+-webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+}
+.txtboxFind1
+{
+background: lemonchiffon !important;
+width: 100px;
+font-size: 14px;
+height: 20px;
+padding: 4px 5px;
+margin-right: 3px;
+line-height: 1.42857;
+color: #333;
+/* background-color: white; */
+background-image: none;
+border: 1px solid #ccc;
+border-radius: 5px;
+-webkit-border-radius: 5px;
+-moz-border-radius: 5px;
+outline: none !important;
+-webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+}
+
+.grdlblArabic
+{
+	direction:rtl;
+	text-align:right;
+}
+.grdlblRate
+{
+	font-weight:bold;	
+	text-align:center;
+}
+.HyperlinkNew
+{
+	border-width:0px;
+	border-style:none;
+	background-color:Green;
+	padding:2px;
+}
+.Hyperlink
+{
+	border-width:0px;
+	border-style:none;
+}
+.CommanWidth
+{
+	width:100%;
+}
+.MasterContentLeft
+{
+	width:10%;height:100%;background-color:#E8E8E8
+}
+.HeaderStyle
+{
+	padding: 8px 12px 1px 12px;
+	border-bottom-width: 3px;
+	border-bottom-color: #2B5580;
+	background-color:#efefef;
+	 font-size:9pt;
+}
+.HeaderStyleb
+{
+	padding-bottom:8px;
+}
+.headertxt
+{
+	font-weight: bold;
+	font-size: 12.5pt;
+	color: #2B5580;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+.headertxtEmb
+{
+	font-weight: bold;
+	font-size: 11.5pt;
+	color: #0267a9;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+	border-bottom: 3px dotted #858585;
+}
+.dropDwnPaging
+{
+	border: 1px solid #B9B9B9;
+	background-color: #F3F3F3;
+	font-weight: bold;
+    width:50px !important;
+}
+
+/*----------------Login Page------------------*/
+.NoPadding
+{
+    padding:0px 0px 0px 0px;
+    margin:0px 0px 0px 0px;
+    text-align:center;
+    font-size:10;
+  font-family:'Open Sans', "JF Flat Regular", Tahoma  !important;
+    font-weight:bold;
+}
+.btnloginnew
+{ 
+    font: bold 11pt Arial, Verdana, Sans-serif;
+	color: #52534b;
+	border: 0px;
+	background: transparent url(../Images/DesignImgs/btnlog.PNG) no-repeat;
+	padding: 0px;
+	vertical-align: middle;
+	cursor:pointer;
+	width:75px;
+	height:27px;
+}
+.btnloginnew:hover
+{
+    font: bold 11pt Arial, Verdana, Sans-serif;
+	color: #000;
+	border: 0px;
+	background: transparent url(../Images/DesignImgs/btnlogo.PNG) no-repeat;
+	padding: 0px;
+	vertical-align: middle;
+	cursor:pointer;
+	width:75px;
+	height:27px;
+}
+.validation
+{
+    font-weight:bold;
+  font-family:'Open Sans', "JF Flat Regular", Tahoma  !important;
+    font-size:10px;
+}    
+.lblerrorlogin
+{
+	background-image:url('../Images/01_08new.jpg');height:49px;background-repeat:no-repeat;vertical-align:bottom;padding-bottom:2px;
+	background-color:#dfdfe1;padding-left:45px;
+}
+.logintxtback
+{
+	border:thin solid #C0C0C0;padding:0px 0px 0px 0px; background-color:#ffffff
+}
+.logintxtlblback
+{
+	background-color:#dfdfe1;
+}
+.MainDiv
+{
+	background: url(../Images/DesignImgs/bg.png) repeat-x;
+}
+.FirstDiv
+{
+	background:url(../Images/DesignImgs/bg_login.png) no-repeat; width:880px; height:590px;
+}
+.contentDiv
+{
+	position:relative; top:340px; text-align:left; width:636px; float:right; right:60px;
+}
+.lbl_CopyRight
+{
+	/*font-family:'Raleway', sans-serif;*/
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	font-size:8.5pt;
+	font-weight: normal;
+}
+.tbl_td_loginHeader
+{
+	background-color: #F3F3F3;
+	border: 1px solid #D8D8D8;
+	height: 20px;
+	width: 100%;	
+}
+.lbl_admin
+{
+	/*font-family:'Raleway', sans-serif;*/
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	font-size:9pt;
+	font-weight: normal;
+}
+.logintextboxes
+{
+	padding-top:1px;
+	padding-bottom:0px;
+	text-align: center;
+	font-size: 10pt;
+	font-family: 'Raleway' , sans-serif;
+	font-weight: bold;
+	border: 1px groove #D8D8D8;
+	height: 20px;
+	vertical-align:middle;
+	padding:1px 1px 0px 2px;
+}
+.logintextboxes:hover
+{
+	padding-top:1px;
+	padding-bottom:0px;
+	text-align: center;
+	font-size: 10pt;
+	font-family: 'Raleway' , sans-serif;
+	font-weight: bold;
+	border: 1px solid #AAAAAA;
+	height: 20px;
+	vertical-align:middle;
+	padding:1px 1px 0px 2px;
+}
+/*--------------Styles For Ajax ValidatorCalloutExtender */
+.CustomValidator {position:relative;margin-left:-10px;direction:ltr;}
+
+.CustomValidator div {border:solid 1px Black;background-color:LemonChiffon; position:relative;}
+
+.CustomValidator td {border:solid 1px Black;background-color:LemonChiffon;}
+
+.CustomValidator .ajax__validatorcallout_popup_table {display:none;border:none;background-color:transparent;padding:0px;}
+
+.CustomValidator .ajax__validatorcallout_popup_table_row {vertical-align:top;height:100%;background-color:transparent;padding:0px;}
+
+.CustomValidator .ajax__validatorcallout_callout_cell {width:220px;height:100%;text-align:left;vertical-align:top;border:none;background-color:transparent;padding:0px;}
+
+.CustomValidator .ajax__validatorcallout_callout_table {border:none;background-color:transparent;padding:0px;}
+
+.CustomValidator .ajax__validatorcallout_callout_table_row {background-color:transparent;padding:0px;}
+
+.CustomValidator .ajax__validatorcallout_callout_arrow_cell {padding:0px 0px 0px 0px;text-align:left;vertical-align:top;font-size:1px;border:none;background-color:transparent;}
+
+.CustomValidator .ajax__validatorcallout_callout_arrow_cell .ajax__validatorcallout_innerdiv {font-size:1px;position:relative;left:1px;border-bottom:none;border-right:none;border-left:none;width:15px;padding:0px;}
+
+.CustomValidator .ajax__validatorcallout_callout_arrow_cell .ajax__validatorcallout_innerdiv div {height:1px;overflow:hidden;border-top:none;border-bottom:none;border-right:none;padding:0px;margin-left:auto;}
+
+.CustomValidator .ajax__validatorcallout_error_message_cell {font-family:tahoma;font-size:12px;padding:5px;border-right:none;border-left:none;width:100%;font-weight:bold;}
+
+.CustomValidator .ajax__validatorcallout_icon_cell {width:320px;padding:5px;border-right:none;}
+
+.CustomValidator .ajax__validatorcallout_close_button_cell {vertical-align:top;padding:0px;border-left:none;width:50px;}
+
+.CustomValidator .ajax__validatorcallout_close_button_cell .ajax__validatorcallout_innerdiv {border:none;width:29px;padding:2px;cursor:pointer;background-color:transparent;}
+
+/*----------------End------------------------*/
+  .MyTabStyle .ajax__tab_header
+        {
+            font-family:'Open Sans', "JF Flat Regular", Tahoma, "JF Flat Regular", Tahoma !important; 
+            font-size: 14px;
+            font-weight:bold;
+            display: block;
+        }
+        .MyTabStyle .ajax__tab_header .ajax__tab_outer
+        {
+            border-color: #222;
+            color: #222;
+            padding-left: 10px;
+            margin-right: 3px;
+            border:solid 1px #d7d7d7;
+            border-bottom-width:0px;
+            background-color:#F1f1f1;
+        }
+        .MyTabStyle .ajax__tab_header .ajax__tab_inner
+        {
+            border-color: #666;
+            color: #666;
+            padding: 3px 10px 2px 0px;
+        }
+        .MyTabStyle .ajax__tab_hover .ajax__tab_outer
+        {
+            background-color:#9c3;
+        }
+        .MyTabStyle .ajax__tab_hover .ajax__tab_inner
+        {
+            color: #fff;
+        }
+        .MyTabStyle .ajax__tab_active .ajax__tab_outer
+        {
+            border-bottom-color: #ffffff;
+            background-color: #d7d7d7;
+        }
+        .MyTabStyle .ajax__tab_active .ajax__tab_inner
+        {
+            color: #000;
+            border-color: #333;
+        }
+        .MyTabStyle .ajax__tab_body
+        {
+            font-family: verdana,tahoma,helvetica;
+            font-size: 10pt;
+            background-color: #fff;
+            border-top-width: 0;
+            border: solid 1px #d7d7d7;
+            border-top-color: #d7d7d7;
+            padding:1px;
+        }
+/*----------------App styles------------------------*/
+.TopControl
+{
+	background-position: center center;
+	height: 100px;
+	width: 100%;
+	background-image: url('../Images/DesignImgs/Top.png');
+	background-color: #FFFFFF;
+	background-repeat: no-repeat;
+}
+.tabStyle
+{
+	background-color: #E8E8E8;background-image: url('../Images/DesignImgs/tabback.png'); background-repeat: repeat-x;border-bottom:solid 1px #bfbebe;
+}
+.titletxtreg
+{
+	font-weight: bold;
+	font-size: 8.5pt;
+	color: red;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+.titletxtSmall
+{
+    font-weight: bold;
+    font-size: 8.5pt;
+    color: #A6A6A6;
+    font-family: 'Open Sans' , 'JF Flat Regular' , 'Tahoma !important';
+    text-decoration: none;
+    border-width: 0px;
+}
+.titletxt
+{
+	font-weight: bold;
+	font-size: 8.5pt;
+	color: #0267a9;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+	border-width:0px;
+}
+.titletxtblack
+{
+	font-weight: bold;
+	font-size: 8.5pt;
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+
+
+.titletxtwhite
+{
+	font-weight: bold;
+	font-size: 8.5pt;
+	/*color: #ffffff;*/
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+
+
+
+
+.titletxtblackBig
+{
+	font-weight: bold !Important;
+	font-size:12pt  !Important;
+	color:Green !Important;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+.titletxtblackNormal
+{
+	font-weight: normal;
+	font-size:9pt;
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+.topTab
+{
+	padding:0px 5px 0px 5px;
+	background-color:#71bc78;
+	width:100%;
+	border-bottom:Solid 1px #000;
+	border-top:Solid 1px #000;
+	height:22px;
+}
+.topTab1
+{
+	padding:0px 5px 0px 5px;	
+	text-align:right;
+	direction:ltr;	
+}
+.topTab1td
+{
+	width:100%;
+	text-align:right;
+	direction:rtl;
+}
+.pnlPopUp
+{
+	border:Solid 3px Green;
+	background-color:#fff;
+	z-index:9999999999;
+	text-align:center;
+	padding:2px;
+	width:80px;
+	height:100px;
+	z-index:999999;
+}
+.Sep
+{
+	padding:0px 2px;		
+	font-weight:normal;
+	color:#e4e4e4;
+}
+
+.newProfiletitletxt
+{
+	font-weight: bold;
+	font-size: 8.5pt;
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+	height:50;
+	width:200;
+	background-color:#efefef;
+}
+.PageHeader
+{	
+	padding-bottom:4px;
+	text-decoration:underline
+}
+.PageHeaderTxt
+{	
+	font-size: 10pt;
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important;  
+	font-style: italic;
+	font-weight: bold;
+}
+
+.MainSearchSep
+{
+	border-top:solid 1px #e4e4e4;
+	padding-bottom:2px;
+	padding-top:4px;
+}
+
+.MainSearchSep table
+{
+    display
+}
+
+.VoucherHeaderPage
+{
+	width: 100%;
+	background-color: #efefef;
+	padding: 0.2em 0.5em;
+	border:1px solid green;
+	color:green;	
+}
+.newPageSize
+{	
+	font-size:8pt;
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important;  
+	font-style: normal;
+	font-weight: bold;
+	white-space:nowrap;
+}
+.newSearchCriteria
+{
+	font-size: 8.5pt;
+	color: #D98200;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	font-style: normal;
+	font-weight: bold;
+}
+.ProfiletitletxtGreen
+{
+	font-weight: bold;
+	font-size: 9.0pt;
+	color: #006F00;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+.normalBorder
+{	
+	border: 1px solid #e4e4e4;
+	background-color:#e4e4e4;
+	padding:3px 5px;
+}
+.Profiletitletxt
+{
+	font-weight: bold;
+	font-size: 8.5pt;
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+
+.sysmsg
+{
+	
+	font-size: 9pt;
+	
+	color:Green;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	 border-style:dotted;
+	 font-weight:bold;
+	text-decoration: none;
+	white-space:nowrap;
+	width:300px
+}
+
+
+
+
+
+.normaltxt
+{
+	
+	font-size: 9pt;
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+	white-space:nowrap;
+}
+.normaltxtLogout
+{
+	
+	font-size: 9.5pt;
+	color: red;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+	line-height:18px;
+	font-weight:normal;
+}
+.txtnormaltxt
+{
+	
+	font-size: 9pt;
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+
+
+
+
+
+.tabSeb
+{
+	font-weight: normal;
+	font-size: 10pt;
+	color: #C3C3C3;
+}
+.Imagebtn
+{	
+	border: 0px solid #fff;
+}
+.Imagebtn:hover
+{
+	border: 0px inset #EBEBEB;
+	padding: 0px;
+}
+.button0
+{
+    background-color: #1dc499 !important;
+    color: #fff;
+    display: inline-block;
+    font-weight: normal;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857;
+    border-radius: 2px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: 'Open Sans' , 'JF Flat Regular' , 'Tahoma !important';
+    text-decoration: none;
+    -webkit-box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    -moz-box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    min-width:145px;
+}
+.button0:hover
+{
+    background-color: #1dc499 !important;
+    color: #fff;
+    display: inline-block;
+    font-weight: normal;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857;
+    border-radius: 2px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: 'Open Sans' , 'JF Flat Regular' , 'Tahoma !important';
+    text-decoration: none;
+    -webkit-box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+    -moz-box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+    box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+}
+.button
+{
+	background-color: #1dc499 !important;
+    color: #fff;
+    display: inline-block;
+    font-weight: normal;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857;
+    border-radius: 2px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: 'Open Sans' , 'JF Flat Regular' , 'Tahoma !important';
+    text-decoration: none;
+    -webkit-box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    -moz-box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    min-width:145px;
+}
+.button:hover
+{
+	background-color: #1dc499 !important;
+    color: #fff;
+    display: inline-block;
+    font-weight: normal;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857;
+    border-radius: 2px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: 'Open Sans' , 'JF Flat Regular' , 'Tahoma !important';
+    text-decoration: none;
+    -webkit-box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+    -moz-box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+    box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+}
+
+
+.button3
+{
+	background-color: #1dc499 !important;
+    color: #fff;
+    display: inline-block;
+    font-weight: normal;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857;
+    border-radius: 2px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: 'Open Sans' , 'JF Flat Regular' , 'Tahoma !important';
+    text-decoration: none;
+    -webkit-box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    -moz-box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    min-width:145px;
+}
+.button3:hover
+{
+	background-color: #1dc499 !important;
+    color: #fff;
+    display: inline-block;
+    font-weight: normal;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857;
+    border-radius: 2px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: 'Open Sans' , 'JF Flat Regular' , 'Tahoma !important';
+    text-decoration: none;
+    -webkit-box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+    -moz-box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+    box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+}
+.button2
+{ 
+    background-color: #1dc499 !important;
+    color: #fff;
+    display: inline-block;
+    font-weight: normal;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857;
+    border-radius: 2px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: 'Open Sans' , 'JF Flat Regular' , 'Tahoma !important';
+    text-decoration: none;
+    -webkit-box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    -moz-box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    box-shadow: 0px 0px 1px 1px rgba(0,0,0,0.75);
+    min-width:145px;
+	}
+.button2:hover
+{
+  background-color: #1dc499 !important;
+    color: #fff;
+    display: inline-block;
+    font-weight: normal;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857;
+    border-radius: 2px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: 'Open Sans' , 'JF Flat Regular' , 'Tahoma !important';
+    text-decoration: none;
+    -webkit-box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+    -moz-box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+    box-shadow: 0px 0px 1px 1px rgba(5,5,5,1);
+}
+/*.
+{
+	border: 1px solid #BBBBBB;
+	font-size:12px;
+   	font-family:Tahoma;
+   	font-weight:bold;
+   	color:#333333;
+   	width:100px;
+   	background-color:#EEEEEE;
+	height: 25px;
+	cursor:pointer;
+}*/
+.lblTxt
+{
+	font-weight: normal;
+	font-size: 9.5pt;
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+.Reqwidth
+{
+	width:10px;
+}
+.ReqFields
+{
+	font-weight:bold;
+	font-size:8.5pt;
+ font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	color:Red;
+}
+.ReqFieldsNot
+{
+	font-weight:bold;
+	font-size:8.5pt;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	color:#FFFFFF;
+}
+
+.ValidationNew
+{
+	font-weight:bold;
+	font-size:8.5pt;
+	font-family:Tahoma;
+	color:Red;
+}
+.FrameContent
+{
+	border: 1px solid #bfbfbf;
+}
+.Paddingbottam
+{
+	padding-bottom:5px;
+}
+.PaddingleftRight
+{
+	padding-left:1px;
+	padding-right:1px;
+}
+.lnkSelect
+{
+	font-weight: bold;
+	font-size: 8pt;
+	color: #0078B3;
+	font-family:'Open Sans', "JF Flat Regular", Tahoma, "JF Flat Regular", Tahoma !important; 
+	text-decoration: none;
+}
+.lnkSelect:hover
+{
+	font-weight: bold;
+	font-size:9pt;
+	color: #003366;
+	font-family:'Open Sans', "JF Flat Regular", Tahoma, "JF Flat Regular", Tahoma !important; 
+	text-decoration: underline;
+}
+.lnkSelect2
+{
+	font-weight: bold;
+	font-size: 10pt;
+	color: #0078B3;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+.lnkSelect2:hover
+{
+	font-weight: bold;
+	font-size:10pt;
+	color: #003366;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: underline;
+}
+.lnkSelect3
+{
+	font-weight: bold;
+	font-size:8pt;
+	color: #0078B3;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+.lnkSelect3:hover
+{
+	font-weight: bold;
+	font-size:8pt;
+	color: #003366;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: underline;
+}
+/*----------------End------------------------*/
+/*Model pop up*/
+.MdlBack
+{
+	
+	background-color:#EFEFEF;
+	filter:alpha(opacity=30);
+	opacity:0.3;
+}
+.MdlBack_Pnl
+{
+	border:Solid 1px #fff;
+	background-color:#fff;
+	z-index:9999999999;
+	text-align:center;
+}
+.MdlBack_Pnl1
+{
+	width:600px;
+	height:490px;
+	border: Solid 4px #A2C2CD;
+	background-color: #FFF;
+	z-index:9999;
+	text-align:center;
+}
+.MdlBack_Pnlheader
+{
+	text-align:center;width:100%;height:25px;background-color:#A2C2CD;
+}
+.MdlBack_Pnlheader1
+{
+	text-align:center;width:100%;font-weight:bold;
+}
+.MdlBack_PnlCont_td
+{
+	width:100%;padding:0px;color:#FFF;white-space:nowrap;font-weight:bold;
+	height:445px;
+}
+.SearchSubData
+{
+	background-color: #F3F3F3;
+	padding: 3px;
+	border:solid 1px #e4e4e4;
+}
+.SearchSubDataWhite
+{
+	
+	padding:3px;
+}
+.SearchSubempty
+{
+	width:35px;
+}
+/*-------------*/
+.tblQuicklnk
+{
+	border-width:0px;background-color:#f1f1f1;
+}
+.tblQuicklnkhdr
+{
+	height: 22px;
+	background-color: #EAEAEA;
+	border: 1px solid #D4D4D4;
+}
+.tblQuickcont
+{	
+	border: 1px solid #D4D4D4;
+}
+.tblQuicklnkhdrtd
+{
+	padding-left: 5px;
+	padding-right: 5px;
+}
+.lblQuicklinkmodule
+{
+	font-weight:bold;
+	font-size:8pt;
+	font-family:Tahoma;
+	padding-left: 5px;
+	padding-right: 5px;
+	text-transform:uppercase;
+}
+.lblQuicklinknormal
+{
+	font-weight:normal;
+	font-size:8pt;
+	font-family:Tahoma;	
+}
+.VoucherSearchCont
+{
+	width: 100%;
+	/*background-color: #abcdef;*/
+	/*border: 1px solid #84B6E8;*/
+	min-height:40px !important;
+}
+.VoucherSearchCont1
+{
+	width: 100%;
+	padding-bottom:3px;
+	padding-top:3px;
+	background-color: #abcdef;
+	border: 1px solid #84B6E8;
+}
+.VoucherSearchCont2
+{
+	width: 100%;
+	border: 1px solid #abcdef;
+}
+.VoucherAdminViewtbl
+{
+	border: 1px solid #96C0EB;
+	background-color: #D5E6F7;
+}
+.pnlEmpty
+{
+	 display: block;
+    background-color : lavenderblush !important;
+    color: #f71d50;
+    border:1px solid #f71d50;
+    padding: 8px 10px;
+    margin: 10px 0px;
+}
+.lblEmpty
+{
+	font-weight:bold;
+	color:Red;
+	font-family:Tahoma;
+	font-size:8.5pt;
+	font-style:normal;
+}	
+.CommanPaddingTopBottam
+{
+	padding-bottom:3px;
+	padding-top:3px;
+}
+.CommanPaddingTop
+{
+	padding-top:3px;
+}
+.CommanPaddingBottam
+{
+	padding-bottom:3px;
+}
+.BudgetAccountHeadertbl
+{		
+	margin:2px 3px;
+	padding:2px 5px;
+}
+.SubTbl
+{
+	border: 0px solid #CFCFCF;
+	background-color: #D2E9FF;
+}
+.SubTbltd
+{
+	padding:4px 5px;
+}
+.CurTbl
+{
+	border: 1px solid #CFCFCF;
+	background-color: #EEEEEE;
+}
+
+.CurTbltdleft
+{
+	border: 1px solid #CECECE;
+	background-color: #D2E9FF;
+	padding: 3px 4px;
+	width:130px;
+}
+.CurTbltdRight
+{
+	border: 1px solid #BCBCBC;
+	background-color: #D5FFDF;
+	padding: 3px 4px;
+	width:100px;
+}
+.SpeechBubble
+{
+	/*background-image: url('../Images/DesignImgs/Bubble.jpg');*/
+	background-color: #FFFFFF;
+	background-repeat: no-repeat;
+	background-position: center center;
+	width:655px;
+	height:655px;
+}
+.PnlDtlist
+{
+	padding:2px 10px;background-color:#f1f1f1;border: 1px solid #E4e4e4;
+}
+.Dtlist_tbl
+{
+	border: 1px solid #E4e4e4;width:180px; height:80px;
+}
+.Dtlist_tbl_td
+{
+	background-color:#f1f1f1;height:22px;border-bottom:solid 1px #E4e4e4;
+}
+.Dtlist_tbl_Cont
+{
+	background-color:#FFFFFF;padding-left:3px;padding-right:3px;
+}
+.Footertblpadding
+{
+	padding:1px 2px !important;
+}
+.EarningsTbl
+{
+	background-color: #D9FFD9;
+	border: 1px solid #009F00;
+}
+.EarningsTbltd
+{
+	background-color: #00C100;
+	border: 1px solid #004200;
+	padding: 1px 4px;
+}
+.EarningsTbltd1
+{
+	background-color:#FFF;
+	border:solid 1px #009F00;
+	padding:2px 1px;
+		
+}
+.DeductionsTbl
+{
+	background-color: #FFDFDF;
+	border: 1px solid #BB0000;
+}
+.DeductionsTbltd
+{
+	background-color: #B90000;
+	border: 1px solid #710000;
+	padding: 1px 4px;
+}
+.DeductionsTbltd1
+{
+	background-color:#FFF;
+	border:solid 1px #BB0000;
+	padding:2px 1px;
+		
+}
+.OthersTbl
+{
+	background-color: #f1f1f1;
+	border: 1px solid #D6D6D6;
+}
+.titletxtWhite
+{
+	font-weight: bold;
+	font-size: 8.5pt;
+	color: #FFFFFF;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+.tblVoucherCon
+{	
+    margin-top:1px;
+}
+.tblVoucherConBack
+{
+    /*border: 1px solid #D8E8FA;*/
+    background-color: #F3F9FE;
+    vertical-align: middle;
+    padding: 1px 1px;
+    /*border-radius: 2px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    outline: none !important;
+    -webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;*/
+}
+.tblVoucherBottamTab
+{
+    border: 1px outset #E2E2E2;
+    background-color: #D0E4F9;
+    vertical-align: middle;
+    padding: 2px;
+}
+.tblVoucherConBackHead
+{
+    border: 1px solid #D8E8FA;
+    background-color: #F3F9FE;
+	vertical-align: middle;
+	padding: 1px 1px;
+    border-radius: 2px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    outline: none !important;
+    -webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s; 
+    font-family: 'Open Sans', "JF Flat Regular", Tahoma !important;
+}
+.tblVoucherPageSwitching
+{
+    border: 1px solid #D8E8FA;
+    background-color: #F3F9FE;
+	vertical-align: middle;
+	padding: 1px 1px;
+    border-radius: 2px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    outline: none !important;
+    -webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s; 
+    font-family: 'Open Sans', "JF Flat Regular", Tahoma !important;
+}
+.tbltd
+{
+	/*border: 1px solid #A0C9F1;	*/
+    border-radius: 2px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    outline: none !important;
+    -webkit-transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
+    transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s; 
+}
+.lblfooter
+{
+	font-weight:bold;
+	font-family:Tahoma;
+	font-size:8pt;
+	color:Red;
+}
+.tabBack
+{
+	background-color: #D8E8FA;
+}
+.tabBackcontainer
+{
+	background-color: #000;
+	margin:0px;
+	padding:0px;
+}
+.tabBackcont
+{
+	background-color: #E9F2FC;
+	border:solid 1px #A0C9F1;
+	min-height:55px;
+	vertical-align:middle;
+}
+.titletxtblacktabNormal
+{
+	font-weight: normal;
+	font-size: 8.5pt;
+	color: #000;
+	 font-family:'Open Sans', "JF Flat Regular", Tahoma  !important; 
+	text-decoration: none;
+}
+.HeadBack
+{
+	background-color: #F5FAFE;
+	border: solid 1px #A0C9F1;
+	min-height: 55px;
+	vertical-align: middle;
+}
+.MiddileBack
+{
+	background-color: #D5E6F9;
+	border: solid 1px #A0C9F1;
+	min-height: 55px;
+	vertical-align: middle;
+}
+.BottamBack
+{
+	background-color: #B5D3F4;
+	border: solid 1px #A0C9F1;
+	min-height: 55px;
+	vertical-align: middle;
+}
+/*----------------End------------------------*/
+
+.RadComboBox_Default .rcbInput
+{
+    FONT-FAMILY: 'Open Sans', "JF Flat Regular", Tahoma !important;
+}
+.RadComboBoxDropDown_rtl .rcbItem, .RadComboBoxDropDown_rtl .rcbHovered, .RadComboBoxDropDown_rtl .rcbDisabled, .RadComboBoxDropDown_rtl .rcbLoading
+{
+     FONT-FAMILY: 'Open Sans', "JF Flat Regular", Tahoma !important;
+}
+.RadTabStrip_Outlook, .RadTabStrip_Outlook .rtsLI, .RadTabStrip_Outlook .rtsLink, .RadTabStrip_Outlook .rtsLI, .RadTabStrip_Outlook .rtsLink
+{
+
+      font: 12px/26px 'Open Sans', "JF Flat Regular", Tahoma, Helvetica, Arial, Sans-Serif !important;
+}
+
+
+.RadGrid_Default .rgMasterTable, .RadGrid_Default .rgDetailTable, .RadGrid_Default .rgGroupPanel table, .RadGrid_Default .rgCommandRow table, .RadGrid_Default .rgEditForm table, .RadGrid_Default .rgPager table{
+ font: 12px/26px 'Open Sans', "JF Flat Regular", Tahoma, Helvetica, Arial, Sans-Serif !important;
+}
+
+
+.RadTabStrip_Sitefinity .rtsLI, .RadTabStrip_Sitefinity .rtsLink
+{
+    font: 12px/26px 'Open Sans', "JF Flat Regular", Tahoma, Helvetica, Arial, Sans-Serif !important;
+}
+
+.RadListBox_Telerik .rlbText, .RadListBox_Telerik .rlbItem, .RadListBox_Telerik .rlbButtonText, .RadListBox_Telerik .rlbEmptyMessage
+{
+     font: 12px/26px 'Open Sans', "JF Flat Regular", Tahoma, Helvetica, Arial, Sans-Serif !important;
+}
+
+.RadTreeView_Default, .RadTreeView_Default a.rtIn, .RadTreeView_Default .rtEdit .rtIn input
+{
+     font: 12px/26px 'Open Sans', "JF Flat Regular", Tahoma, Helvetica, Arial, Sans-Serif !important;
+}
+
+textarea
+{
+    font: 12px/26px 'Open Sans', "JF Flat Regular", Tahoma, Helvetica, Arial, Sans-Serif !important;
+}

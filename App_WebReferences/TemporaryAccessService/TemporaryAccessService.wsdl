@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="TemporaryAccess_Save">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="v" type="tns:TemporaryAccess" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="TemporaryAccess">
+        <s:sequence>
+          <s:element minOccurs="1" maxOccurs="1" name="BuildingID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="FloorID" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="TemporaryAccessID" type="s:long" />
+          <s:element minOccurs="1" maxOccurs="1" name="UserType" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="EmpID" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="Name" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="CardNumber" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="TemporaryCardNumber" type="s:string" />
+          <s:element minOccurs="1" maxOccurs="1" name="FromTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="ToTime" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="FromDate" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="ToDate" nillable="true" type="s:dateTime" />
+          <s:element minOccurs="1" maxOccurs="1" name="IsNew" type="s:int" />
+          <s:element minOccurs="1" maxOccurs="1" name="CreatedID" type="s:int" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="TemporaryAccess_SaveResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccess_SaveResult" type="tns:MessageResultOfTemporaryAccess" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:complexType name="MessageResultOfTemporaryAccess">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="1" name="ds">
+            <s:complexType>
+              <s:sequence>
+                <s:element ref="s:schema" />
+                <s:any />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+          <s:element minOccurs="0" maxOccurs="1" name="list" type="tns:ArrayOfTemporaryAccess" />
+          <s:element minOccurs="0" maxOccurs="1" name="Entity" type="tns:TemporaryAccess" />
+          <s:element minOccurs="1" maxOccurs="1" name="ErrorCode" type="s:int" />
+          <s:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="s:string" />
+          <s:element minOccurs="0" maxOccurs="1" name="Data">
+            <s:complexType>
+              <s:sequence>
+                <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+              </s:sequence>
+            </s:complexType>
+          </s:element>
+        </s:sequence>
+      </s:complexType>
+      <s:complexType name="ArrayOfTemporaryAccess">
+        <s:sequence>
+          <s:element minOccurs="0" maxOccurs="unbounded" name="TemporaryAccess" nillable="true" type="tns:TemporaryAccess" />
+        </s:sequence>
+      </s:complexType>
+      <s:element name="TemporaryAccessFloors_Save">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="SelectAll" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccessFloors">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccessFloors_SaveResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccessFloors_SaveResult" type="tns:MessageResultOfTemporaryAccess" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccessFloors_GetByTemporaryAccess">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TemporaryAccessID" type="s:decimal" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccessFloors_GetByTemporaryAccessResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccessFloors_GetByTemporaryAccessResult" type="tns:MessageResultOfTemporaryAccess" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccessFloors_Delete">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TemporaryAccessFloorID" type="s:decimal" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccessFloors_DeleteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccessFloors_DeleteResult" type="tns:MessageResultOfTemporaryAccess" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_Search">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="v" type="tns:TemporaryAccess" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageIndex" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="PageSize" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortBy" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SortDirection" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_SearchResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccess_SearchResult" type="tns:MessageResultOfTemporaryAccess" />
+            <s:element minOccurs="1" maxOccurs="1" name="RecordCount" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_UnderProcess">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TemporaryAccessID" type="s:decimal" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_UnderProcessResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccess_UnderProcessResult" type="tns:MessageResultOfTemporaryAccess" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_Cancel">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TemporaryAccessID" type="s:decimal" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_CancelResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccess_CancelResult" type="tns:MessageResultOfTemporaryAccess" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_GetByID">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TemporaryAccessID" type="s:decimal" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_GetByIDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccess_GetByIDResult" type="tns:MessageResultOfTemporaryAccess" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_Active">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TemporaryAccessID" type="s:decimal" />
+            <s:element minOccurs="1" maxOccurs="1" name="UserID" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_ActiveResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccess_ActiveResult" type="tns:MessageResultOfTemporaryAccess" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_Transaction">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="TemporaryAccessID" type="s:decimal" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TemporaryAccess_TransactionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TemporaryAccess_TransactionResult" type="tns:MessageResultOfTemporaryAccess" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="TemporaryAccess_SaveSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_Save" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_SaveSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_SaveResponse" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccessFloors_SaveSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccessFloors_Save" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccessFloors_SaveSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccessFloors_SaveResponse" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccessFloors_GetByTemporaryAccessSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccessFloors_GetByTemporaryAccess" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccessFloors_GetByTemporaryAccessSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccessFloors_GetByTemporaryAccessResponse" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccessFloors_DeleteSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccessFloors_Delete" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccessFloors_DeleteSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccessFloors_DeleteResponse" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_SearchSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_Search" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_SearchSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_SearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_UnderProcessSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_UnderProcess" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_UnderProcessSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_UnderProcessResponse" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_CancelSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_Cancel" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_CancelSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_CancelResponse" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_GetByIDSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_GetByID" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_GetByIDSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_GetByIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_ActiveSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_Active" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_ActiveSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_ActiveResponse" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_TransactionSoapIn">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_Transaction" />
+  </wsdl:message>
+  <wsdl:message name="TemporaryAccess_TransactionSoapOut">
+    <wsdl:part name="parameters" element="tns:TemporaryAccess_TransactionResponse" />
+  </wsdl:message>
+  <wsdl:portType name="TemporaryAccessServiceSoap">
+    <wsdl:operation name="TemporaryAccess_Save">
+      <wsdl:input message="tns:TemporaryAccess_SaveSoapIn" />
+      <wsdl:output message="tns:TemporaryAccess_SaveSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccessFloors_Save">
+      <wsdl:input message="tns:TemporaryAccessFloors_SaveSoapIn" />
+      <wsdl:output message="tns:TemporaryAccessFloors_SaveSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccessFloors_GetByTemporaryAccess">
+      <wsdl:input message="tns:TemporaryAccessFloors_GetByTemporaryAccessSoapIn" />
+      <wsdl:output message="tns:TemporaryAccessFloors_GetByTemporaryAccessSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccessFloors_Delete">
+      <wsdl:input message="tns:TemporaryAccessFloors_DeleteSoapIn" />
+      <wsdl:output message="tns:TemporaryAccessFloors_DeleteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Search">
+      <wsdl:input message="tns:TemporaryAccess_SearchSoapIn" />
+      <wsdl:output message="tns:TemporaryAccess_SearchSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_UnderProcess">
+      <wsdl:input message="tns:TemporaryAccess_UnderProcessSoapIn" />
+      <wsdl:output message="tns:TemporaryAccess_UnderProcessSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Cancel">
+      <wsdl:input message="tns:TemporaryAccess_CancelSoapIn" />
+      <wsdl:output message="tns:TemporaryAccess_CancelSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_GetByID">
+      <wsdl:input message="tns:TemporaryAccess_GetByIDSoapIn" />
+      <wsdl:output message="tns:TemporaryAccess_GetByIDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Active">
+      <wsdl:input message="tns:TemporaryAccess_ActiveSoapIn" />
+      <wsdl:output message="tns:TemporaryAccess_ActiveSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Transaction">
+      <wsdl:input message="tns:TemporaryAccess_TransactionSoapIn" />
+      <wsdl:output message="tns:TemporaryAccess_TransactionSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="TemporaryAccessServiceSoap" type="tns:TemporaryAccessServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="TemporaryAccess_Save">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccess_Save" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccessFloors_Save">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccessFloors_Save" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccessFloors_GetByTemporaryAccess">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccessFloors_GetByTemporaryAccess" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccessFloors_Delete">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccessFloors_Delete" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Search">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccess_Search" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_UnderProcess">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccess_UnderProcess" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Cancel">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccess_Cancel" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_GetByID">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccess_GetByID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Active">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccess_Active" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Transaction">
+      <soap:operation soapAction="http://tempuri.org/TemporaryAccess_Transaction" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="TemporaryAccessServiceSoap12" type="tns:TemporaryAccessServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="TemporaryAccess_Save">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccess_Save" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccessFloors_Save">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccessFloors_Save" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccessFloors_GetByTemporaryAccess">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccessFloors_GetByTemporaryAccess" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccessFloors_Delete">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccessFloors_Delete" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Search">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccess_Search" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_UnderProcess">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccess_UnderProcess" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Cancel">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccess_Cancel" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_GetByID">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccess_GetByID" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Active">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccess_Active" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TemporaryAccess_Transaction">
+      <soap12:operation soapAction="http://tempuri.org/TemporaryAccess_Transaction" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="TemporaryAccessService">
+    <wsdl:port name="TemporaryAccessServiceSoap" binding="tns:TemporaryAccessServiceSoap">
+      <soap:address location="https://192.168.4.169/Vms_DofServicesNew/TemporaryAccessService.asmx" />
+    </wsdl:port>
+    <wsdl:port name="TemporaryAccessServiceSoap12" binding="tns:TemporaryAccessServiceSoap12">
+      <soap12:address location="https://192.168.4.169/Vms_DofServicesNew/TemporaryAccessService.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

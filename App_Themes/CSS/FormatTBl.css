@@ -1,0 +1,132 @@
+﻿CAPTION.MYTABLE
+  {
+     background-color:#6ca63f;
+     color:white;
+     border-style:solid;
+     border-width:2px;
+     border-color:#517C08;
+  }
+
+  TABLE.MYTABLE
+  { 
+     font-family:arial;
+     font-size:10pt;
+     background-color:white;
+     width:500px;
+     border-style:solid;
+     border-color:#e3e3e3;/*D1EED0;*/
+     border-width:1px;
+  }
+
+
+  TH.MYTABLE
+  {
+     font-size:10pt;
+     color:white;
+  }
+
+
+  TR.MYTABLE
+  { 
+  }
+
+  TD.MYTABLE
+  {  
+     font-size:10pt;
+     background-color:#409040;
+     color:white;
+     border-style:solid;
+     border-width:1px;
+     text-align:center;
+     font-family:arial;
+  }
+
+
+
+CAPTION.MYTABLE_X
+  {
+     background-color:#6ca63f;
+     color:white;
+     border-style:solid;
+     border-width:2px;
+     border-color:#517C08;
+  }
+
+  TABLE.MYTABLE_X
+  { 
+     font-family:arial;
+     font-size:10pt;
+     background-color:white;
+     width:700px;
+     border-style:solid;
+     border-color:#e3e3e3;/*D1EED0;*/
+     border-width:1px;
+  }
+
+
+  TH.MYTABLE_X
+  {
+     font-size:10pt;
+     color:white;
+  }
+
+
+  TR.MYTABLE_X
+  { 
+  }
+
+  TD.MYTABLE_X
+  {  
+     font-size:10pt;
+     background-color:#409040;
+     color:white;
+     border-style:solid;
+     border-width:1px;
+     text-align:center;
+     font-family:arial;
+  }
+
+
+
+CAPTION.MYTABLE_XL
+  {
+     background-color:#6ca63f;
+     color:white;
+     border-style:solid;
+     border-width:2px;
+     border-color:#517C08;
+  }
+
+  TABLE.MYTABLE_XL
+  { 
+     font-family:arial;
+     font-size:10pt;
+     background-color:white;
+     width:100%;
+     border-style:solid;
+     border-color:#e3e3e3;/*D1EED0;*/
+     border-width:1px;
+  }
+
+
+  TH.MYTABLE_XL
+  {
+     font-size:10pt;
+     color:white;
+  }
+
+
+  TR.MYTABLE_XL
+  { 
+  }
+
+  TD.MYTABLE_XL
+  {  
+     font-size:10pt;
+     background-color:#409040;
+     color:white;
+     border-style:solid;
+     border-width:1px;
+     text-align:center;
+     font-family:arial;
+  }
